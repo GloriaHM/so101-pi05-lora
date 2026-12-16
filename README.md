@@ -1,4 +1,4 @@
-# so101-pi05-datacentric-vla
+# so101-pi05-lora
 
 **中文** | [English](README_EN.md)
 
@@ -358,7 +358,7 @@ make verify      # 一次性运行测试 + 全量复现 + 语法自检
 ```
 
 ```text
-so101-pi05-datacentric-vla/
+so101-pi05-lora/
 ├── README.md / README_EN.md           # 中英双语说明
 ├── Makefile / requirements.txt / environment.yml
 ├── evaluation_data/                   # Exp 1–6 (176 轮 JSONL)、起步轨迹及 Exp 8–9 (78 轮 CSV)

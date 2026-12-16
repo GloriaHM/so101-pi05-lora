@@ -33,7 +33,7 @@ flowchart LR
 ## 五、仓库目录结构
 
 ```text
-so101-pi05-datacentric-vla/
+so101-pi05-lora/
 ├── LICENSE                            # Apache-2.0 协议
 ├── curation/                          # 数据集首尾静止帧裁剪、视觉审计与跨日合并
 │   ├── trim_and_audit_episodes.py     # 自动首尾去静、异常标注与终帧拼接检查

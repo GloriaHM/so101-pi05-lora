@@ -98,7 +98,7 @@ HTML_TEMPLATE = """<!doctype html>
   </div>
 
   <div class="card" style="margin-bottom:20px;">
-    <h2 style="margin:0 0 8px; font-size:17px;">Exp 5 Data-Centric Comparison (V3 N=22 vs V0 N=23 · Pure Closed-Loop)</h2>
+    <h2 style="margin:0 0 8px; font-size:17px;">Exp 5 Dataset Curation Comparison (V3 N=22 vs V0 N=23 · Pure Closed-Loop)</h2>
     <table>
       <thead><tr><th>Metric</th><th>V0 (95% Wilson CI)</th><th>V3 (95% Wilson CI)</th><th>Observed Δ (Bootstrap 95% CI)</th><th>Exact p</th><th>Interpretation</th></tr></thead>
       <tbody id="exp5-body"></tbody>

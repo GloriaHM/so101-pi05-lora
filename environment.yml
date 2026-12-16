@@ -1,4 +1,4 @@
-name: so101-pi05-vla
+name: so101-pi05-lora
 channels:
   - conda-forge
   - defaults

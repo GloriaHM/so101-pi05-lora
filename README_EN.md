@@ -1,8 +1,8 @@
-# so101-pi05-datacentric-vla
+# so101-pi05-lora
 
 [中文](README.md) | **English**
 
-Data-centric & model-side fine-tuning of **`π0.5` (LoRA `r=16`, 0.18% trainable params)** on a **SO-101 6-DoF** dual-camera arm (`side` + `eye_in_hand`, 640×480 @ 30 Hz): starting from **idle-frame curation → zero-leakage `q02/q98` normalization → targeted wrist-rotation data (`V0 → V2 → V3`)**, and extending on the exact same dataset to **VLM backbone freezing (`Exp 8`)** and **execution-horizon weighted flow-matching loss (`Exp 9 · Temporal ×2`)**, backed by **254 logged real-world closed-loop trials** and strictly unseen offline benchmarks.
+End-to-end LoRA fine-tuning & real-robot study of **`π0.5` (`r=16`, 0.18% trainable params)** on a **SO-101 6-DoF** dual-camera arm (`side` + `eye_in_hand`, 640×480 @ 30 Hz): starting from **idle-frame curation → zero-leakage `q02/q98` normalization → targeted wrist-rotation data (`V0 → V2 → V3`)**, and extending on the exact same dataset to **VLM backbone freezing (`Exp 8`)** and **execution-horizon weighted flow-matching loss (`Exp 9 · Temporal ×2`)**, backed by **254 logged real-world closed-loop trials** and strictly unseen offline benchmarks.
 
 **196 Curated Demos · 254 Real-Robot Trials · Single RTX 4090 (24 GB)**
 
@@ -41,7 +41,7 @@ Keeping the dataset (196 demos), seed, normalizer, learning rate (`1.5e-5`), and
 
 ---
 
-## 2. Data-Centric Evolution (`Exp 1–6`, 176 Real-Robot Trials · `V0 → V2 → V3`)
+## 2. Dataset Curation Iterations (`Exp 1–6`, 176 Real-Robot Trials · `V0 → V2 → V3`)
 
 In the main pure closed-loop A/B (`Exp 5`: `V3 N=22` vs `V0 N=23`):
 
