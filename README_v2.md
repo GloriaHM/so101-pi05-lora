@@ -10,8 +10,8 @@
 
 <sub>纯闭环执行（<code>exec=12</code>，无开环预展开，4× 展示）· 点击查看 <a href="figures/so101_pi05_showcase_52s.mp4">52 秒双摄与 30 Hz 关节遥测完整视频</a> · <a href="figures/v3_real_robot_4grid.mp4">高清四宫格 MP4</a> · <a href="figures/so101_replay.mp4">起步对比与动态追踪</a></sub>
 
-| 公开资源 | 说明 |
-|---|---|
+| 公开资源&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 说明 |
+|:---|:---|
 | **自采精修数据集（LeRobot v3.0）** | [`gloriaHM/so101-pi05-datacentric-v3`](https://huggingface.co/datasets/gloriaHM/so101-pi05-datacentric-v3)（SO-101 真机自采清洗，196 条示范，43,904 帧，裁剪 23.2% 首尾静止帧） |
 | **最优权重 · `Exp 9 Temporal ×2`** | [`gloriaHM/so101-pi05-lora-v3-temporal12`](https://huggingface.co/gloriaHM/so101-pi05-lora-v3-temporal12)（`30.3 MB`，前 12 步加权 ×2，真机 68.2% 入盒） |
 | **联合微调基线 · `V3`** | [`gloriaHM/so101-pi05-lora-v3`](https://huggingface.co/gloriaHM/so101-pi05-lora-v3)（`30.3 MB`，附零泄漏 `train-only q02/q98` 归一化器） |
@@ -22,12 +22,12 @@
 
 在双摄（侧视 + 腕部）观测下，根据英文指令在四种目标与摆位组合中选对玩具、抓起并放入蓝盒：
 
-| 场景 | 目标物体 | 桌面摆位 | 语言指令 |
-|---|---|---|---|
-| **Case 1 (`bear/std`)** | 熊猫 | 标准摆位 | `Pick up the bear and place it into the box` |
-| **Case 2 (`snail/std`)** | 绿蜗牛 | 标准摆位 | `Pick up the snail and place it into the box` |
-| **Case 3 (`bear/swap`)** | 熊猫 | 交换摆位 | `Pick up the bear and place it into the box` |
-| **Case 4 (`snail/swap`)** | 绿蜗牛 | 交换摆位 | `Pick up the snail and place it into the box` |
+| 场景&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 目标物体&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 桌面摆位&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 语言指令 |
+|:---|:---|:---|:---|
+| **Case&nbsp;1 (`bear/std`)** | 熊猫 | 标准摆位 | `Pick up the bear and place it into the box` |
+| **Case&nbsp;2 (`snail/std`)** | 绿蜗牛 | 标准摆位 | `Pick up the snail and place it into the box` |
+| **Case&nbsp;3 (`bear/swap`)** | 熊猫 | 交换摆位 | `Pick up the bear and place it into the box` |
+| **Case&nbsp;4 (`snail/swap`)** | 绿蜗牛 | 交换摆位 | `Pick up the snail and place it into the box` |
 
 ---
 
@@ -61,11 +61,11 @@
 
 ![V0 到 V3 数据迭代对比](figures/fig1_v0_v2_v3_evolution.png)
 
-| 版本 | 数据与采样 | 离线 `Exec-12` ↓ | 起步中位 | 长发呆 | 抓起 | 入盒 |
-|---|---|---:|---:|---:|---:|---:|
-| V0 基线 | 143 条原始（均采） | 3.010° | 20 步 | 6/23 (26.1%) | 15/23 (65.2%) | 12/23 (52.2%) |
-| V2 清洗 | 137 条清洗（均采） | 2.892° | **7 步** | **0/22 (0%)** | 11/22 (50.0%) | 7/22 (31.8%) |
-| **V3 补采** | **196 条精修（`√` 均衡）** | **2.568°** | **8 步** | **0/22 (0%)** | **17/22 (77.3%)** | **14/22 (63.6%)** |
+| 版本&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 数据与采样&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | `Exec-12`&nbsp;↓ | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;起步中位 | 长发呆 | 抓起 | 入盒 |
+|:---|:---|---:|---:|---:|---:|---:|
+| V0&nbsp;基线 | 143&nbsp;条原始&nbsp;(均采) | 3.010° | 20&nbsp;步 | 6/23&nbsp;(26.1%) | 15/23&nbsp;(65.2%) | 12/23&nbsp;(52.2%) |
+| V2&nbsp;清洗 | 137&nbsp;条清洗&nbsp;(均采) | 2.892° | **7&nbsp;步** | **0/22&nbsp;(0%)** | 11/22&nbsp;(50.0%) | 7/22&nbsp;(31.8%) |
+| **V3&nbsp;补采** | **196&nbsp;条精修&nbsp;(`√`&nbsp;均衡)** | **2.568°** | **8&nbsp;步** | **0/22&nbsp;(0%)** | **17/22&nbsp;(77.3%)** | **14/22&nbsp;(63.6%)** |
 
 <sub>注：V2 为 12/14 同日 44 轮对照（同日 V0 入盒 7/22），V3 为 12/15 同日 45 轮主对照；详见 [前六阶段日志](docs/full_experiment_log.md) · [Exp 5 统计检验](benchmarks/ablation/exp5_statistical_summary.md)。</sub>
 
@@ -89,11 +89,11 @@
 
 ![Exp 8–9 三模型对比](figures/fig4_exp8_9_three_models.png)
 
-| 模型（12/16 同期 69 轮） | 离线 `Exec-12` ↓ | 选对目标 | 抓起 | 入盒（4 场景宏平均） | 抓起后入盒 |
-|---|---:|---:|---:|---:|---:|
-| 冻结语言侧（Frozen VLM） | 2.843° | 20/25 (80.0%) | 7/25 (28.0%) | 4/25 · 16.0% (14.9%) | 4/7 (57.1%) |
-| V3 同期基线 | 2.568° | 22/22 (100%) | 12/22 (54.5%) | 10/22 · 45.5% (44.2%) | 10/12 (83.3%) |
-| **Temporal ×2** | **2.511°** | **22/22 (100%)** | **15/22 (68.2%)** | **15/22 · 68.2% (65.8%)** | **15/15 (100%)** |
+| 模型&nbsp;(12/16&nbsp;同期&nbsp;69&nbsp;轮)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | `Exec-12`&nbsp;↓ | 选对目标 | 抓起 | 入盒&nbsp;(宏平均) | 抓起后入盒 |
+|:---|---:|---:|---:|---:|---:|
+| 冻结语言侧&nbsp;(Frozen&nbsp;VLM) | 2.843° | 20/25&nbsp;(80.0%) | 7/25&nbsp;(28.0%) | 4/25·16.0%&nbsp;(14.9%) | 4/7&nbsp;(57.1%) |
+| V3&nbsp;同期基线 | 2.568° | 22/22&nbsp;(100%) | 12/22&nbsp;(54.5%) | 10/22·45.5%&nbsp;(44.2%) | 10/12&nbsp;(83.3%) |
+| **Temporal&nbsp;×2** | **2.511°** | **22/22&nbsp;(100%)** | **15/22&nbsp;(68.2%)** | **15/22·68.2%&nbsp;(65.8%)** | **15/15&nbsp;(100%)** |
 
 <sub>注：Temporal ×2 相对冻结语言侧 `p=0.0004`；详见 [离线 586 帧报告](benchmarks/v3_three/README.md) · [真机 78 轮报告](benchmarks/v3_three/real_robot_eval.md)。</sub>
 
@@ -108,11 +108,11 @@
 
 ![零样本语言泛化与动态干扰包络边界](figures/fig3_generalization_and_boundary.png)
 
-| 验证维度&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 模型 | 真机轮数 | 核心表现 | 能力边界 |
+| 验证维度&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 模型 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;真机轮数 | 核心表现 | 能力边界 |
 |:---|:---|---:|:---|:---|
-| **未见完整改写句** | V3 + Temporal ×2 | 6 轮 | **6/6 选对且抓起**，4/6 入盒（含仅凭 `black ears` 描述入盒） | 依赖较完整的“抓取 + 入盒”语境 |
-| **极简短语** | V3 + Temporal ×2 | 11 轮 | 含目标框短语 `green toy into box` **6/6 选对**（2/6 入盒）；缺目标框 `pick up the cute panda` V3 2/3 抓起、Temporal ×2 0/2 | 缺失目标框语义时易受目标先验干扰 |
-| **中途手拨动态干扰** | V3 | 3 轮 | **3/3 重新追踪**，2/3 抓起，1/3 入盒 | 包络内可闭环入盒，旋腕越出训练上限（`+63.9°`）易滑脱 |
+| **未见完整改写句** | V3&nbsp;+&nbsp;Temporal&nbsp;×2 | 6&nbsp;轮 | **6/6 选对且抓起**，4/6 入盒（含仅凭 `black ears` 描述入盒） | 依赖较完整的“抓取 + 入盒”语境 |
+| **极简短语** | V3&nbsp;+&nbsp;Temporal&nbsp;×2 | 11&nbsp;轮 | 含目标框短语 `green toy into box` **6/6 选对**（2/6 入盒）；缺目标框 `pick up the cute panda` V3 2/3 抓起、Temporal ×2 0/2 | 缺失目标框语义时易受目标先验干扰 |
+| **中途手拨动态干扰** | V3 | 3&nbsp;轮 | **3/3 重新追踪**，2/3 抓起，1/3 入盒 | 包络内可闭环入盒，旋腕越出训练上限（`+63.9°`）易滑脱 |
 
 > **全量真机验证规模汇总（累计 254 轮闭环实测）**：数据侧探索与主对照 **165 轮**（Exp 1–4 120 轮 + Exp 5 V3 vs V0 45 轮）+ 模型侧三槽热切对照 **69 轮**（Exp 8–9）+ 泛化性与动态抗干扰 **20 轮**（Exp 6 11 轮 + Exp 9 自定义指令 9 轮）。全部 254 轮原始打分与逐轮日志均随仓库开源，可在第六节展开查阅。
 
