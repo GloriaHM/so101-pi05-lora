@@ -94,33 +94,7 @@
 w_t = \begin{cases} 2, & 1 \le t \le 12 \\ 1, & 13 \le t \le 50 \end{cases}
 ```
 
-- 其中 $\mathcal{L}_t$ 为第 $t$ 步 6 关节的平均速度场预测误差平方；前 12 步权重占比由 `24.0%`（`12/50`）提升至 `38.7%`（`24/62`），验证与推理保持原版不变（实现见 [temporal12.py](training/temporal12.py)）。
-
-<details>
-<summary>展开查看实际代码使用的含 Padding 掩码完整公式</summary>
-
-实际训练会排除轨迹末尾的 Padding 动作（有效掩码 $m_{b,t} \in \{0,1\}$，$B=8, T=50, D=6$）：
-
-```math
-\mathcal{L}_{\mathrm{weighted}} =
-\frac{
-\sum_{b=1}^{B}
-\sum_{t=1}^{50}
-\sum_{j=1}^{6}
-m_{b,t}\,w_t
-\left(v_{\theta,b,t,j}-u_{b,t,j}\right)^2
-}{
-\max\left(
-6\sum_{b=1}^{B}\sum_{t=1}^{50}m_{b,t}\,w_t,\;
-1
-\right)
-}
-```
-
-其中 $v_\theta$ 为模型预测速度场、$u$ 为 Flow Matching 目标速度场，$m_{b,t}=1$ 表示有效动作步、$0$ 表示填充步。
-
-</details>
-
+- 其中 $\mathcal{L}_t$ 为第 $t$ 步 6 关节的平均速度场预测误差平方（实际训练自动屏蔽轨迹末尾 Padding 步，实现见 [temporal12.py](training/temporal12.py)）；前 12 步权重占比由 `24.0%`（`12/50`）提升至 `38.7%`（`24/62`），验证与推理保持原版不变。
 - 离线 **10/10 条未见轨迹、6/6 关节**误差全部下降且完整 50 步不退化（`4.928°`）；同日 69 轮对照中入盒 **`15/22`（68.2%）**，较同期 V3 的 `10/22`（45.5%）多入盒 5 次（`+22.7 pp`，小样本 `p=0.223`），标准摆位达 **`11/12`（91.7%）**，抓起后入盒 **`15/15`（100%）**。
 
 ![Exp 8–9 三模型对比](figures/fig4_exp8_9_three_models.png)
