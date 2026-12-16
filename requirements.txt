@@ -1,0 +1,13 @@
+# Core dependencies for `make reproduce`, `make test`, and `make dashboard`
+numpy>=1.26.0
+pillow>=10.0.0
+
+# Optional: full dataset curation, cloud training/serving & real-robot control
+# torch>=2.4.0
+# lerobot>=0.4.3
+# peft>=0.13.0
+# safetensors>=0.4.5
+# pyarrow>=16.0.0
+# opencv-python>=4.9.0
+# av>=12.0.0
+# huggingface-hub>=0.26.0

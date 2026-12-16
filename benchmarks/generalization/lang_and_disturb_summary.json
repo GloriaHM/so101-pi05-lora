@@ -1,0 +1,195 @@
+{
+  "zero_shot_language": {
+    "overall_8": {
+      "n": 8,
+      "target": {
+        "k": 7,
+        "rate": 0.875,
+        "wilson_95ci": [
+          0.5291,
+          0.9776
+        ]
+      },
+      "grasp": {
+        "k": 6,
+        "rate": 0.75,
+        "wilson_95ci": [
+          0.4093,
+          0.9285
+        ]
+      },
+      "box_in": {
+        "k": 3,
+        "rate": 0.375,
+        "wilson_95ci": [
+          0.1368,
+          0.6943
+        ]
+      },
+      "cond_place": {
+        "k": 3,
+        "n": 6,
+        "rate": 0.5
+      }
+    },
+    "full_paraphrases_4": {
+      "n": 4,
+      "target": {
+        "k": 4,
+        "rate": 1.0,
+        "wilson_95ci": [
+          0.5101,
+          1.0
+        ]
+      },
+      "grasp": {
+        "k": 4,
+        "rate": 1.0,
+        "wilson_95ci": [
+          0.5101,
+          1.0
+        ]
+      },
+      "box_in": {
+        "k": 3,
+        "rate": 0.75,
+        "wilson_95ci": [
+          0.3006,
+          0.9544
+        ]
+      },
+      "cond_place": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      }
+    },
+    "short_or_incomplete_4": {
+      "n": 4,
+      "target": {
+        "k": 3,
+        "rate": 0.75,
+        "wilson_95ci": [
+          0.3006,
+          0.9544
+        ]
+      },
+      "grasp": {
+        "k": 2,
+        "rate": 0.5,
+        "wilson_95ci": [
+          0.15,
+          0.85
+        ]
+      },
+      "box_in": {
+        "k": 0,
+        "rate": 0.0,
+        "wilson_95ci": [
+          0.0,
+          0.4899
+        ]
+      },
+      "cond_place": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      }
+    },
+    "trials": [
+      {
+        "trial_id": "T166",
+        "task_text": "Grab the green toy and drop it in the blue box",
+        "score": 3,
+        "startup_steps": 12
+      },
+      {
+        "trial_id": "T167",
+        "task_text": "Put the black and white panda into the blue container",
+        "score": 3,
+        "startup_steps": 5
+      },
+      {
+        "trial_id": "T168",
+        "task_text": "Move the little green animal inside the square box",
+        "score": 2,
+        "startup_steps": 6
+      },
+      {
+        "trial_id": "T169",
+        "task_text": "Place the stuffed animal with black ears into the box",
+        "score": 3,
+        "startup_steps": 11
+      },
+      {
+        "trial_id": "T170",
+        "task_text": "green toy into box",
+        "score": 1,
+        "startup_steps": 8
+      },
+      {
+        "trial_id": "T171",
+        "task_text": "pick up the cute panda",
+        "score": 0,
+        "startup_steps": 12
+      },
+      {
+        "trial_id": "T172",
+        "task_text": "pick up the cute panda",
+        "score": 2,
+        "startup_steps": 12
+      },
+      {
+        "trial_id": "T173",
+        "task_text": "pick up the cute panda",
+        "score": 2,
+        "startup_steps": 7
+      }
+    ]
+  },
+  "dynamic_disturbance": {
+    "v3_train_envelope_q02_q98": {
+      "shoulder_pan_deg": [
+        -12.18,
+        22.12
+      ],
+      "wrist_roll_deg": [
+        -26.6,
+        63.9
+      ]
+    },
+    "n": 3,
+    "retracked_k": 3,
+    "grasped_k": 2,
+    "boxed_in_k": 1,
+    "trials": [
+      {
+        "disturb_idx": 1,
+        "trial_id": "T174",
+        "score": 2,
+        "startup_steps": 5,
+        "peak_grasp_pan_deg": 22.65,
+        "peak_grasp_wroll_deg": 85.24,
+        "in_v3_train_q02_q98_envelope": false
+      },
+      {
+        "disturb_idx": 2,
+        "trial_id": "T175",
+        "score": 1,
+        "startup_steps": 6,
+        "peak_grasp_pan_deg": 24.25,
+        "peak_grasp_wroll_deg": 78.33,
+        "in_v3_train_q02_q98_envelope": false
+      },
+      {
+        "disturb_idx": 3,
+        "trial_id": "T176",
+        "score": 3,
+        "startup_steps": 5,
+        "peak_grasp_pan_deg": 13.88,
+        "peak_grasp_wroll_deg": -23.02,
+        "in_v3_train_q02_q98_envelope": true
+      }
+    ]
+  }
+}

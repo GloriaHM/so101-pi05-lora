@@ -1,0 +1,6529 @@
+{
+  "slot_ckpts": {
+    "v0": "/data/vla_runs/outputs/so101_raw_v0/model/checkpoints/021505/pretrained_model",
+    "v2": "/data/vla_runs/outputs/so101_clean_v2/model/checkpoints/019206/pretrained_model",
+    "v3_ep30": "/data/vla_runs/outputs/so101_clean_v3/model/checkpoints/014377/pretrained_model",
+    "v3_ep35": "/data/vla_runs/outputs/so101_clean_v3/model/checkpoints/016878/pretrained_model",
+    "v3_ep50": "/data/vla_runs/outputs/so101_clean_v3/model/checkpoints/024395/pretrained_model"
+  },
+  "stride": 4,
+  "episode_sets": {
+    "strict_3way_1211_4ep": [
+      "D11_E065",
+      "D11_E073",
+      "D11_E082",
+      "D11_E091"
+    ],
+    "strict_3way_1214_6ep": [
+      "D14_E004",
+      "D14_E013",
+      "D14_E023",
+      "D14_E032",
+      "D14_E043",
+      "D14_E052"
+    ],
+    "strict_3way_all_10ep": [
+      "D11_E065",
+      "D11_E073",
+      "D11_E082",
+      "D11_E091",
+      "D14_E004",
+      "D14_E013",
+      "D14_E023",
+      "D14_E032",
+      "D14_E043",
+      "D14_E052"
+    ],
+    "strict_v2v3_all_12ep": [
+      "D11_E004",
+      "D11_E014",
+      "D11_E065",
+      "D11_E073",
+      "D11_E082",
+      "D11_E091",
+      "D14_E004",
+      "D14_E013",
+      "D14_E023",
+      "D14_E032",
+      "D14_E043",
+      "D14_E052"
+    ],
+    "strict_v3_full_22ep": [
+      "D11_E004",
+      "D11_E014",
+      "D11_E023",
+      "D11_E032",
+      "D11_E041",
+      "D11_E050",
+      "D11_E059",
+      "D11_E065",
+      "D11_E073",
+      "D11_E082",
+      "D11_E091",
+      "D11_E100",
+      "D11_E109",
+      "D11_E119",
+      "D11_E128",
+      "D11_E137",
+      "D14_E004",
+      "D14_E013",
+      "D14_E023",
+      "D14_E032",
+      "D14_E043",
+      "D14_E052"
+    ]
+  },
+  "timings_s": {
+    "v0": 45.62,
+    "v2": 49.58,
+    "v3_ep30": 92.24,
+    "v3_ep35": 91.81,
+    "v3_ep50": 91.34
+  },
+  "bench_3way_all10": {
+    "v0": {
+      "n_episodes": 10,
+      "n_samples": 586,
+      "step0": {
+        "n": 586,
+        "mae": 1.764,
+        "rmse": 2.869,
+        "per_joint_mae": {
+          "pan": 0.842,
+          "lift": 1.953,
+          "elbow": 2.198,
+          "w_flex": 1.558,
+          "w_roll": 1.728,
+          "grip": 2.305
+        }
+      },
+      "exec12": {
+        "n": 586,
+        "mae": 3.01,
+        "rmse": 5.079,
+        "per_joint_mae": {
+          "pan": 1.337,
+          "lift": 3.505,
+          "elbow": 3.691,
+          "w_flex": 2.654,
+          "w_roll": 2.554,
+          "grip": 4.32
+        }
+      },
+      "chunk50": {
+        "n": 586,
+        "mae": 6.137,
+        "rmse": 10.493,
+        "per_joint_mae": {
+          "pan": 2.364,
+          "lift": 7.383,
+          "elbow": 7.427,
+          "w_flex": 5.689,
+          "w_roll": 5.574,
+          "grip": 8.388
+        }
+      },
+      "start_phase_exec12": {
+        "n": 40,
+        "mae": 3.007,
+        "rmse": 5.097,
+        "per_joint_mae": {
+          "pan": 1.724,
+          "lift": 6.264,
+          "elbow": 5.847,
+          "w_flex": 2.264,
+          "w_roll": 1.542,
+          "grip": 0.398
+        }
+      },
+      "grasp_phase_exec12": {
+        "n": 468,
+        "mae": 2.997,
+        "rmse": 5.155,
+        "per_joint_mae": {
+          "pan": 1.273,
+          "lift": 2.925,
+          "elbow": 3.265,
+          "w_flex": 2.713,
+          "w_roll": 2.692,
+          "grip": 5.115
+        }
+      },
+      "rot_grasp_exec12": {
+        "n": 167,
+        "mae": 3.384,
+        "rmse": 5.403,
+        "per_joint_mae": {
+          "pan": 1.686,
+          "lift": 2.691,
+          "elbow": 3.058,
+          "w_flex": 2.793,
+          "w_roll": 4.745,
+          "grip": 5.333
+        }
+      },
+      "start_disp0_med": 2.71,
+      "start_disp11_med": 15.0,
+      "per_bucket": {
+        "bear_std": {
+          "exec12": {
+            "n": 149,
+            "mae": 3.827,
+            "rmse": 6.303,
+            "per_joint_mae": {
+              "pan": 1.842,
+              "lift": 3.471,
+              "elbow": 4.5,
+              "w_flex": 3.639,
+              "w_roll": 4.223,
+              "grip": 5.285
+            }
+          },
+          "grasp12": {
+            "n": 127,
+            "mae": 3.957,
+            "rmse": 6.524,
+            "per_joint_mae": {
+              "pan": 1.786,
+              "lift": 3.093,
+              "elbow": 4.205,
+              "w_flex": 3.856,
+              "w_roll": 4.714,
+              "grip": 6.089
+            }
+          },
+          "chunk50": {
+            "n": 149,
+            "mae": 8.217,
+            "rmse": 13.245,
+            "per_joint_mae": {
+              "pan": 3.423,
+              "lift": 7.903,
+              "elbow": 8.506,
+              "w_flex": 7.838,
+              "w_roll": 9.57,
+              "grip": 12.059
+            }
+          }
+        },
+        "bear_swap": {
+          "exec12": {
+            "n": 107,
+            "mae": 2.937,
+            "rmse": 5.094,
+            "per_joint_mae": {
+              "pan": 1.254,
+              "lift": 3.366,
+              "elbow": 3.24,
+              "w_flex": 2.904,
+              "w_roll": 1.826,
+              "grip": 5.034
+            }
+          },
+          "grasp12": {
+            "n": 84,
+            "mae": 2.877,
+            "rmse": 5.083,
+            "per_joint_mae": {
+              "pan": 1.071,
+              "lift": 2.719,
+              "elbow": 2.91,
+              "w_flex": 2.897,
+              "w_roll": 1.705,
+              "grip": 5.958
+            }
+          },
+          "chunk50": {
+            "n": 107,
+            "mae": 5.705,
+            "rmse": 9.83,
+            "per_joint_mae": {
+              "pan": 2.067,
+              "lift": 6.74,
+              "elbow": 6.491,
+              "w_flex": 6.571,
+              "w_roll": 3.521,
+              "grip": 8.837
+            }
+          }
+        },
+        "snail_std": {
+          "exec12": {
+            "n": 222,
+            "mae": 2.326,
+            "rmse": 3.855,
+            "per_joint_mae": {
+              "pan": 0.893,
+              "lift": 3.331,
+              "elbow": 3.186,
+              "w_flex": 1.98,
+              "w_roll": 1.452,
+              "grip": 3.114
+            }
+          },
+          "grasp12": {
+            "n": 167,
+            "mae": 2.168,
+            "rmse": 3.698,
+            "per_joint_mae": {
+              "pan": 0.851,
+              "lift": 2.614,
+              "elbow": 2.616,
+              "w_flex": 1.953,
+              "w_roll": 1.308,
+              "grip": 3.666
+            }
+          },
+          "chunk50": {
+            "n": 222,
+            "mae": 4.595,
+            "rmse": 7.721,
+            "per_joint_mae": {
+              "pan": 1.371,
+              "lift": 6.66,
+              "elbow": 6.376,
+              "w_flex": 4.116,
+              "w_roll": 3.018,
+              "grip": 6.029
+            }
+          }
+        },
+        "snail_swap": {
+          "exec12": {
+            "n": 108,
+            "mae": 3.348,
+            "rmse": 5.352,
+            "per_joint_mae": {
+              "pan": 1.626,
+              "lift": 4.045,
+              "elbow": 4.047,
+              "w_flex": 2.416,
+              "w_roll": 3.212,
+              "grip": 4.741
+            }
+          },
+          "grasp12": {
+            "n": 90,
+            "mae": 3.267,
+            "rmse": 5.311,
+            "per_joint_mae": {
+              "pan": 1.507,
+              "lift": 3.451,
+              "elbow": 3.448,
+              "w_flex": 2.311,
+              "w_roll": 3.279,
+              "grip": 5.609
+            }
+          },
+          "chunk50": {
+            "n": 108,
+            "mae": 6.761,
+            "rmse": 11.561,
+            "per_joint_mae": {
+              "pan": 3.184,
+              "lift": 8.761,
+              "elbow": 8.97,
+              "w_flex": 4.97,
+              "w_roll": 7.143,
+              "grip": 7.537
+            }
+          }
+        }
+      },
+      "per_ep": {
+        "D11_E065": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.301,
+          "grasp12_mae": 2.262,
+          "chunk50_mae": 4.279,
+          "wroll_grasp12_mae": 1.865,
+          "start_disp11_med": 14.65
+        },
+        "D11_E073": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.79,
+          "grasp12_mae": 2.435,
+          "chunk50_mae": 6.111,
+          "wroll_grasp12_mae": 1.372,
+          "start_disp11_med": 24.83
+        },
+        "D11_E082": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.14,
+          "grasp12_mae": 1.909,
+          "chunk50_mae": 4.245,
+          "wroll_grasp12_mae": 0.82,
+          "start_disp11_med": 10.63
+        },
+        "D11_E091": {
+          "bucket": "snail_std",
+          "exec12_mae": 1.974,
+          "grasp12_mae": 1.992,
+          "chunk50_mae": 3.518,
+          "wroll_grasp12_mae": 0.884,
+          "start_disp11_med": 12.98
+        },
+        "D14_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 4.347,
+          "grasp12_mae": 4.45,
+          "chunk50_mae": 9.479,
+          "wroll_grasp12_mae": 6.725,
+          "start_disp11_med": 12.37
+        },
+        "D14_E013": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.15,
+          "grasp12_mae": 3.238,
+          "chunk50_mae": 6.543,
+          "wroll_grasp12_mae": 1.781,
+          "start_disp11_med": 15.23
+        },
+        "D14_E023": {
+          "bucket": "bear_swap",
+          "exec12_mae": 3.171,
+          "grasp12_mae": 3.31,
+          "chunk50_mae": 6.11,
+          "wroll_grasp12_mae": 0.932,
+          "start_disp11_med": 18.82
+        },
+        "D14_E032": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.739,
+          "grasp12_mae": 2.534,
+          "chunk50_mae": 5.366,
+          "wroll_grasp12_mae": 2.316,
+          "start_disp11_med": 11.34
+        },
+        "D14_E043": {
+          "bucket": "snail_swap",
+          "exec12_mae": 3.044,
+          "grasp12_mae": 2.967,
+          "chunk50_mae": 6.794,
+          "wroll_grasp12_mae": 1.772,
+          "start_disp11_med": 7.05
+        },
+        "D14_E052": {
+          "bucket": "snail_swap",
+          "exec12_mae": 3.626,
+          "grasp12_mae": 3.524,
+          "chunk50_mae": 6.731,
+          "wroll_grasp12_mae": 4.569,
+          "start_disp11_med": 10.05
+        }
+      }
+    },
+    "v2": {
+      "n_episodes": 10,
+      "n_samples": 586,
+      "step0": {
+        "n": 586,
+        "mae": 1.736,
+        "rmse": 2.816,
+        "per_joint_mae": {
+          "pan": 0.824,
+          "lift": 1.848,
+          "elbow": 2.211,
+          "w_flex": 1.62,
+          "w_roll": 1.545,
+          "grip": 2.371
+        }
+      },
+      "exec12": {
+        "n": 586,
+        "mae": 2.892,
+        "rmse": 4.909,
+        "per_joint_mae": {
+          "pan": 1.317,
+          "lift": 3.238,
+          "elbow": 3.521,
+          "w_flex": 2.65,
+          "w_roll": 2.279,
+          "grip": 4.348
+        }
+      },
+      "chunk50": {
+        "n": 586,
+        "mae": 5.65,
+        "rmse": 9.374,
+        "per_joint_mae": {
+          "pan": 2.137,
+          "lift": 6.249,
+          "elbow": 6.461,
+          "w_flex": 5.819,
+          "w_roll": 5.111,
+          "grip": 8.124
+        }
+      },
+      "start_phase_exec12": {
+        "n": 40,
+        "mae": 2.677,
+        "rmse": 4.276,
+        "per_joint_mae": {
+          "pan": 1.775,
+          "lift": 5.355,
+          "elbow": 4.47,
+          "w_flex": 2.317,
+          "w_roll": 1.512,
+          "grip": 0.635
+        }
+      },
+      "grasp_phase_exec12": {
+        "n": 468,
+        "mae": 2.871,
+        "rmse": 4.995,
+        "per_joint_mae": {
+          "pan": 1.23,
+          "lift": 2.671,
+          "elbow": 3.199,
+          "w_flex": 2.744,
+          "w_roll": 2.364,
+          "grip": 5.02
+        }
+      },
+      "rot_grasp_exec12": {
+        "n": 167,
+        "mae": 3.225,
+        "rmse": 5.203,
+        "per_joint_mae": {
+          "pan": 1.645,
+          "lift": 2.519,
+          "elbow": 3.215,
+          "w_flex": 3.005,
+          "w_roll": 3.816,
+          "grip": 5.151
+        }
+      },
+      "start_disp0_med": 6.88,
+      "start_disp11_med": 26.36,
+      "per_bucket": {
+        "bear_std": {
+          "exec12": {
+            "n": 149,
+            "mae": 3.696,
+            "rmse": 6.154,
+            "per_joint_mae": {
+              "pan": 1.829,
+              "lift": 2.969,
+              "elbow": 4.346,
+              "w_flex": 3.832,
+              "w_roll": 3.542,
+              "grip": 5.657
+            }
+          },
+          "grasp12": {
+            "n": 127,
+            "mae": 3.779,
+            "rmse": 6.377,
+            "per_joint_mae": {
+              "pan": 1.656,
+              "lift": 2.593,
+              "elbow": 4.09,
+              "w_flex": 4.0,
+              "w_roll": 3.812,
+              "grip": 6.522
+            }
+          },
+          "chunk50": {
+            "n": 149,
+            "mae": 7.348,
+            "rmse": 11.694,
+            "per_joint_mae": {
+              "pan": 3.03,
+              "lift": 6.615,
+              "elbow": 7.243,
+              "w_flex": 8.19,
+              "w_roll": 8.599,
+              "grip": 10.41
+            }
+          }
+        },
+        "bear_swap": {
+          "exec12": {
+            "n": 107,
+            "mae": 2.942,
+            "rmse": 5.075,
+            "per_joint_mae": {
+              "pan": 1.203,
+              "lift": 3.373,
+              "elbow": 3.329,
+              "w_flex": 2.795,
+              "w_roll": 1.521,
+              "grip": 5.432
+            }
+          },
+          "grasp12": {
+            "n": 84,
+            "mae": 2.86,
+            "rmse": 5.054,
+            "per_joint_mae": {
+              "pan": 1.052,
+              "lift": 2.802,
+              "elbow": 3.051,
+              "w_flex": 2.916,
+              "w_roll": 1.38,
+              "grip": 5.959
+            }
+          },
+          "chunk50": {
+            "n": 107,
+            "mae": 5.431,
+            "rmse": 8.927,
+            "per_joint_mae": {
+              "pan": 1.845,
+              "lift": 6.153,
+              "elbow": 6.081,
+              "w_flex": 6.129,
+              "w_roll": 2.973,
+              "grip": 9.406
+            }
+          }
+        },
+        "snail_std": {
+          "exec12": {
+            "n": 222,
+            "mae": 2.237,
+            "rmse": 3.696,
+            "per_joint_mae": {
+              "pan": 0.869,
+              "lift": 3.119,
+              "elbow": 3.028,
+              "w_flex": 1.919,
+              "w_roll": 1.431,
+              "grip": 3.054
+            }
+          },
+          "grasp12": {
+            "n": 167,
+            "mae": 2.09,
+            "rmse": 3.542,
+            "per_joint_mae": {
+              "pan": 0.825,
+              "lift": 2.364,
+              "elbow": 2.587,
+              "w_flex": 1.933,
+              "w_roll": 1.358,
+              "grip": 3.474
+            }
+          },
+          "chunk50": {
+            "n": 222,
+            "mae": 4.554,
+            "rmse": 7.534,
+            "per_joint_mae": {
+              "pan": 1.344,
+              "lift": 5.947,
+              "elbow": 6.09,
+              "w_flex": 4.65,
+              "w_roll": 2.873,
+              "grip": 6.421
+            }
+          }
+        },
+        "snail_swap": {
+          "exec12": {
+            "n": 108,
+            "mae": 3.066,
+            "rmse": 4.968,
+            "per_joint_mae": {
+              "pan": 1.636,
+              "lift": 3.722,
+              "elbow": 3.571,
+              "w_flex": 2.356,
+              "w_roll": 3.009,
+              "grip": 4.103
+            }
+          },
+          "grasp12": {
+            "n": 90,
+            "mae": 3.025,
+            "rmse": 4.981,
+            "per_joint_mae": {
+              "pan": 1.533,
+              "lift": 3.226,
+              "elbow": 3.193,
+              "w_flex": 2.286,
+              "w_roll": 3.069,
+              "grip": 4.845
+            }
+          },
+          "chunk50": {
+            "n": 108,
+            "mae": 5.689,
+            "rmse": 9.482,
+            "per_joint_mae": {
+              "pan": 2.778,
+              "lift": 6.443,
+              "elbow": 6.48,
+              "w_flex": 4.517,
+              "w_roll": 6.834,
+              "grip": 7.081
+            }
+          }
+        }
+      },
+      "per_ep": {
+        "D11_E065": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.111,
+          "grasp12_mae": 2.115,
+          "chunk50_mae": 4.395,
+          "wroll_grasp12_mae": 1.711,
+          "start_disp11_med": 26.79
+        },
+        "D11_E073": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.861,
+          "grasp12_mae": 2.433,
+          "chunk50_mae": 6.259,
+          "wroll_grasp12_mae": 1.563,
+          "start_disp11_med": 27.29
+        },
+        "D11_E082": {
+          "bucket": "snail_std",
+          "exec12_mae": 1.959,
+          "grasp12_mae": 1.877,
+          "chunk50_mae": 3.658,
+          "wroll_grasp12_mae": 0.855,
+          "start_disp11_med": 28.1
+        },
+        "D11_E091": {
+          "bucket": "snail_std",
+          "exec12_mae": 1.882,
+          "grasp12_mae": 1.907,
+          "chunk50_mae": 3.431,
+          "wroll_grasp12_mae": 1.066,
+          "start_disp11_med": 20.32
+        },
+        "D14_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 4.158,
+          "grasp12_mae": 4.262,
+          "chunk50_mae": 8.56,
+          "wroll_grasp12_mae": 5.316,
+          "start_disp11_med": 24.87
+        },
+        "D14_E013": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.095,
+          "grasp12_mae": 3.074,
+          "chunk50_mae": 5.74,
+          "wroll_grasp12_mae": 1.619,
+          "start_disp11_med": 32.67
+        },
+        "D14_E023": {
+          "bucket": "bear_swap",
+          "exec12_mae": 3.288,
+          "grasp12_mae": 3.394,
+          "chunk50_mae": 6.217,
+          "wroll_grasp12_mae": 1.036,
+          "start_disp11_med": 25.87
+        },
+        "D14_E032": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.649,
+          "grasp12_mae": 2.437,
+          "chunk50_mae": 4.775,
+          "wroll_grasp12_mae": 1.652,
+          "start_disp11_med": 23.81
+        },
+        "D14_E043": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.797,
+          "grasp12_mae": 2.774,
+          "chunk50_mae": 5.336,
+          "wroll_grasp12_mae": 2.174,
+          "start_disp11_med": 20.19
+        },
+        "D14_E052": {
+          "bucket": "snail_swap",
+          "exec12_mae": 3.312,
+          "grasp12_mae": 3.241,
+          "chunk50_mae": 6.009,
+          "wroll_grasp12_mae": 3.836,
+          "start_disp11_med": 30.42
+        }
+      }
+    },
+    "v3_ep30": {
+      "n_episodes": 10,
+      "n_samples": 586,
+      "step0": {
+        "n": 586,
+        "mae": 1.566,
+        "rmse": 2.446,
+        "per_joint_mae": {
+          "pan": 0.779,
+          "lift": 1.809,
+          "elbow": 2.099,
+          "w_flex": 1.469,
+          "w_roll": 1.231,
+          "grip": 2.008
+        }
+      },
+      "exec12": {
+        "n": 586,
+        "mae": 2.653,
+        "rmse": 4.421,
+        "per_joint_mae": {
+          "pan": 1.26,
+          "lift": 3.163,
+          "elbow": 3.332,
+          "w_flex": 2.504,
+          "w_roll": 2.081,
+          "grip": 3.579
+        }
+      },
+      "chunk50": {
+        "n": 586,
+        "mae": 5.072,
+        "rmse": 8.221,
+        "per_joint_mae": {
+          "pan": 1.928,
+          "lift": 5.805,
+          "elbow": 6.114,
+          "w_flex": 5.321,
+          "w_roll": 4.634,
+          "grip": 6.628
+        }
+      },
+      "start_phase_exec12": {
+        "n": 40,
+        "mae": 2.705,
+        "rmse": 4.445,
+        "per_joint_mae": {
+          "pan": 1.638,
+          "lift": 5.654,
+          "elbow": 4.499,
+          "w_flex": 2.29,
+          "w_roll": 1.573,
+          "grip": 0.58
+        }
+      },
+      "grasp_phase_exec12": {
+        "n": 468,
+        "mae": 2.594,
+        "rmse": 4.426,
+        "per_joint_mae": {
+          "pan": 1.184,
+          "lift": 2.606,
+          "elbow": 2.989,
+          "w_flex": 2.563,
+          "w_roll": 2.059,
+          "grip": 4.161
+        }
+      },
+      "rot_grasp_exec12": {
+        "n": 167,
+        "mae": 2.745,
+        "rmse": 4.274,
+        "per_joint_mae": {
+          "pan": 1.518,
+          "lift": 2.451,
+          "elbow": 2.817,
+          "w_flex": 2.601,
+          "w_roll": 2.995,
+          "grip": 4.088
+        }
+      },
+      "start_disp0_med": 5.28,
+      "start_disp11_med": 22.94,
+      "per_bucket": {
+        "bear_std": {
+          "exec12": {
+            "n": 149,
+            "mae": 3.043,
+            "rmse": 5.113,
+            "per_joint_mae": {
+              "pan": 1.624,
+              "lift": 2.967,
+              "elbow": 3.828,
+              "w_flex": 3.307,
+              "w_roll": 2.605,
+              "grip": 3.928
+            }
+          },
+          "grasp12": {
+            "n": 127,
+            "mae": 3.077,
+            "rmse": 5.193,
+            "per_joint_mae": {
+              "pan": 1.612,
+              "lift": 2.55,
+              "elbow": 3.651,
+              "w_flex": 3.441,
+              "w_roll": 2.711,
+              "grip": 4.497
+            }
+          },
+          "chunk50": {
+            "n": 149,
+            "mae": 6.027,
+            "rmse": 9.648,
+            "per_joint_mae": {
+              "pan": 2.432,
+              "lift": 6.049,
+              "elbow": 7.337,
+              "w_flex": 6.896,
+              "w_roll": 6.249,
+              "grip": 7.198
+            }
+          }
+        },
+        "bear_swap": {
+          "exec12": {
+            "n": 107,
+            "mae": 2.617,
+            "rmse": 4.472,
+            "per_joint_mae": {
+              "pan": 1.229,
+              "lift": 3.001,
+              "elbow": 3.365,
+              "w_flex": 2.775,
+              "w_roll": 1.529,
+              "grip": 3.804
+            }
+          },
+          "grasp12": {
+            "n": 84,
+            "mae": 2.491,
+            "rmse": 4.433,
+            "per_joint_mae": {
+              "pan": 1.008,
+              "lift": 2.312,
+              "elbow": 2.974,
+              "w_flex": 2.832,
+              "w_roll": 1.35,
+              "grip": 4.47
+            }
+          },
+          "chunk50": {
+            "n": 107,
+            "mae": 4.746,
+            "rmse": 7.562,
+            "per_joint_mae": {
+              "pan": 1.789,
+              "lift": 5.077,
+              "elbow": 5.581,
+              "w_flex": 5.811,
+              "w_roll": 3.053,
+              "grip": 7.164
+            }
+          }
+        },
+        "snail_std": {
+          "exec12": {
+            "n": 222,
+            "mae": 2.291,
+            "rmse": 3.72,
+            "per_joint_mae": {
+              "pan": 0.944,
+              "lift": 3.149,
+              "elbow": 2.858,
+              "w_flex": 2.041,
+              "w_roll": 1.652,
+              "grip": 3.101
+            }
+          },
+          "grasp12": {
+            "n": 167,
+            "mae": 2.158,
+            "rmse": 3.619,
+            "per_joint_mae": {
+              "pan": 0.879,
+              "lift": 2.511,
+              "elbow": 2.412,
+              "w_flex": 2.056,
+              "w_roll": 1.548,
+              "grip": 3.538
+            }
+          },
+          "chunk50": {
+            "n": 222,
+            "mae": 4.448,
+            "rmse": 7.136,
+            "per_joint_mae": {
+              "pan": 1.458,
+              "lift": 5.642,
+              "elbow": 5.356,
+              "w_flex": 4.545,
+              "w_roll": 3.514,
+              "grip": 6.175
+            }
+          }
+        },
+        "snail_swap": {
+          "exec12": {
+            "n": 108,
+            "mae": 2.889,
+            "rmse": 4.648,
+            "per_joint_mae": {
+              "pan": 1.43,
+              "lift": 3.623,
+              "elbow": 3.58,
+              "w_flex": 2.068,
+              "w_roll": 2.781,
+              "grip": 3.852
+            }
+          },
+          "grasp12": {
+            "n": 90,
+            "mae": 2.803,
+            "rmse": 4.581,
+            "per_joint_mae": {
+              "pan": 1.301,
+              "lift": 3.136,
+              "elbow": 3.122,
+              "w_flex": 1.989,
+              "w_roll": 2.731,
+              "grip": 4.54
+            }
+          },
+          "chunk50": {
+            "n": 108,
+            "mae": 5.308,
+            "rmse": 8.696,
+            "per_joint_mae": {
+              "pan": 2.31,
+              "lift": 6.51,
+              "elbow": 6.448,
+              "w_flex": 4.173,
+              "w_roll": 6.19,
+              "grip": 6.214
+            }
+          }
+        }
+      },
+      "per_ep": {
+        "D11_E065": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.214,
+          "grasp12_mae": 2.24,
+          "chunk50_mae": 4.191,
+          "wroll_grasp12_mae": 2.288,
+          "start_disp11_med": 26.29
+        },
+        "D11_E073": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.687,
+          "grasp12_mae": 2.241,
+          "chunk50_mae": 5.752,
+          "wroll_grasp12_mae": 1.592,
+          "start_disp11_med": 25.17
+        },
+        "D11_E082": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.22,
+          "grasp12_mae": 2.099,
+          "chunk50_mae": 4.056,
+          "wroll_grasp12_mae": 0.949,
+          "start_disp11_med": 23.24
+        },
+        "D11_E091": {
+          "bucket": "snail_std",
+          "exec12_mae": 1.995,
+          "grasp12_mae": 2.025,
+          "chunk50_mae": 3.563,
+          "wroll_grasp12_mae": 0.985,
+          "start_disp11_med": 17.82
+        },
+        "D14_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.209,
+          "grasp12_mae": 3.278,
+          "chunk50_mae": 6.433,
+          "wroll_grasp12_mae": 3.268,
+          "start_disp11_med": 22.64
+        },
+        "D14_E013": {
+          "bucket": "bear_std",
+          "exec12_mae": 2.828,
+          "grasp12_mae": 2.784,
+          "chunk50_mae": 5.489,
+          "wroll_grasp12_mae": 1.898,
+          "start_disp11_med": 27.61
+        },
+        "D14_E023": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.935,
+          "grasp12_mae": 2.987,
+          "chunk50_mae": 5.317,
+          "wroll_grasp12_mae": 1.082,
+          "start_disp11_med": 21.02
+        },
+        "D14_E032": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.347,
+          "grasp12_mae": 2.098,
+          "chunk50_mae": 4.269,
+          "wroll_grasp12_mae": 1.562,
+          "start_disp11_med": 22.27
+        },
+        "D14_E043": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.562,
+          "grasp12_mae": 2.539,
+          "chunk50_mae": 5.016,
+          "wroll_grasp12_mae": 2.318,
+          "start_disp11_med": 19.45
+        },
+        "D14_E052": {
+          "bucket": "snail_swap",
+          "exec12_mae": 3.187,
+          "grasp12_mae": 3.03,
+          "chunk50_mae": 5.571,
+          "wroll_grasp12_mae": 3.085,
+          "start_disp11_med": 25.17
+        }
+      }
+    },
+    "v3_ep35": {
+      "n_episodes": 10,
+      "n_samples": 586,
+      "step0": {
+        "n": 586,
+        "mae": 1.55,
+        "rmse": 2.432,
+        "per_joint_mae": {
+          "pan": 0.784,
+          "lift": 1.824,
+          "elbow": 2.093,
+          "w_flex": 1.396,
+          "w_roll": 1.248,
+          "grip": 1.957
+        }
+      },
+      "exec12": {
+        "n": 586,
+        "mae": 2.654,
+        "rmse": 4.459,
+        "per_joint_mae": {
+          "pan": 1.267,
+          "lift": 3.275,
+          "elbow": 3.415,
+          "w_flex": 2.421,
+          "w_roll": 2.083,
+          "grip": 3.465
+        }
+      },
+      "chunk50": {
+        "n": 586,
+        "mae": 5.129,
+        "rmse": 8.342,
+        "per_joint_mae": {
+          "pan": 1.959,
+          "lift": 5.989,
+          "elbow": 6.507,
+          "w_flex": 5.232,
+          "w_roll": 4.729,
+          "grip": 6.36
+        }
+      },
+      "start_phase_exec12": {
+        "n": 40,
+        "mae": 2.697,
+        "rmse": 4.525,
+        "per_joint_mae": {
+          "pan": 1.685,
+          "lift": 5.792,
+          "elbow": 4.484,
+          "w_flex": 2.231,
+          "w_roll": 1.51,
+          "grip": 0.482
+        }
+      },
+      "grasp_phase_exec12": {
+        "n": 468,
+        "mae": 2.574,
+        "rmse": 4.409,
+        "per_joint_mae": {
+          "pan": 1.193,
+          "lift": 2.605,
+          "elbow": 3.033,
+          "w_flex": 2.463,
+          "w_roll": 2.083,
+          "grip": 4.066
+        }
+      },
+      "rot_grasp_exec12": {
+        "n": 167,
+        "mae": 2.695,
+        "rmse": 4.214,
+        "per_joint_mae": {
+          "pan": 1.533,
+          "lift": 2.427,
+          "elbow": 2.737,
+          "w_flex": 2.431,
+          "w_roll": 2.988,
+          "grip": 4.054
+        }
+      },
+      "start_disp0_med": 6.35,
+      "start_disp11_med": 25.15,
+      "per_bucket": {
+        "bear_std": {
+          "exec12": {
+            "n": 149,
+            "mae": 2.969,
+            "rmse": 4.989,
+            "per_joint_mae": {
+              "pan": 1.581,
+              "lift": 2.989,
+              "elbow": 3.732,
+              "w_flex": 3.204,
+              "w_roll": 2.613,
+              "grip": 3.695
+            }
+          },
+          "grasp12": {
+            "n": 127,
+            "mae": 2.995,
+            "rmse": 5.032,
+            "per_joint_mae": {
+              "pan": 1.601,
+              "lift": 2.512,
+              "elbow": 3.544,
+              "w_flex": 3.324,
+              "w_roll": 2.755,
+              "grip": 4.234
+            }
+          },
+          "chunk50": {
+            "n": 149,
+            "mae": 5.893,
+            "rmse": 9.407,
+            "per_joint_mae": {
+              "pan": 2.425,
+              "lift": 6.001,
+              "elbow": 7.356,
+              "w_flex": 6.857,
+              "w_roll": 6.177,
+              "grip": 6.54
+            }
+          }
+        },
+        "bear_swap": {
+          "exec12": {
+            "n": 107,
+            "mae": 2.678,
+            "rmse": 4.614,
+            "per_joint_mae": {
+              "pan": 1.224,
+              "lift": 3.323,
+              "elbow": 3.512,
+              "w_flex": 2.736,
+              "w_roll": 1.583,
+              "grip": 3.689
+            }
+          },
+          "grasp12": {
+            "n": 84,
+            "mae": 2.531,
+            "rmse": 4.489,
+            "per_joint_mae": {
+              "pan": 1.008,
+              "lift": 2.422,
+              "elbow": 3.05,
+              "w_flex": 2.813,
+              "w_roll": 1.412,
+              "grip": 4.479
+            }
+          },
+          "chunk50": {
+            "n": 107,
+            "mae": 4.939,
+            "rmse": 7.823,
+            "per_joint_mae": {
+              "pan": 1.838,
+              "lift": 5.583,
+              "elbow": 6.263,
+              "w_flex": 5.791,
+              "w_roll": 3.326,
+              "grip": 6.836
+            }
+          }
+        },
+        "snail_std": {
+          "exec12": {
+            "n": 222,
+            "mae": 2.314,
+            "rmse": 3.803,
+            "per_joint_mae": {
+              "pan": 0.978,
+              "lift": 3.279,
+              "elbow": 3.061,
+              "w_flex": 1.925,
+              "w_roll": 1.663,
+              "grip": 2.979
+            }
+          },
+          "grasp12": {
+            "n": 167,
+            "mae": 2.128,
+            "rmse": 3.582,
+            "per_joint_mae": {
+              "pan": 0.895,
+              "lift": 2.449,
+              "elbow": 2.51,
+              "w_flex": 1.887,
+              "w_roll": 1.586,
+              "grip": 3.44
+            }
+          },
+          "chunk50": {
+            "n": 222,
+            "mae": 4.573,
+            "rmse": 7.354,
+            "per_joint_mae": {
+              "pan": 1.52,
+              "lift": 5.903,
+              "elbow": 6.092,
+              "w_flex": 4.406,
+              "w_roll": 3.633,
+              "grip": 5.886
+            }
+          }
+        },
+        "snail_swap": {
+          "exec12": {
+            "n": 108,
+            "mae": 2.891,
+            "rmse": 4.756,
+            "per_joint_mae": {
+              "pan": 1.464,
+              "lift": 3.62,
+              "elbow": 3.606,
+              "w_flex": 2.033,
+              "w_roll": 2.702,
+              "grip": 3.919
+            }
+          },
+          "grasp12": {
+            "n": 90,
+            "mae": 2.834,
+            "rmse": 4.753,
+            "per_joint_mae": {
+              "pan": 1.33,
+              "lift": 3.195,
+              "elbow": 3.249,
+              "w_flex": 1.967,
+              "w_roll": 2.664,
+              "grip": 4.596
+            }
+          },
+          "chunk50": {
+            "n": 108,
+            "mae": 5.367,
+            "rmse": 9.095,
+            "per_joint_mae": {
+              "pan": 2.314,
+              "lift": 6.55,
+              "elbow": 6.388,
+              "w_flex": 4.046,
+              "w_roll": 6.302,
+              "grip": 6.603
+            }
+          }
+        }
+      },
+      "per_ep": {
+        "D11_E065": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.151,
+          "grasp12_mae": 2.17,
+          "chunk50_mae": 4.141,
+          "wroll_grasp12_mae": 2.271,
+          "start_disp11_med": 31.1
+        },
+        "D11_E073": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.865,
+          "grasp12_mae": 2.308,
+          "chunk50_mae": 6.168,
+          "wroll_grasp12_mae": 1.762,
+          "start_disp11_med": 27.24
+        },
+        "D11_E082": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.203,
+          "grasp12_mae": 1.994,
+          "chunk50_mae": 4.212,
+          "wroll_grasp12_mae": 0.922,
+          "start_disp11_med": 24.61
+        },
+        "D11_E091": {
+          "bucket": "snail_std",
+          "exec12_mae": 1.974,
+          "grasp12_mae": 2.011,
+          "chunk50_mae": 3.55,
+          "wroll_grasp12_mae": 1.02,
+          "start_disp11_med": 18.1
+        },
+        "D14_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.095,
+          "grasp12_mae": 3.186,
+          "chunk50_mae": 6.203,
+          "wroll_grasp12_mae": 3.302,
+          "start_disp11_med": 22.65
+        },
+        "D14_E013": {
+          "bucket": "bear_std",
+          "exec12_mae": 2.805,
+          "grasp12_mae": 2.717,
+          "chunk50_mae": 5.482,
+          "wroll_grasp12_mae": 1.958,
+          "start_disp11_med": 30.47
+        },
+        "D14_E023": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.976,
+          "grasp12_mae": 3.052,
+          "chunk50_mae": 5.556,
+          "wroll_grasp12_mae": 1.103,
+          "start_disp11_med": 22.03
+        },
+        "D14_E032": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.425,
+          "grasp12_mae": 2.118,
+          "chunk50_mae": 4.424,
+          "wroll_grasp12_mae": 1.657,
+          "start_disp11_med": 24.4
+        },
+        "D14_E043": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.572,
+          "grasp12_mae": 2.58,
+          "chunk50_mae": 4.804,
+          "wroll_grasp12_mae": 2.266,
+          "start_disp11_med": 22.26
+        },
+        "D14_E052": {
+          "bucket": "snail_swap",
+          "exec12_mae": 3.181,
+          "grasp12_mae": 3.051,
+          "chunk50_mae": 5.878,
+          "wroll_grasp12_mae": 3.005,
+          "start_disp11_med": 27.57
+        }
+      }
+    },
+    "v3_ep50": {
+      "n_episodes": 10,
+      "n_samples": 586,
+      "step0": {
+        "n": 586,
+        "mae": 1.5,
+        "rmse": 2.36,
+        "per_joint_mae": {
+          "pan": 0.775,
+          "lift": 1.727,
+          "elbow": 1.94,
+          "w_flex": 1.421,
+          "w_roll": 1.219,
+          "grip": 1.915
+        }
+      },
+      "exec12": {
+        "n": 586,
+        "mae": 2.568,
+        "rmse": 4.314,
+        "per_joint_mae": {
+          "pan": 1.244,
+          "lift": 3.084,
+          "elbow": 3.177,
+          "w_flex": 2.457,
+          "w_roll": 2.044,
+          "grip": 3.399
+        }
+      },
+      "chunk50": {
+        "n": 586,
+        "mae": 4.928,
+        "rmse": 8.052,
+        "per_joint_mae": {
+          "pan": 1.906,
+          "lift": 5.616,
+          "elbow": 5.938,
+          "w_flex": 5.247,
+          "w_roll": 4.653,
+          "grip": 6.209
+        }
+      },
+      "start_phase_exec12": {
+        "n": 40,
+        "mae": 2.659,
+        "rmse": 4.447,
+        "per_joint_mae": {
+          "pan": 1.63,
+          "lift": 5.744,
+          "elbow": 4.443,
+          "w_flex": 2.213,
+          "w_roll": 1.448,
+          "grip": 0.479
+        }
+      },
+      "grasp_phase_exec12": {
+        "n": 468,
+        "mae": 2.503,
+        "rmse": 4.296,
+        "per_joint_mae": {
+          "pan": 1.187,
+          "lift": 2.488,
+          "elbow": 2.807,
+          "w_flex": 2.52,
+          "w_roll": 2.036,
+          "grip": 3.98
+        }
+      },
+      "rot_grasp_exec12": {
+        "n": 167,
+        "mae": 2.645,
+        "rmse": 4.168,
+        "per_joint_mae": {
+          "pan": 1.511,
+          "lift": 2.32,
+          "elbow": 2.682,
+          "w_flex": 2.546,
+          "w_roll": 2.87,
+          "grip": 3.938
+        }
+      },
+      "start_disp0_med": 5.94,
+      "start_disp11_med": 25.69,
+      "per_bucket": {
+        "bear_std": {
+          "exec12": {
+            "n": 149,
+            "mae": 2.921,
+            "rmse": 4.925,
+            "per_joint_mae": {
+              "pan": 1.553,
+              "lift": 2.81,
+              "elbow": 3.622,
+              "w_flex": 3.187,
+              "w_roll": 2.641,
+              "grip": 3.712
+            }
+          },
+          "grasp12": {
+            "n": 127,
+            "mae": 2.969,
+            "rmse": 5.018,
+            "per_joint_mae": {
+              "pan": 1.58,
+              "lift": 2.424,
+              "elbow": 3.461,
+              "w_flex": 3.315,
+              "w_roll": 2.774,
+              "grip": 4.261
+            }
+          },
+          "chunk50": {
+            "n": 149,
+            "mae": 5.785,
+            "rmse": 9.39,
+            "per_joint_mae": {
+              "pan": 2.372,
+              "lift": 5.609,
+              "elbow": 6.996,
+              "w_flex": 6.806,
+              "w_roll": 6.601,
+              "grip": 6.328
+            }
+          }
+        },
+        "bear_swap": {
+          "exec12": {
+            "n": 107,
+            "mae": 2.509,
+            "rmse": 4.179,
+            "per_joint_mae": {
+              "pan": 1.23,
+              "lift": 3.004,
+              "elbow": 3.207,
+              "w_flex": 2.733,
+              "w_roll": 1.581,
+              "grip": 3.3
+            }
+          },
+          "grasp12": {
+            "n": 84,
+            "mae": 2.372,
+            "rmse": 4.038,
+            "per_joint_mae": {
+              "pan": 1.024,
+              "lift": 2.248,
+              "elbow": 2.734,
+              "w_flex": 2.815,
+              "w_roll": 1.443,
+              "grip": 3.969
+            }
+          },
+          "chunk50": {
+            "n": 107,
+            "mae": 4.639,
+            "rmse": 7.317,
+            "per_joint_mae": {
+              "pan": 1.811,
+              "lift": 5.083,
+              "elbow": 5.477,
+              "w_flex": 5.696,
+              "w_roll": 3.21,
+              "grip": 6.554
+            }
+          }
+        },
+        "snail_std": {
+          "exec12": {
+            "n": 222,
+            "mae": 2.234,
+            "rmse": 3.743,
+            "per_joint_mae": {
+              "pan": 0.928,
+              "lift": 3.094,
+              "elbow": 2.719,
+              "w_flex": 2.044,
+              "w_roll": 1.596,
+              "grip": 3.026
+            }
+          },
+          "grasp12": {
+            "n": 167,
+            "mae": 2.076,
+            "rmse": 3.601,
+            "per_joint_mae": {
+              "pan": 0.874,
+              "lift": 2.366,
+              "elbow": 2.196,
+              "w_flex": 2.064,
+              "w_roll": 1.46,
+              "grip": 3.498
+            }
+          },
+          "chunk50": {
+            "n": 222,
+            "mae": 4.375,
+            "rmse": 7.071,
+            "per_joint_mae": {
+              "pan": 1.456,
+              "lift": 5.544,
+              "elbow": 5.334,
+              "w_flex": 4.531,
+              "w_roll": 3.415,
+              "grip": 5.97
+            }
+          }
+        },
+        "snail_swap": {
+          "exec12": {
+            "n": 108,
+            "mae": 2.816,
+            "rmse": 4.618,
+            "per_joint_mae": {
+              "pan": 1.475,
+              "lift": 3.523,
+              "elbow": 3.468,
+              "w_flex": 2.012,
+              "w_roll": 2.592,
+              "grip": 3.827
+            }
+          },
+          "grasp12": {
+            "n": 90,
+            "mae": 2.746,
+            "rmse": 4.58,
+            "per_joint_mae": {
+              "pan": 1.353,
+              "lift": 3.027,
+              "elbow": 3.068,
+              "w_flex": 1.95,
+              "w_roll": 2.598,
+              "grip": 4.48
+            }
+          },
+          "chunk50": {
+            "n": 108,
+            "mae": 5.125,
+            "rmse": 8.549,
+            "per_joint_mae": {
+              "pan": 2.261,
+              "lift": 6.304,
+              "elbow": 6.119,
+              "w_flex": 4.037,
+              "w_roll": 5.838,
+              "grip": 6.191
+            }
+          }
+        }
+      },
+      "per_ep": {
+        "D11_E065": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.17,
+          "grasp12_mae": 2.162,
+          "chunk50_mae": 4.106,
+          "wroll_grasp12_mae": 2.124,
+          "start_disp11_med": 32.8
+        },
+        "D11_E073": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.681,
+          "grasp12_mae": 2.18,
+          "chunk50_mae": 5.729,
+          "wroll_grasp12_mae": 1.609,
+          "start_disp11_med": 28.26
+        },
+        "D11_E082": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.168,
+          "grasp12_mae": 2.057,
+          "chunk50_mae": 3.97,
+          "wroll_grasp12_mae": 0.84,
+          "start_disp11_med": 25.47
+        },
+        "D11_E091": {
+          "bucket": "snail_std",
+          "exec12_mae": 1.867,
+          "grasp12_mae": 1.902,
+          "chunk50_mae": 3.455,
+          "wroll_grasp12_mae": 0.915,
+          "start_disp11_med": 17.12
+        },
+        "D14_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.116,
+          "grasp12_mae": 3.212,
+          "chunk50_mae": 6.302,
+          "wroll_grasp12_mae": 3.337,
+          "start_disp11_med": 25.51
+        },
+        "D14_E013": {
+          "bucket": "bear_std",
+          "exec12_mae": 2.667,
+          "grasp12_mae": 2.615,
+          "chunk50_mae": 5.1,
+          "wroll_grasp12_mae": 1.952,
+          "start_disp11_med": 31.02
+        },
+        "D14_E023": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.733,
+          "grasp12_mae": 2.765,
+          "chunk50_mae": 5.137,
+          "wroll_grasp12_mae": 1.152,
+          "start_disp11_med": 20.79
+        },
+        "D14_E032": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.319,
+          "grasp12_mae": 2.062,
+          "chunk50_mae": 4.222,
+          "wroll_grasp12_mae": 1.674,
+          "start_disp11_med": 23.64
+        },
+        "D14_E043": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.562,
+          "grasp12_mae": 2.568,
+          "chunk50_mae": 4.723,
+          "wroll_grasp12_mae": 2.358,
+          "start_disp11_med": 24.32
+        },
+        "D14_E052": {
+          "bucket": "snail_swap",
+          "exec12_mae": 3.048,
+          "grasp12_mae": 2.898,
+          "chunk50_mae": 5.489,
+          "wroll_grasp12_mae": 2.805,
+          "start_disp11_med": 27.42
+        }
+      }
+    }
+  },
+  "bench_3way_1211_4ep": {
+    "v0": {
+      "n_episodes": 4,
+      "n_samples": 222,
+      "step0": {
+        "n": 222,
+        "mae": 1.296,
+        "rmse": 2.052,
+        "per_joint_mae": {
+          "pan": 0.571,
+          "lift": 1.668,
+          "elbow": 1.765,
+          "w_flex": 1.214,
+          "w_roll": 0.795,
+          "grip": 1.761
+        }
+      },
+      "exec12": {
+        "n": 222,
+        "mae": 2.326,
+        "rmse": 3.855,
+        "per_joint_mae": {
+          "pan": 0.893,
+          "lift": 3.331,
+          "elbow": 3.186,
+          "w_flex": 1.98,
+          "w_roll": 1.452,
+          "grip": 3.114
+        }
+      },
+      "chunk50": {
+        "n": 222,
+        "mae": 4.595,
+        "rmse": 7.721,
+        "per_joint_mae": {
+          "pan": 1.371,
+          "lift": 6.66,
+          "elbow": 6.376,
+          "w_flex": 4.116,
+          "w_roll": 3.018,
+          "grip": 6.029
+        }
+      },
+      "start_phase_exec12": {
+        "n": 16,
+        "mae": 2.457,
+        "rmse": 4.104,
+        "per_joint_mae": {
+          "pan": 1.357,
+          "lift": 4.97,
+          "elbow": 4.677,
+          "w_flex": 2.161,
+          "w_roll": 1.274,
+          "grip": 0.305
+        }
+      },
+      "grasp_phase_exec12": {
+        "n": 167,
+        "mae": 2.168,
+        "rmse": 3.698,
+        "per_joint_mae": {
+          "pan": 0.851,
+          "lift": 2.614,
+          "elbow": 2.616,
+          "w_flex": 1.953,
+          "w_roll": 1.308,
+          "grip": 3.666
+        }
+      },
+      "rot_grasp_exec12": {
+        "n": 50,
+        "mae": 2.102,
+        "rmse": 3.544,
+        "per_joint_mae": {
+          "pan": 0.988,
+          "lift": 2.339,
+          "elbow": 2.078,
+          "w_flex": 2.256,
+          "w_roll": 1.579,
+          "grip": 3.369
+        }
+      },
+      "start_disp0_med": 4.36,
+      "start_disp11_med": 20.49,
+      "per_bucket": {
+        "snail_std": {
+          "exec12": {
+            "n": 222,
+            "mae": 2.326,
+            "rmse": 3.855,
+            "per_joint_mae": {
+              "pan": 0.893,
+              "lift": 3.331,
+              "elbow": 3.186,
+              "w_flex": 1.98,
+              "w_roll": 1.452,
+              "grip": 3.114
+            }
+          },
+          "grasp12": {
+            "n": 167,
+            "mae": 2.168,
+            "rmse": 3.698,
+            "per_joint_mae": {
+              "pan": 0.851,
+              "lift": 2.614,
+              "elbow": 2.616,
+              "w_flex": 1.953,
+              "w_roll": 1.308,
+              "grip": 3.666
+            }
+          },
+          "chunk50": {
+            "n": 222,
+            "mae": 4.595,
+            "rmse": 7.721,
+            "per_joint_mae": {
+              "pan": 1.371,
+              "lift": 6.66,
+              "elbow": 6.376,
+              "w_flex": 4.116,
+              "w_roll": 3.018,
+              "grip": 6.029
+            }
+          }
+        }
+      },
+      "per_ep": {
+        "D11_E065": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.301,
+          "grasp12_mae": 2.262,
+          "chunk50_mae": 4.279,
+          "wroll_grasp12_mae": 1.865,
+          "start_disp11_med": 14.65
+        },
+        "D11_E073": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.79,
+          "grasp12_mae": 2.435,
+          "chunk50_mae": 6.111,
+          "wroll_grasp12_mae": 1.372,
+          "start_disp11_med": 24.83
+        },
+        "D11_E082": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.14,
+          "grasp12_mae": 1.909,
+          "chunk50_mae": 4.245,
+          "wroll_grasp12_mae": 0.82,
+          "start_disp11_med": 10.63
+        },
+        "D11_E091": {
+          "bucket": "snail_std",
+          "exec12_mae": 1.974,
+          "grasp12_mae": 1.992,
+          "chunk50_mae": 3.518,
+          "wroll_grasp12_mae": 0.884,
+          "start_disp11_med": 12.98
+        }
+      }
+    },
+    "v2": {
+      "n_episodes": 4,
+      "n_samples": 222,
+      "step0": {
+        "n": 222,
+        "mae": 1.297,
+        "rmse": 2.067,
+        "per_joint_mae": {
+          "pan": 0.55,
+          "lift": 1.691,
+          "elbow": 1.827,
+          "w_flex": 1.158,
+          "w_roll": 0.919,
+          "grip": 1.638
+        }
+      },
+      "exec12": {
+        "n": 222,
+        "mae": 2.237,
+        "rmse": 3.696,
+        "per_joint_mae": {
+          "pan": 0.869,
+          "lift": 3.119,
+          "elbow": 3.028,
+          "w_flex": 1.919,
+          "w_roll": 1.431,
+          "grip": 3.054
+        }
+      },
+      "chunk50": {
+        "n": 222,
+        "mae": 4.554,
+        "rmse": 7.534,
+        "per_joint_mae": {
+          "pan": 1.344,
+          "lift": 5.947,
+          "elbow": 6.09,
+          "w_flex": 4.65,
+          "w_roll": 2.873,
+          "grip": 6.421
+        }
+      },
+      "start_phase_exec12": {
+        "n": 16,
+        "mae": 1.934,
+        "rmse": 2.909,
+        "per_joint_mae": {
+          "pan": 1.164,
+          "lift": 3.873,
+          "elbow": 2.599,
+          "w_flex": 2.237,
+          "w_roll": 1.172,
+          "grip": 0.561
+        }
+      },
+      "grasp_phase_exec12": {
+        "n": 167,
+        "mae": 2.09,
+        "rmse": 3.542,
+        "per_joint_mae": {
+          "pan": 0.825,
+          "lift": 2.364,
+          "elbow": 2.587,
+          "w_flex": 1.933,
+          "w_roll": 1.358,
+          "grip": 3.474
+        }
+      },
+      "rot_grasp_exec12": {
+        "n": 50,
+        "mae": 1.976,
+        "rmse": 3.141,
+        "per_joint_mae": {
+          "pan": 1.034,
+          "lift": 2.082,
+          "elbow": 2.044,
+          "w_flex": 2.337,
+          "w_roll": 1.483,
+          "grip": 2.874
+        }
+      },
+      "start_disp0_med": 6.43,
+      "start_disp11_med": 26.59,
+      "per_bucket": {
+        "snail_std": {
+          "exec12": {
+            "n": 222,
+            "mae": 2.237,
+            "rmse": 3.696,
+            "per_joint_mae": {
+              "pan": 0.869,
+              "lift": 3.119,
+              "elbow": 3.028,
+              "w_flex": 1.919,
+              "w_roll": 1.431,
+              "grip": 3.054
+            }
+          },
+          "grasp12": {
+            "n": 167,
+            "mae": 2.09,
+            "rmse": 3.542,
+            "per_joint_mae": {
+              "pan": 0.825,
+              "lift": 2.364,
+              "elbow": 2.587,
+              "w_flex": 1.933,
+              "w_roll": 1.358,
+              "grip": 3.474
+            }
+          },
+          "chunk50": {
+            "n": 222,
+            "mae": 4.554,
+            "rmse": 7.534,
+            "per_joint_mae": {
+              "pan": 1.344,
+              "lift": 5.947,
+              "elbow": 6.09,
+              "w_flex": 4.65,
+              "w_roll": 2.873,
+              "grip": 6.421
+            }
+          }
+        }
+      },
+      "per_ep": {
+        "D11_E065": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.111,
+          "grasp12_mae": 2.115,
+          "chunk50_mae": 4.395,
+          "wroll_grasp12_mae": 1.711,
+          "start_disp11_med": 26.79
+        },
+        "D11_E073": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.861,
+          "grasp12_mae": 2.433,
+          "chunk50_mae": 6.259,
+          "wroll_grasp12_mae": 1.563,
+          "start_disp11_med": 27.29
+        },
+        "D11_E082": {
+          "bucket": "snail_std",
+          "exec12_mae": 1.959,
+          "grasp12_mae": 1.877,
+          "chunk50_mae": 3.658,
+          "wroll_grasp12_mae": 0.855,
+          "start_disp11_med": 28.1
+        },
+        "D11_E091": {
+          "bucket": "snail_std",
+          "exec12_mae": 1.882,
+          "grasp12_mae": 1.907,
+          "chunk50_mae": 3.431,
+          "wroll_grasp12_mae": 1.066,
+          "start_disp11_med": 20.32
+        }
+      }
+    },
+    "v3_ep30": {
+      "n_episodes": 4,
+      "n_samples": 222,
+      "step0": {
+        "n": 222,
+        "mae": 1.324,
+        "rmse": 2.086,
+        "per_joint_mae": {
+          "pan": 0.582,
+          "lift": 1.728,
+          "elbow": 1.837,
+          "w_flex": 1.214,
+          "w_roll": 0.893,
+          "grip": 1.687
+        }
+      },
+      "exec12": {
+        "n": 222,
+        "mae": 2.291,
+        "rmse": 3.72,
+        "per_joint_mae": {
+          "pan": 0.944,
+          "lift": 3.149,
+          "elbow": 2.858,
+          "w_flex": 2.041,
+          "w_roll": 1.652,
+          "grip": 3.101
+        }
+      },
+      "chunk50": {
+        "n": 222,
+        "mae": 4.448,
+        "rmse": 7.136,
+        "per_joint_mae": {
+          "pan": 1.458,
+          "lift": 5.642,
+          "elbow": 5.356,
+          "w_flex": 4.545,
+          "w_roll": 3.514,
+          "grip": 6.175
+        }
+      },
+      "start_phase_exec12": {
+        "n": 16,
+        "mae": 2.114,
+        "rmse": 3.159,
+        "per_joint_mae": {
+          "pan": 1.394,
+          "lift": 3.981,
+          "elbow": 3.156,
+          "w_flex": 2.426,
+          "w_roll": 1.193,
+          "grip": 0.531
+        }
+      },
+      "grasp_phase_exec12": {
+        "n": 167,
+        "mae": 2.158,
+        "rmse": 3.619,
+        "per_joint_mae": {
+          "pan": 0.879,
+          "lift": 2.511,
+          "elbow": 2.412,
+          "w_flex": 2.056,
+          "w_roll": 1.548,
+          "grip": 3.538
+        }
+      },
+      "rot_grasp_exec12": {
+        "n": 50,
+        "mae": 2.134,
+        "rmse": 3.232,
+        "per_joint_mae": {
+          "pan": 1.009,
+          "lift": 2.35,
+          "elbow": 2.231,
+          "w_flex": 2.588,
+          "w_roll": 2.027,
+          "grip": 2.599
+        }
+      },
+      "start_disp0_med": 5.28,
+      "start_disp11_med": 24.76,
+      "per_bucket": {
+        "snail_std": {
+          "exec12": {
+            "n": 222,
+            "mae": 2.291,
+            "rmse": 3.72,
+            "per_joint_mae": {
+              "pan": 0.944,
+              "lift": 3.149,
+              "elbow": 2.858,
+              "w_flex": 2.041,
+              "w_roll": 1.652,
+              "grip": 3.101
+            }
+          },
+          "grasp12": {
+            "n": 167,
+            "mae": 2.158,
+            "rmse": 3.619,
+            "per_joint_mae": {
+              "pan": 0.879,
+              "lift": 2.511,
+              "elbow": 2.412,
+              "w_flex": 2.056,
+              "w_roll": 1.548,
+              "grip": 3.538
+            }
+          },
+          "chunk50": {
+            "n": 222,
+            "mae": 4.448,
+            "rmse": 7.136,
+            "per_joint_mae": {
+              "pan": 1.458,
+              "lift": 5.642,
+              "elbow": 5.356,
+              "w_flex": 4.545,
+              "w_roll": 3.514,
+              "grip": 6.175
+            }
+          }
+        }
+      },
+      "per_ep": {
+        "D11_E065": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.214,
+          "grasp12_mae": 2.24,
+          "chunk50_mae": 4.191,
+          "wroll_grasp12_mae": 2.288,
+          "start_disp11_med": 26.29
+        },
+        "D11_E073": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.687,
+          "grasp12_mae": 2.241,
+          "chunk50_mae": 5.752,
+          "wroll_grasp12_mae": 1.592,
+          "start_disp11_med": 25.17
+        },
+        "D11_E082": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.22,
+          "grasp12_mae": 2.099,
+          "chunk50_mae": 4.056,
+          "wroll_grasp12_mae": 0.949,
+          "start_disp11_med": 23.24
+        },
+        "D11_E091": {
+          "bucket": "snail_std",
+          "exec12_mae": 1.995,
+          "grasp12_mae": 2.025,
+          "chunk50_mae": 3.563,
+          "wroll_grasp12_mae": 0.985,
+          "start_disp11_med": 17.82
+        }
+      }
+    },
+    "v3_ep35": {
+      "n_episodes": 4,
+      "n_samples": 222,
+      "step0": {
+        "n": 222,
+        "mae": 1.33,
+        "rmse": 2.103,
+        "per_joint_mae": {
+          "pan": 0.591,
+          "lift": 1.774,
+          "elbow": 1.835,
+          "w_flex": 1.135,
+          "w_roll": 0.966,
+          "grip": 1.678
+        }
+      },
+      "exec12": {
+        "n": 222,
+        "mae": 2.314,
+        "rmse": 3.803,
+        "per_joint_mae": {
+          "pan": 0.978,
+          "lift": 3.279,
+          "elbow": 3.061,
+          "w_flex": 1.925,
+          "w_roll": 1.663,
+          "grip": 2.979
+        }
+      },
+      "chunk50": {
+        "n": 222,
+        "mae": 4.573,
+        "rmse": 7.354,
+        "per_joint_mae": {
+          "pan": 1.52,
+          "lift": 5.903,
+          "elbow": 6.092,
+          "w_flex": 4.406,
+          "w_roll": 3.633,
+          "grip": 5.886
+        }
+      },
+      "start_phase_exec12": {
+        "n": 16,
+        "mae": 2.16,
+        "rmse": 3.325,
+        "per_joint_mae": {
+          "pan": 1.497,
+          "lift": 4.39,
+          "elbow": 3.107,
+          "w_flex": 2.416,
+          "w_roll": 1.178,
+          "grip": 0.374
+        }
+      },
+      "grasp_phase_exec12": {
+        "n": 167,
+        "mae": 2.128,
+        "rmse": 3.582,
+        "per_joint_mae": {
+          "pan": 0.895,
+          "lift": 2.449,
+          "elbow": 2.51,
+          "w_flex": 1.887,
+          "w_roll": 1.586,
+          "grip": 3.44
+        }
+      },
+      "rot_grasp_exec12": {
+        "n": 50,
+        "mae": 2.091,
+        "rmse": 3.203,
+        "per_joint_mae": {
+          "pan": 1.012,
+          "lift": 2.326,
+          "elbow": 2.143,
+          "w_flex": 2.256,
+          "w_roll": 1.986,
+          "grip": 2.824
+        }
+      },
+      "start_disp0_med": 6.26,
+      "start_disp11_med": 26.65,
+      "per_bucket": {
+        "snail_std": {
+          "exec12": {
+            "n": 222,
+            "mae": 2.314,
+            "rmse": 3.803,
+            "per_joint_mae": {
+              "pan": 0.978,
+              "lift": 3.279,
+              "elbow": 3.061,
+              "w_flex": 1.925,
+              "w_roll": 1.663,
+              "grip": 2.979
+            }
+          },
+          "grasp12": {
+            "n": 167,
+            "mae": 2.128,
+            "rmse": 3.582,
+            "per_joint_mae": {
+              "pan": 0.895,
+              "lift": 2.449,
+              "elbow": 2.51,
+              "w_flex": 1.887,
+              "w_roll": 1.586,
+              "grip": 3.44
+            }
+          },
+          "chunk50": {
+            "n": 222,
+            "mae": 4.573,
+            "rmse": 7.354,
+            "per_joint_mae": {
+              "pan": 1.52,
+              "lift": 5.903,
+              "elbow": 6.092,
+              "w_flex": 4.406,
+              "w_roll": 3.633,
+              "grip": 5.886
+            }
+          }
+        }
+      },
+      "per_ep": {
+        "D11_E065": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.151,
+          "grasp12_mae": 2.17,
+          "chunk50_mae": 4.141,
+          "wroll_grasp12_mae": 2.271,
+          "start_disp11_med": 31.1
+        },
+        "D11_E073": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.865,
+          "grasp12_mae": 2.308,
+          "chunk50_mae": 6.168,
+          "wroll_grasp12_mae": 1.762,
+          "start_disp11_med": 27.24
+        },
+        "D11_E082": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.203,
+          "grasp12_mae": 1.994,
+          "chunk50_mae": 4.212,
+          "wroll_grasp12_mae": 0.922,
+          "start_disp11_med": 24.61
+        },
+        "D11_E091": {
+          "bucket": "snail_std",
+          "exec12_mae": 1.974,
+          "grasp12_mae": 2.011,
+          "chunk50_mae": 3.55,
+          "wroll_grasp12_mae": 1.02,
+          "start_disp11_med": 18.1
+        }
+      }
+    },
+    "v3_ep50": {
+      "n_episodes": 4,
+      "n_samples": 222,
+      "step0": {
+        "n": 222,
+        "mae": 1.274,
+        "rmse": 2.078,
+        "per_joint_mae": {
+          "pan": 0.581,
+          "lift": 1.65,
+          "elbow": 1.632,
+          "w_flex": 1.213,
+          "w_roll": 0.903,
+          "grip": 1.668
+        }
+      },
+      "exec12": {
+        "n": 222,
+        "mae": 2.234,
+        "rmse": 3.743,
+        "per_joint_mae": {
+          "pan": 0.928,
+          "lift": 3.094,
+          "elbow": 2.719,
+          "w_flex": 2.044,
+          "w_roll": 1.596,
+          "grip": 3.026
+        }
+      },
+      "chunk50": {
+        "n": 222,
+        "mae": 4.375,
+        "rmse": 7.071,
+        "per_joint_mae": {
+          "pan": 1.456,
+          "lift": 5.544,
+          "elbow": 5.334,
+          "w_flex": 4.531,
+          "w_roll": 3.415,
+          "grip": 5.97
+        }
+      },
+      "start_phase_exec12": {
+        "n": 16,
+        "mae": 2.159,
+        "rmse": 3.413,
+        "per_joint_mae": {
+          "pan": 1.396,
+          "lift": 4.429,
+          "elbow": 3.142,
+          "w_flex": 2.443,
+          "w_roll": 1.164,
+          "grip": 0.382
+        }
+      },
+      "grasp_phase_exec12": {
+        "n": 167,
+        "mae": 2.076,
+        "rmse": 3.601,
+        "per_joint_mae": {
+          "pan": 0.874,
+          "lift": 2.366,
+          "elbow": 2.196,
+          "w_flex": 2.064,
+          "w_roll": 1.46,
+          "grip": 3.498
+        }
+      },
+      "rot_grasp_exec12": {
+        "n": 50,
+        "mae": 2.032,
+        "rmse": 3.159,
+        "per_joint_mae": {
+          "pan": 0.995,
+          "lift": 2.218,
+          "elbow": 2.107,
+          "w_flex": 2.518,
+          "w_roll": 1.754,
+          "grip": 2.601
+        }
+      },
+      "start_disp0_med": 5.91,
+      "start_disp11_med": 25.89,
+      "per_bucket": {
+        "snail_std": {
+          "exec12": {
+            "n": 222,
+            "mae": 2.234,
+            "rmse": 3.743,
+            "per_joint_mae": {
+              "pan": 0.928,
+              "lift": 3.094,
+              "elbow": 2.719,
+              "w_flex": 2.044,
+              "w_roll": 1.596,
+              "grip": 3.026
+            }
+          },
+          "grasp12": {
+            "n": 167,
+            "mae": 2.076,
+            "rmse": 3.601,
+            "per_joint_mae": {
+              "pan": 0.874,
+              "lift": 2.366,
+              "elbow": 2.196,
+              "w_flex": 2.064,
+              "w_roll": 1.46,
+              "grip": 3.498
+            }
+          },
+          "chunk50": {
+            "n": 222,
+            "mae": 4.375,
+            "rmse": 7.071,
+            "per_joint_mae": {
+              "pan": 1.456,
+              "lift": 5.544,
+              "elbow": 5.334,
+              "w_flex": 4.531,
+              "w_roll": 3.415,
+              "grip": 5.97
+            }
+          }
+        }
+      },
+      "per_ep": {
+        "D11_E065": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.17,
+          "grasp12_mae": 2.162,
+          "chunk50_mae": 4.106,
+          "wroll_grasp12_mae": 2.124,
+          "start_disp11_med": 32.8
+        },
+        "D11_E073": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.681,
+          "grasp12_mae": 2.18,
+          "chunk50_mae": 5.729,
+          "wroll_grasp12_mae": 1.609,
+          "start_disp11_med": 28.26
+        },
+        "D11_E082": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.168,
+          "grasp12_mae": 2.057,
+          "chunk50_mae": 3.97,
+          "wroll_grasp12_mae": 0.84,
+          "start_disp11_med": 25.47
+        },
+        "D11_E091": {
+          "bucket": "snail_std",
+          "exec12_mae": 1.867,
+          "grasp12_mae": 1.902,
+          "chunk50_mae": 3.455,
+          "wroll_grasp12_mae": 0.915,
+          "start_disp11_med": 17.12
+        }
+      }
+    }
+  },
+  "bench_3way_1214_6ep": {
+    "v0": {
+      "n_episodes": 6,
+      "n_samples": 364,
+      "step0": {
+        "n": 364,
+        "mae": 2.05,
+        "rmse": 3.269,
+        "per_joint_mae": {
+          "pan": 1.007,
+          "lift": 2.127,
+          "elbow": 2.463,
+          "w_flex": 1.767,
+          "w_roll": 2.298,
+          "grip": 2.637
+        }
+      },
+      "exec12": {
+        "n": 364,
+        "mae": 3.425,
+        "rmse": 5.694,
+        "per_joint_mae": {
+          "pan": 1.606,
+          "lift": 3.61,
+          "elbow": 3.997,
+          "w_flex": 3.062,
+          "w_roll": 3.222,
+          "grip": 5.051
+        }
+      },
+      "chunk50": {
+        "n": 364,
+        "mae": 7.064,
+        "rmse": 11.85,
+        "per_joint_mae": {
+          "pan": 2.961,
+          "lift": 7.817,
+          "elbow": 8.058,
+          "w_flex": 6.634,
+          "w_roll": 7.11,
+          "grip": 9.806
+        }
+      },
+      "start_phase_exec12": {
+        "n": 24,
+        "mae": 3.373,
+        "rmse": 5.663,
+        "per_joint_mae": {
+          "pan": 1.969,
+          "lift": 7.127,
+          "elbow": 6.627,
+          "w_flex": 2.333,
+          "w_roll": 1.72,
+          "grip": 0.46
+        }
+      },
+      "grasp_phase_exec12": {
+        "n": 301,
+        "mae": 3.452,
+        "rmse": 5.801,
+        "per_joint_mae": {
+          "pan": 1.504,
+          "lift": 3.096,
+          "elbow": 3.62,
+          "w_flex": 3.13,
+          "w_roll": 3.452,
+          "grip": 5.91
+        }
+      },
+      "rot_grasp_exec12": {
+        "n": 117,
+        "mae": 3.913,
+        "rmse": 6.005,
+        "per_joint_mae": {
+          "pan": 1.974,
+          "lift": 2.835,
+          "elbow": 3.462,
+          "w_flex": 3.014,
+          "w_roll": 6.051,
+          "grip": 6.142
+        }
+      },
+      "start_disp0_med": 2.36,
+      "start_disp11_med": 9.82,
+      "per_bucket": {
+        "bear_std": {
+          "exec12": {
+            "n": 149,
+            "mae": 3.827,
+            "rmse": 6.303,
+            "per_joint_mae": {
+              "pan": 1.842,
+              "lift": 3.471,
+              "elbow": 4.5,
+              "w_flex": 3.639,
+              "w_roll": 4.223,
+              "grip": 5.285
+            }
+          },
+          "grasp12": {
+            "n": 127,
+            "mae": 3.957,
+            "rmse": 6.524,
+            "per_joint_mae": {
+              "pan": 1.786,
+              "lift": 3.093,
+              "elbow": 4.205,
+              "w_flex": 3.856,
+              "w_roll": 4.714,
+              "grip": 6.089
+            }
+          },
+          "chunk50": {
+            "n": 149,
+            "mae": 8.217,
+            "rmse": 13.245,
+            "per_joint_mae": {
+              "pan": 3.423,
+              "lift": 7.903,
+              "elbow": 8.506,
+              "w_flex": 7.838,
+              "w_roll": 9.57,
+              "grip": 12.059
+            }
+          }
+        },
+        "bear_swap": {
+          "exec12": {
+            "n": 107,
+            "mae": 2.937,
+            "rmse": 5.094,
+            "per_joint_mae": {
+              "pan": 1.254,
+              "lift": 3.366,
+              "elbow": 3.24,
+              "w_flex": 2.904,
+              "w_roll": 1.826,
+              "grip": 5.034
+            }
+          },
+          "grasp12": {
+            "n": 84,
+            "mae": 2.877,
+            "rmse": 5.083,
+            "per_joint_mae": {
+              "pan": 1.071,
+              "lift": 2.719,
+              "elbow": 2.91,
+              "w_flex": 2.897,
+              "w_roll": 1.705,
+              "grip": 5.958
+            }
+          },
+          "chunk50": {
+            "n": 107,
+            "mae": 5.705,
+            "rmse": 9.83,
+            "per_joint_mae": {
+              "pan": 2.067,
+              "lift": 6.74,
+              "elbow": 6.491,
+              "w_flex": 6.571,
+              "w_roll": 3.521,
+              "grip": 8.837
+            }
+          }
+        },
+        "snail_swap": {
+          "exec12": {
+            "n": 108,
+            "mae": 3.348,
+            "rmse": 5.352,
+            "per_joint_mae": {
+              "pan": 1.626,
+              "lift": 4.045,
+              "elbow": 4.047,
+              "w_flex": 2.416,
+              "w_roll": 3.212,
+              "grip": 4.741
+            }
+          },
+          "grasp12": {
+            "n": 90,
+            "mae": 3.267,
+            "rmse": 5.311,
+            "per_joint_mae": {
+              "pan": 1.507,
+              "lift": 3.451,
+              "elbow": 3.448,
+              "w_flex": 2.311,
+              "w_roll": 3.279,
+              "grip": 5.609
+            }
+          },
+          "chunk50": {
+            "n": 108,
+            "mae": 6.761,
+            "rmse": 11.561,
+            "per_joint_mae": {
+              "pan": 3.184,
+              "lift": 8.761,
+              "elbow": 8.97,
+              "w_flex": 4.97,
+              "w_roll": 7.143,
+              "grip": 7.537
+            }
+          }
+        }
+      },
+      "per_ep": {
+        "D14_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 4.347,
+          "grasp12_mae": 4.45,
+          "chunk50_mae": 9.479,
+          "wroll_grasp12_mae": 6.725,
+          "start_disp11_med": 12.37
+        },
+        "D14_E013": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.15,
+          "grasp12_mae": 3.238,
+          "chunk50_mae": 6.543,
+          "wroll_grasp12_mae": 1.781,
+          "start_disp11_med": 15.23
+        },
+        "D14_E023": {
+          "bucket": "bear_swap",
+          "exec12_mae": 3.171,
+          "grasp12_mae": 3.31,
+          "chunk50_mae": 6.11,
+          "wroll_grasp12_mae": 0.932,
+          "start_disp11_med": 18.82
+        },
+        "D14_E032": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.739,
+          "grasp12_mae": 2.534,
+          "chunk50_mae": 5.366,
+          "wroll_grasp12_mae": 2.316,
+          "start_disp11_med": 11.34
+        },
+        "D14_E043": {
+          "bucket": "snail_swap",
+          "exec12_mae": 3.044,
+          "grasp12_mae": 2.967,
+          "chunk50_mae": 6.794,
+          "wroll_grasp12_mae": 1.772,
+          "start_disp11_med": 7.05
+        },
+        "D14_E052": {
+          "bucket": "snail_swap",
+          "exec12_mae": 3.626,
+          "grasp12_mae": 3.524,
+          "chunk50_mae": 6.731,
+          "wroll_grasp12_mae": 4.569,
+          "start_disp11_med": 10.05
+        }
+      }
+    },
+    "v2": {
+      "n_episodes": 6,
+      "n_samples": 364,
+      "step0": {
+        "n": 364,
+        "mae": 2.004,
+        "rmse": 3.188,
+        "per_joint_mae": {
+          "pan": 0.991,
+          "lift": 1.945,
+          "elbow": 2.446,
+          "w_flex": 1.901,
+          "w_roll": 1.927,
+          "grip": 2.818
+        }
+      },
+      "exec12": {
+        "n": 364,
+        "mae": 3.289,
+        "rmse": 5.516,
+        "per_joint_mae": {
+          "pan": 1.588,
+          "lift": 3.31,
+          "elbow": 3.819,
+          "w_flex": 3.093,
+          "w_roll": 2.792,
+          "grip": 5.133
+        }
+      },
+      "chunk50": {
+        "n": 364,
+        "mae": 6.308,
+        "rmse": 10.322,
+        "per_joint_mae": {
+          "pan": 2.613,
+          "lift": 6.431,
+          "elbow": 6.684,
+          "w_flex": 6.521,
+          "w_roll": 6.454,
+          "grip": 9.147
+        }
+      },
+      "start_phase_exec12": {
+        "n": 24,
+        "mae": 3.173,
+        "rmse": 4.983,
+        "per_joint_mae": {
+          "pan": 2.181,
+          "lift": 6.343,
+          "elbow": 5.718,
+          "w_flex": 2.371,
+          "w_roll": 1.739,
+          "grip": 0.684
+        }
+      },
+      "grasp_phase_exec12": {
+        "n": 301,
+        "mae": 3.3,
+        "rmse": 5.635,
+        "per_joint_mae": {
+          "pan": 1.452,
+          "lift": 2.839,
+          "elbow": 3.535,
+          "w_flex": 3.189,
+          "w_roll": 2.916,
+          "grip": 5.867
+        }
+      },
+      "rot_grasp_exec12": {
+        "n": 117,
+        "mae": 3.74,
+        "rmse": 5.845,
+        "per_joint_mae": {
+          "pan": 1.897,
+          "lift": 2.699,
+          "elbow": 3.699,
+          "w_flex": 3.281,
+          "w_roll": 4.778,
+          "grip": 6.089
+        }
+      },
+      "start_disp0_med": 7.73,
+      "start_disp11_med": 26.32,
+      "per_bucket": {
+        "bear_std": {
+          "exec12": {
+            "n": 149,
+            "mae": 3.696,
+            "rmse": 6.154,
+            "per_joint_mae": {
+              "pan": 1.829,
+              "lift": 2.969,
+              "elbow": 4.346,
+              "w_flex": 3.832,
+              "w_roll": 3.542,
+              "grip": 5.657
+            }
+          },
+          "grasp12": {
+            "n": 127,
+            "mae": 3.779,
+            "rmse": 6.377,
+            "per_joint_mae": {
+              "pan": 1.656,
+              "lift": 2.593,
+              "elbow": 4.09,
+              "w_flex": 4.0,
+              "w_roll": 3.812,
+              "grip": 6.522
+            }
+          },
+          "chunk50": {
+            "n": 149,
+            "mae": 7.348,
+            "rmse": 11.694,
+            "per_joint_mae": {
+              "pan": 3.03,
+              "lift": 6.615,
+              "elbow": 7.243,
+              "w_flex": 8.19,
+              "w_roll": 8.599,
+              "grip": 10.41
+            }
+          }
+        },
+        "bear_swap": {
+          "exec12": {
+            "n": 107,
+            "mae": 2.942,
+            "rmse": 5.075,
+            "per_joint_mae": {
+              "pan": 1.203,
+              "lift": 3.373,
+              "elbow": 3.329,
+              "w_flex": 2.795,
+              "w_roll": 1.521,
+              "grip": 5.432
+            }
+          },
+          "grasp12": {
+            "n": 84,
+            "mae": 2.86,
+            "rmse": 5.054,
+            "per_joint_mae": {
+              "pan": 1.052,
+              "lift": 2.802,
+              "elbow": 3.051,
+              "w_flex": 2.916,
+              "w_roll": 1.38,
+              "grip": 5.959
+            }
+          },
+          "chunk50": {
+            "n": 107,
+            "mae": 5.431,
+            "rmse": 8.927,
+            "per_joint_mae": {
+              "pan": 1.845,
+              "lift": 6.153,
+              "elbow": 6.081,
+              "w_flex": 6.129,
+              "w_roll": 2.973,
+              "grip": 9.406
+            }
+          }
+        },
+        "snail_swap": {
+          "exec12": {
+            "n": 108,
+            "mae": 3.066,
+            "rmse": 4.968,
+            "per_joint_mae": {
+              "pan": 1.636,
+              "lift": 3.722,
+              "elbow": 3.571,
+              "w_flex": 2.356,
+              "w_roll": 3.009,
+              "grip": 4.103
+            }
+          },
+          "grasp12": {
+            "n": 90,
+            "mae": 3.025,
+            "rmse": 4.981,
+            "per_joint_mae": {
+              "pan": 1.533,
+              "lift": 3.226,
+              "elbow": 3.193,
+              "w_flex": 2.286,
+              "w_roll": 3.069,
+              "grip": 4.845
+            }
+          },
+          "chunk50": {
+            "n": 108,
+            "mae": 5.689,
+            "rmse": 9.482,
+            "per_joint_mae": {
+              "pan": 2.778,
+              "lift": 6.443,
+              "elbow": 6.48,
+              "w_flex": 4.517,
+              "w_roll": 6.834,
+              "grip": 7.081
+            }
+          }
+        }
+      },
+      "per_ep": {
+        "D14_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 4.158,
+          "grasp12_mae": 4.262,
+          "chunk50_mae": 8.56,
+          "wroll_grasp12_mae": 5.316,
+          "start_disp11_med": 24.87
+        },
+        "D14_E013": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.095,
+          "grasp12_mae": 3.074,
+          "chunk50_mae": 5.74,
+          "wroll_grasp12_mae": 1.619,
+          "start_disp11_med": 32.67
+        },
+        "D14_E023": {
+          "bucket": "bear_swap",
+          "exec12_mae": 3.288,
+          "grasp12_mae": 3.394,
+          "chunk50_mae": 6.217,
+          "wroll_grasp12_mae": 1.036,
+          "start_disp11_med": 25.87
+        },
+        "D14_E032": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.649,
+          "grasp12_mae": 2.437,
+          "chunk50_mae": 4.775,
+          "wroll_grasp12_mae": 1.652,
+          "start_disp11_med": 23.81
+        },
+        "D14_E043": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.797,
+          "grasp12_mae": 2.774,
+          "chunk50_mae": 5.336,
+          "wroll_grasp12_mae": 2.174,
+          "start_disp11_med": 20.19
+        },
+        "D14_E052": {
+          "bucket": "snail_swap",
+          "exec12_mae": 3.312,
+          "grasp12_mae": 3.241,
+          "chunk50_mae": 6.009,
+          "wroll_grasp12_mae": 3.836,
+          "start_disp11_med": 30.42
+        }
+      }
+    },
+    "v3_ep30": {
+      "n_episodes": 6,
+      "n_samples": 364,
+      "step0": {
+        "n": 364,
+        "mae": 1.714,
+        "rmse": 2.641,
+        "per_joint_mae": {
+          "pan": 0.899,
+          "lift": 1.858,
+          "elbow": 2.259,
+          "w_flex": 1.625,
+          "w_roll": 1.436,
+          "grip": 2.204
+        }
+      },
+      "exec12": {
+        "n": 364,
+        "mae": 2.873,
+        "rmse": 4.796,
+        "per_joint_mae": {
+          "pan": 1.451,
+          "lift": 3.171,
+          "elbow": 3.619,
+          "w_flex": 2.785,
+          "w_roll": 2.342,
+          "grip": 3.869
+        }
+      },
+      "chunk50": {
+        "n": 364,
+        "mae": 5.446,
+        "rmse": 8.808,
+        "per_joint_mae": {
+          "pan": 2.21,
+          "lift": 5.902,
+          "elbow": 6.569,
+          "w_flex": 5.787,
+          "w_roll": 5.306,
+          "grip": 6.901
+        }
+      },
+      "start_phase_exec12": {
+        "n": 24,
+        "mae": 3.1,
+        "rmse": 5.126,
+        "per_joint_mae": {
+          "pan": 1.8,
+          "lift": 6.77,
+          "elbow": 5.394,
+          "w_flex": 2.199,
+          "w_roll": 1.826,
+          "grip": 0.612
+        }
+      },
+      "grasp_phase_exec12": {
+        "n": 301,
+        "mae": 2.833,
+        "rmse": 4.812,
+        "per_joint_mae": {
+          "pan": 1.352,
+          "lift": 2.658,
+          "elbow": 3.306,
+          "w_flex": 2.841,
+          "w_roll": 2.339,
+          "grip": 4.503
+        }
+      },
+      "rot_grasp_exec12": {
+        "n": 117,
+        "mae": 2.997,
+        "rmse": 4.636,
+        "per_joint_mae": {
+          "pan": 1.728,
+          "lift": 2.493,
+          "elbow": 3.059,
+          "w_flex": 2.607,
+          "w_roll": 3.394,
+          "grip": 4.702
+        }
+      },
+      "start_disp0_med": 5.24,
+      "start_disp11_med": 22.85,
+      "per_bucket": {
+        "bear_std": {
+          "exec12": {
+            "n": 149,
+            "mae": 3.043,
+            "rmse": 5.113,
+            "per_joint_mae": {
+              "pan": 1.624,
+              "lift": 2.967,
+              "elbow": 3.828,
+              "w_flex": 3.307,
+              "w_roll": 2.605,
+              "grip": 3.928
+            }
+          },
+          "grasp12": {
+            "n": 127,
+            "mae": 3.077,
+            "rmse": 5.193,
+            "per_joint_mae": {
+              "pan": 1.612,
+              "lift": 2.55,
+              "elbow": 3.651,
+              "w_flex": 3.441,
+              "w_roll": 2.711,
+              "grip": 4.497
+            }
+          },
+          "chunk50": {
+            "n": 149,
+            "mae": 6.027,
+            "rmse": 9.648,
+            "per_joint_mae": {
+              "pan": 2.432,
+              "lift": 6.049,
+              "elbow": 7.337,
+              "w_flex": 6.896,
+              "w_roll": 6.249,
+              "grip": 7.198
+            }
+          }
+        },
+        "bear_swap": {
+          "exec12": {
+            "n": 107,
+            "mae": 2.617,
+            "rmse": 4.472,
+            "per_joint_mae": {
+              "pan": 1.229,
+              "lift": 3.001,
+              "elbow": 3.365,
+              "w_flex": 2.775,
+              "w_roll": 1.529,
+              "grip": 3.804
+            }
+          },
+          "grasp12": {
+            "n": 84,
+            "mae": 2.491,
+            "rmse": 4.433,
+            "per_joint_mae": {
+              "pan": 1.008,
+              "lift": 2.312,
+              "elbow": 2.974,
+              "w_flex": 2.832,
+              "w_roll": 1.35,
+              "grip": 4.47
+            }
+          },
+          "chunk50": {
+            "n": 107,
+            "mae": 4.746,
+            "rmse": 7.562,
+            "per_joint_mae": {
+              "pan": 1.789,
+              "lift": 5.077,
+              "elbow": 5.581,
+              "w_flex": 5.811,
+              "w_roll": 3.053,
+              "grip": 7.164
+            }
+          }
+        },
+        "snail_swap": {
+          "exec12": {
+            "n": 108,
+            "mae": 2.889,
+            "rmse": 4.648,
+            "per_joint_mae": {
+              "pan": 1.43,
+              "lift": 3.623,
+              "elbow": 3.58,
+              "w_flex": 2.068,
+              "w_roll": 2.781,
+              "grip": 3.852
+            }
+          },
+          "grasp12": {
+            "n": 90,
+            "mae": 2.803,
+            "rmse": 4.581,
+            "per_joint_mae": {
+              "pan": 1.301,
+              "lift": 3.136,
+              "elbow": 3.122,
+              "w_flex": 1.989,
+              "w_roll": 2.731,
+              "grip": 4.54
+            }
+          },
+          "chunk50": {
+            "n": 108,
+            "mae": 5.308,
+            "rmse": 8.696,
+            "per_joint_mae": {
+              "pan": 2.31,
+              "lift": 6.51,
+              "elbow": 6.448,
+              "w_flex": 4.173,
+              "w_roll": 6.19,
+              "grip": 6.214
+            }
+          }
+        }
+      },
+      "per_ep": {
+        "D14_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.209,
+          "grasp12_mae": 3.278,
+          "chunk50_mae": 6.433,
+          "wroll_grasp12_mae": 3.268,
+          "start_disp11_med": 22.64
+        },
+        "D14_E013": {
+          "bucket": "bear_std",
+          "exec12_mae": 2.828,
+          "grasp12_mae": 2.784,
+          "chunk50_mae": 5.489,
+          "wroll_grasp12_mae": 1.898,
+          "start_disp11_med": 27.61
+        },
+        "D14_E023": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.935,
+          "grasp12_mae": 2.987,
+          "chunk50_mae": 5.317,
+          "wroll_grasp12_mae": 1.082,
+          "start_disp11_med": 21.02
+        },
+        "D14_E032": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.347,
+          "grasp12_mae": 2.098,
+          "chunk50_mae": 4.269,
+          "wroll_grasp12_mae": 1.562,
+          "start_disp11_med": 22.27
+        },
+        "D14_E043": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.562,
+          "grasp12_mae": 2.539,
+          "chunk50_mae": 5.016,
+          "wroll_grasp12_mae": 2.318,
+          "start_disp11_med": 19.45
+        },
+        "D14_E052": {
+          "bucket": "snail_swap",
+          "exec12_mae": 3.187,
+          "grasp12_mae": 3.03,
+          "chunk50_mae": 5.571,
+          "wroll_grasp12_mae": 3.085,
+          "start_disp11_med": 25.17
+        }
+      }
+    },
+    "v3_ep35": {
+      "n_episodes": 6,
+      "n_samples": 364,
+      "step0": {
+        "n": 364,
+        "mae": 1.685,
+        "rmse": 2.612,
+        "per_joint_mae": {
+          "pan": 0.901,
+          "lift": 1.855,
+          "elbow": 2.251,
+          "w_flex": 1.555,
+          "w_roll": 1.42,
+          "grip": 2.128
+        }
+      },
+      "exec12": {
+        "n": 364,
+        "mae": 2.861,
+        "rmse": 4.813,
+        "per_joint_mae": {
+          "pan": 1.442,
+          "lift": 3.273,
+          "elbow": 3.63,
+          "w_flex": 2.721,
+          "w_roll": 2.337,
+          "grip": 3.759
+        }
+      },
+      "chunk50": {
+        "n": 364,
+        "mae": 5.463,
+        "rmse": 8.883,
+        "per_joint_mae": {
+          "pan": 2.223,
+          "lift": 6.04,
+          "elbow": 6.757,
+          "w_flex": 5.728,
+          "w_roll": 5.388,
+          "grip": 6.644
+        }
+      },
+      "start_phase_exec12": {
+        "n": 24,
+        "mae": 3.055,
+        "rmse": 5.173,
+        "per_joint_mae": {
+          "pan": 1.811,
+          "lift": 6.727,
+          "elbow": 5.402,
+          "w_flex": 2.108,
+          "w_roll": 1.73,
+          "grip": 0.554
+        }
+      },
+      "grasp_phase_exec12": {
+        "n": 301,
+        "mae": 2.818,
+        "rmse": 4.803,
+        "per_joint_mae": {
+          "pan": 1.356,
+          "lift": 2.69,
+          "elbow": 3.319,
+          "w_flex": 2.779,
+          "w_roll": 2.355,
+          "grip": 4.41
+        }
+      },
+      "rot_grasp_exec12": {
+        "n": 117,
+        "mae": 2.944,
+        "rmse": 4.567,
+        "per_joint_mae": {
+          "pan": 1.747,
+          "lift": 2.468,
+          "elbow": 2.982,
+          "w_flex": 2.504,
+          "w_roll": 3.401,
+          "grip": 4.561
+        }
+      },
+      "start_disp0_med": 6.35,
+      "start_disp11_med": 24.45,
+      "per_bucket": {
+        "bear_std": {
+          "exec12": {
+            "n": 149,
+            "mae": 2.969,
+            "rmse": 4.989,
+            "per_joint_mae": {
+              "pan": 1.581,
+              "lift": 2.989,
+              "elbow": 3.732,
+              "w_flex": 3.204,
+              "w_roll": 2.613,
+              "grip": 3.695
+            }
+          },
+          "grasp12": {
+            "n": 127,
+            "mae": 2.995,
+            "rmse": 5.032,
+            "per_joint_mae": {
+              "pan": 1.601,
+              "lift": 2.512,
+              "elbow": 3.544,
+              "w_flex": 3.324,
+              "w_roll": 2.755,
+              "grip": 4.234
+            }
+          },
+          "chunk50": {
+            "n": 149,
+            "mae": 5.893,
+            "rmse": 9.407,
+            "per_joint_mae": {
+              "pan": 2.425,
+              "lift": 6.001,
+              "elbow": 7.356,
+              "w_flex": 6.857,
+              "w_roll": 6.177,
+              "grip": 6.54
+            }
+          }
+        },
+        "bear_swap": {
+          "exec12": {
+            "n": 107,
+            "mae": 2.678,
+            "rmse": 4.614,
+            "per_joint_mae": {
+              "pan": 1.224,
+              "lift": 3.323,
+              "elbow": 3.512,
+              "w_flex": 2.736,
+              "w_roll": 1.583,
+              "grip": 3.689
+            }
+          },
+          "grasp12": {
+            "n": 84,
+            "mae": 2.531,
+            "rmse": 4.489,
+            "per_joint_mae": {
+              "pan": 1.008,
+              "lift": 2.422,
+              "elbow": 3.05,
+              "w_flex": 2.813,
+              "w_roll": 1.412,
+              "grip": 4.479
+            }
+          },
+          "chunk50": {
+            "n": 107,
+            "mae": 4.939,
+            "rmse": 7.823,
+            "per_joint_mae": {
+              "pan": 1.838,
+              "lift": 5.583,
+              "elbow": 6.263,
+              "w_flex": 5.791,
+              "w_roll": 3.326,
+              "grip": 6.836
+            }
+          }
+        },
+        "snail_swap": {
+          "exec12": {
+            "n": 108,
+            "mae": 2.891,
+            "rmse": 4.756,
+            "per_joint_mae": {
+              "pan": 1.464,
+              "lift": 3.62,
+              "elbow": 3.606,
+              "w_flex": 2.033,
+              "w_roll": 2.702,
+              "grip": 3.919
+            }
+          },
+          "grasp12": {
+            "n": 90,
+            "mae": 2.834,
+            "rmse": 4.753,
+            "per_joint_mae": {
+              "pan": 1.33,
+              "lift": 3.195,
+              "elbow": 3.249,
+              "w_flex": 1.967,
+              "w_roll": 2.664,
+              "grip": 4.596
+            }
+          },
+          "chunk50": {
+            "n": 108,
+            "mae": 5.367,
+            "rmse": 9.095,
+            "per_joint_mae": {
+              "pan": 2.314,
+              "lift": 6.55,
+              "elbow": 6.388,
+              "w_flex": 4.046,
+              "w_roll": 6.302,
+              "grip": 6.603
+            }
+          }
+        }
+      },
+      "per_ep": {
+        "D14_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.095,
+          "grasp12_mae": 3.186,
+          "chunk50_mae": 6.203,
+          "wroll_grasp12_mae": 3.302,
+          "start_disp11_med": 22.65
+        },
+        "D14_E013": {
+          "bucket": "bear_std",
+          "exec12_mae": 2.805,
+          "grasp12_mae": 2.717,
+          "chunk50_mae": 5.482,
+          "wroll_grasp12_mae": 1.958,
+          "start_disp11_med": 30.47
+        },
+        "D14_E023": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.976,
+          "grasp12_mae": 3.052,
+          "chunk50_mae": 5.556,
+          "wroll_grasp12_mae": 1.103,
+          "start_disp11_med": 22.03
+        },
+        "D14_E032": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.425,
+          "grasp12_mae": 2.118,
+          "chunk50_mae": 4.424,
+          "wroll_grasp12_mae": 1.657,
+          "start_disp11_med": 24.4
+        },
+        "D14_E043": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.572,
+          "grasp12_mae": 2.58,
+          "chunk50_mae": 4.804,
+          "wroll_grasp12_mae": 2.266,
+          "start_disp11_med": 22.26
+        },
+        "D14_E052": {
+          "bucket": "snail_swap",
+          "exec12_mae": 3.181,
+          "grasp12_mae": 3.051,
+          "chunk50_mae": 5.878,
+          "wroll_grasp12_mae": 3.005,
+          "start_disp11_med": 27.57
+        }
+      }
+    },
+    "v3_ep50": {
+      "n_episodes": 6,
+      "n_samples": 364,
+      "step0": {
+        "n": 364,
+        "mae": 1.637,
+        "rmse": 2.516,
+        "per_joint_mae": {
+          "pan": 0.894,
+          "lift": 1.775,
+          "elbow": 2.127,
+          "w_flex": 1.548,
+          "w_roll": 1.412,
+          "grip": 2.066
+        }
+      },
+      "exec12": {
+        "n": 364,
+        "mae": 2.769,
+        "rmse": 4.626,
+        "per_joint_mae": {
+          "pan": 1.435,
+          "lift": 3.078,
+          "elbow": 3.455,
+          "w_flex": 2.707,
+          "w_roll": 2.316,
+          "grip": 3.625
+        }
+      },
+      "chunk50": {
+        "n": 364,
+        "mae": 5.26,
+        "rmse": 8.587,
+        "per_joint_mae": {
+          "pan": 2.177,
+          "lift": 5.66,
+          "elbow": 6.3,
+          "w_flex": 5.676,
+          "w_roll": 5.396,
+          "grip": 6.353
+        }
+      },
+      "start_phase_exec12": {
+        "n": 24,
+        "mae": 2.993,
+        "rmse": 5.019,
+        "per_joint_mae": {
+          "pan": 1.786,
+          "lift": 6.621,
+          "elbow": 5.311,
+          "w_flex": 2.06,
+          "w_roll": 1.637,
+          "grip": 0.544
+        }
+      },
+      "grasp_phase_exec12": {
+        "n": 301,
+        "mae": 2.737,
+        "rmse": 4.633,
+        "per_joint_mae": {
+          "pan": 1.358,
+          "lift": 2.554,
+          "elbow": 3.142,
+          "w_flex": 2.77,
+          "w_roll": 2.352,
+          "grip": 4.245
+        }
+      },
+      "rot_grasp_exec12": {
+        "n": 117,
+        "mae": 2.897,
+        "rmse": 4.518,
+        "per_joint_mae": {
+          "pan": 1.724,
+          "lift": 2.362,
+          "elbow": 2.92,
+          "w_flex": 2.557,
+          "w_roll": 3.331,
+          "grip": 4.489
+        }
+      },
+      "start_disp0_med": 5.99,
+      "start_disp11_med": 25.69,
+      "per_bucket": {
+        "bear_std": {
+          "exec12": {
+            "n": 149,
+            "mae": 2.921,
+            "rmse": 4.925,
+            "per_joint_mae": {
+              "pan": 1.553,
+              "lift": 2.81,
+              "elbow": 3.622,
+              "w_flex": 3.187,
+              "w_roll": 2.641,
+              "grip": 3.712
+            }
+          },
+          "grasp12": {
+            "n": 127,
+            "mae": 2.969,
+            "rmse": 5.018,
+            "per_joint_mae": {
+              "pan": 1.58,
+              "lift": 2.424,
+              "elbow": 3.461,
+              "w_flex": 3.315,
+              "w_roll": 2.774,
+              "grip": 4.261
+            }
+          },
+          "chunk50": {
+            "n": 149,
+            "mae": 5.785,
+            "rmse": 9.39,
+            "per_joint_mae": {
+              "pan": 2.372,
+              "lift": 5.609,
+              "elbow": 6.996,
+              "w_flex": 6.806,
+              "w_roll": 6.601,
+              "grip": 6.328
+            }
+          }
+        },
+        "bear_swap": {
+          "exec12": {
+            "n": 107,
+            "mae": 2.509,
+            "rmse": 4.179,
+            "per_joint_mae": {
+              "pan": 1.23,
+              "lift": 3.004,
+              "elbow": 3.207,
+              "w_flex": 2.733,
+              "w_roll": 1.581,
+              "grip": 3.3
+            }
+          },
+          "grasp12": {
+            "n": 84,
+            "mae": 2.372,
+            "rmse": 4.038,
+            "per_joint_mae": {
+              "pan": 1.024,
+              "lift": 2.248,
+              "elbow": 2.734,
+              "w_flex": 2.815,
+              "w_roll": 1.443,
+              "grip": 3.969
+            }
+          },
+          "chunk50": {
+            "n": 107,
+            "mae": 4.639,
+            "rmse": 7.317,
+            "per_joint_mae": {
+              "pan": 1.811,
+              "lift": 5.083,
+              "elbow": 5.477,
+              "w_flex": 5.696,
+              "w_roll": 3.21,
+              "grip": 6.554
+            }
+          }
+        },
+        "snail_swap": {
+          "exec12": {
+            "n": 108,
+            "mae": 2.816,
+            "rmse": 4.618,
+            "per_joint_mae": {
+              "pan": 1.475,
+              "lift": 3.523,
+              "elbow": 3.468,
+              "w_flex": 2.012,
+              "w_roll": 2.592,
+              "grip": 3.827
+            }
+          },
+          "grasp12": {
+            "n": 90,
+            "mae": 2.746,
+            "rmse": 4.58,
+            "per_joint_mae": {
+              "pan": 1.353,
+              "lift": 3.027,
+              "elbow": 3.068,
+              "w_flex": 1.95,
+              "w_roll": 2.598,
+              "grip": 4.48
+            }
+          },
+          "chunk50": {
+            "n": 108,
+            "mae": 5.125,
+            "rmse": 8.549,
+            "per_joint_mae": {
+              "pan": 2.261,
+              "lift": 6.304,
+              "elbow": 6.119,
+              "w_flex": 4.037,
+              "w_roll": 5.838,
+              "grip": 6.191
+            }
+          }
+        }
+      },
+      "per_ep": {
+        "D14_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.116,
+          "grasp12_mae": 3.212,
+          "chunk50_mae": 6.302,
+          "wroll_grasp12_mae": 3.337,
+          "start_disp11_med": 25.51
+        },
+        "D14_E013": {
+          "bucket": "bear_std",
+          "exec12_mae": 2.667,
+          "grasp12_mae": 2.615,
+          "chunk50_mae": 5.1,
+          "wroll_grasp12_mae": 1.952,
+          "start_disp11_med": 31.02
+        },
+        "D14_E023": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.733,
+          "grasp12_mae": 2.765,
+          "chunk50_mae": 5.137,
+          "wroll_grasp12_mae": 1.152,
+          "start_disp11_med": 20.79
+        },
+        "D14_E032": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.319,
+          "grasp12_mae": 2.062,
+          "chunk50_mae": 4.222,
+          "wroll_grasp12_mae": 1.674,
+          "start_disp11_med": 23.64
+        },
+        "D14_E043": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.562,
+          "grasp12_mae": 2.568,
+          "chunk50_mae": 4.723,
+          "wroll_grasp12_mae": 2.358,
+          "start_disp11_med": 24.32
+        },
+        "D14_E052": {
+          "bucket": "snail_swap",
+          "exec12_mae": 3.048,
+          "grasp12_mae": 2.898,
+          "chunk50_mae": 5.489,
+          "wroll_grasp12_mae": 2.805,
+          "start_disp11_med": 27.42
+        }
+      }
+    }
+  },
+  "bench_v2v3_12ep": {
+    "v2": {
+      "n_episodes": 12,
+      "n_samples": 663,
+      "step0": {
+        "n": 663,
+        "mae": 1.754,
+        "rmse": 2.853,
+        "per_joint_mae": {
+          "pan": 0.821,
+          "lift": 1.861,
+          "elbow": 2.176,
+          "w_flex": 1.66,
+          "w_roll": 1.524,
+          "grip": 2.483
+        }
+      },
+      "exec12": {
+        "n": 663,
+        "mae": 2.922,
+        "rmse": 4.986,
+        "per_joint_mae": {
+          "pan": 1.328,
+          "lift": 3.218,
+          "elbow": 3.482,
+          "w_flex": 2.71,
+          "w_roll": 2.272,
+          "grip": 4.523
+        }
+      },
+      "chunk50": {
+        "n": 663,
+        "mae": 5.643,
+        "rmse": 9.329,
+        "per_joint_mae": {
+          "pan": 2.131,
+          "lift": 6.185,
+          "elbow": 6.37,
+          "w_flex": 5.772,
+          "w_roll": 5.063,
+          "grip": 8.34
+        }
+      },
+      "start_phase_exec12": {
+        "n": 48,
+        "mae": 2.742,
+        "rmse": 4.307,
+        "per_joint_mae": {
+          "pan": 1.76,
+          "lift": 5.563,
+          "elbow": 4.38,
+          "w_flex": 2.537,
+          "w_roll": 1.563,
+          "grip": 0.647
+        }
+      },
+      "grasp_phase_exec12": {
+        "n": 523,
+        "mae": 2.871,
+        "rmse": 5.034,
+        "per_joint_mae": {
+          "pan": 1.222,
+          "lift": 2.648,
+          "elbow": 3.169,
+          "w_flex": 2.796,
+          "w_roll": 2.317,
+          "grip": 5.073
+        }
+      },
+      "rot_grasp_exec12": {
+        "n": 196,
+        "mae": 3.119,
+        "rmse": 5.095,
+        "per_joint_mae": {
+          "pan": 1.572,
+          "lift": 2.51,
+          "elbow": 3.178,
+          "w_flex": 2.938,
+          "w_roll": 3.44,
+          "grip": 5.078
+        }
+      },
+      "start_disp0_med": 6.82,
+      "start_disp11_med": 26.36,
+      "per_bucket": {
+        "bear_std": {
+          "exec12": {
+            "n": 226,
+            "mae": 3.514,
+            "rmse": 5.955,
+            "per_joint_mae": {
+              "pan": 1.689,
+              "lift": 3.002,
+              "elbow": 3.954,
+              "w_flex": 3.612,
+              "w_roll": 3.098,
+              "grip": 5.727
+            }
+          },
+          "grasp12": {
+            "n": 182,
+            "mae": 3.51,
+            "rmse": 6.094,
+            "per_joint_mae": {
+              "pan": 1.508,
+              "lift": 2.55,
+              "elbow": 3.74,
+              "w_flex": 3.776,
+              "w_roll": 3.251,
+              "grip": 6.232
+            }
+          },
+          "chunk50": {
+            "n": 226,
+            "mae": 6.784,
+            "rmse": 10.892,
+            "per_joint_mae": {
+              "pan": 2.725,
+              "lift": 6.311,
+              "elbow": 6.726,
+              "w_flex": 7.292,
+              "w_roll": 7.341,
+              "grip": 10.306
+            }
+          }
+        },
+        "bear_swap": {
+          "exec12": {
+            "n": 107,
+            "mae": 2.942,
+            "rmse": 5.075,
+            "per_joint_mae": {
+              "pan": 1.203,
+              "lift": 3.373,
+              "elbow": 3.329,
+              "w_flex": 2.795,
+              "w_roll": 1.521,
+              "grip": 5.432
+            }
+          },
+          "grasp12": {
+            "n": 84,
+            "mae": 2.86,
+            "rmse": 5.054,
+            "per_joint_mae": {
+              "pan": 1.052,
+              "lift": 2.802,
+              "elbow": 3.051,
+              "w_flex": 2.916,
+              "w_roll": 1.38,
+              "grip": 5.959
+            }
+          },
+          "chunk50": {
+            "n": 107,
+            "mae": 5.431,
+            "rmse": 8.927,
+            "per_joint_mae": {
+              "pan": 1.845,
+              "lift": 6.153,
+              "elbow": 6.081,
+              "w_flex": 6.129,
+              "w_roll": 2.973,
+              "grip": 9.406
+            }
+          }
+        },
+        "snail_std": {
+          "exec12": {
+            "n": 222,
+            "mae": 2.237,
+            "rmse": 3.696,
+            "per_joint_mae": {
+              "pan": 0.869,
+              "lift": 3.119,
+              "elbow": 3.028,
+              "w_flex": 1.919,
+              "w_roll": 1.431,
+              "grip": 3.054
+            }
+          },
+          "grasp12": {
+            "n": 167,
+            "mae": 2.09,
+            "rmse": 3.542,
+            "per_joint_mae": {
+              "pan": 0.825,
+              "lift": 2.364,
+              "elbow": 2.587,
+              "w_flex": 1.933,
+              "w_roll": 1.358,
+              "grip": 3.474
+            }
+          },
+          "chunk50": {
+            "n": 222,
+            "mae": 4.554,
+            "rmse": 7.534,
+            "per_joint_mae": {
+              "pan": 1.344,
+              "lift": 5.947,
+              "elbow": 6.09,
+              "w_flex": 4.65,
+              "w_roll": 2.873,
+              "grip": 6.421
+            }
+          }
+        },
+        "snail_swap": {
+          "exec12": {
+            "n": 108,
+            "mae": 3.066,
+            "rmse": 4.968,
+            "per_joint_mae": {
+              "pan": 1.636,
+              "lift": 3.722,
+              "elbow": 3.571,
+              "w_flex": 2.356,
+              "w_roll": 3.009,
+              "grip": 4.103
+            }
+          },
+          "grasp12": {
+            "n": 90,
+            "mae": 3.025,
+            "rmse": 4.981,
+            "per_joint_mae": {
+              "pan": 1.533,
+              "lift": 3.226,
+              "elbow": 3.193,
+              "w_flex": 2.286,
+              "w_roll": 3.069,
+              "grip": 4.845
+            }
+          },
+          "chunk50": {
+            "n": 108,
+            "mae": 5.689,
+            "rmse": 9.482,
+            "per_joint_mae": {
+              "pan": 2.778,
+              "lift": 6.443,
+              "elbow": 6.48,
+              "w_flex": 4.517,
+              "w_roll": 6.834,
+              "grip": 7.081
+            }
+          }
+        }
+      },
+      "per_ep": {
+        "D11_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.521,
+          "grasp12_mae": 3.295,
+          "chunk50_mae": 6.159,
+          "wroll_grasp12_mae": 2.717,
+          "start_disp11_med": 25.87
+        },
+        "D11_E014": {
+          "bucket": "bear_std",
+          "exec12_mae": 2.817,
+          "grasp12_mae": 2.489,
+          "chunk50_mae": 5.072,
+          "wroll_grasp12_mae": 1.2,
+          "start_disp11_med": 27.23
+        },
+        "D11_E065": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.111,
+          "grasp12_mae": 2.115,
+          "chunk50_mae": 4.395,
+          "wroll_grasp12_mae": 1.711,
+          "start_disp11_med": 26.79
+        },
+        "D11_E073": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.861,
+          "grasp12_mae": 2.433,
+          "chunk50_mae": 6.259,
+          "wroll_grasp12_mae": 1.563,
+          "start_disp11_med": 27.29
+        },
+        "D11_E082": {
+          "bucket": "snail_std",
+          "exec12_mae": 1.959,
+          "grasp12_mae": 1.877,
+          "chunk50_mae": 3.658,
+          "wroll_grasp12_mae": 0.855,
+          "start_disp11_med": 28.1
+        },
+        "D11_E091": {
+          "bucket": "snail_std",
+          "exec12_mae": 1.882,
+          "grasp12_mae": 1.907,
+          "chunk50_mae": 3.431,
+          "wroll_grasp12_mae": 1.066,
+          "start_disp11_med": 20.32
+        },
+        "D14_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 4.158,
+          "grasp12_mae": 4.262,
+          "chunk50_mae": 8.56,
+          "wroll_grasp12_mae": 5.316,
+          "start_disp11_med": 24.87
+        },
+        "D14_E013": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.095,
+          "grasp12_mae": 3.074,
+          "chunk50_mae": 5.74,
+          "wroll_grasp12_mae": 1.619,
+          "start_disp11_med": 32.67
+        },
+        "D14_E023": {
+          "bucket": "bear_swap",
+          "exec12_mae": 3.288,
+          "grasp12_mae": 3.394,
+          "chunk50_mae": 6.217,
+          "wroll_grasp12_mae": 1.036,
+          "start_disp11_med": 25.87
+        },
+        "D14_E032": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.649,
+          "grasp12_mae": 2.437,
+          "chunk50_mae": 4.775,
+          "wroll_grasp12_mae": 1.652,
+          "start_disp11_med": 23.81
+        },
+        "D14_E043": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.797,
+          "grasp12_mae": 2.774,
+          "chunk50_mae": 5.336,
+          "wroll_grasp12_mae": 2.174,
+          "start_disp11_med": 20.19
+        },
+        "D14_E052": {
+          "bucket": "snail_swap",
+          "exec12_mae": 3.312,
+          "grasp12_mae": 3.241,
+          "chunk50_mae": 6.009,
+          "wroll_grasp12_mae": 3.836,
+          "start_disp11_med": 30.42
+        }
+      }
+    },
+    "v3_ep30": {
+      "n_episodes": 12,
+      "n_samples": 663,
+      "step0": {
+        "n": 663,
+        "mae": 1.599,
+        "rmse": 2.555,
+        "per_joint_mae": {
+          "pan": 0.777,
+          "lift": 1.854,
+          "elbow": 2.06,
+          "w_flex": 1.492,
+          "w_roll": 1.254,
+          "grip": 2.157
+        }
+      },
+      "exec12": {
+        "n": 663,
+        "mae": 2.728,
+        "rmse": 4.604,
+        "per_joint_mae": {
+          "pan": 1.274,
+          "lift": 3.209,
+          "elbow": 3.321,
+          "w_flex": 2.571,
+          "w_roll": 2.12,
+          "grip": 3.87
+        }
+      },
+      "chunk50": {
+        "n": 663,
+        "mae": 5.182,
+        "rmse": 8.402,
+        "per_joint_mae": {
+          "pan": 1.96,
+          "lift": 5.876,
+          "elbow": 6.047,
+          "w_flex": 5.324,
+          "w_roll": 4.662,
+          "grip": 7.22
+        }
+      },
+      "start_phase_exec12": {
+        "n": 48,
+        "mae": 2.84,
+        "rmse": 4.559,
+        "per_joint_mae": {
+          "pan": 1.655,
+          "lift": 5.934,
+          "elbow": 4.687,
+          "w_flex": 2.559,
+          "w_roll": 1.605,
+          "grip": 0.602
+        }
+      },
+      "grasp_phase_exec12": {
+        "n": 523,
+        "mae": 2.638,
+        "rmse": 4.567,
+        "per_joint_mae": {
+          "pan": 1.18,
+          "lift": 2.656,
+          "elbow": 2.98,
+          "w_flex": 2.61,
+          "w_roll": 2.083,
+          "grip": 4.318
+        }
+      },
+      "rot_grasp_exec12": {
+        "n": 196,
+        "mae": 2.731,
+        "rmse": 4.312,
+        "per_joint_mae": {
+          "pan": 1.468,
+          "lift": 2.57,
+          "elbow": 2.821,
+          "w_flex": 2.597,
+          "w_roll": 2.765,
+          "grip": 4.163
+        }
+      },
+      "start_disp0_med": 5.22,
+      "start_disp11_med": 22.85,
+      "per_bucket": {
+        "bear_std": {
+          "exec12": {
+            "n": 226,
+            "mae": 3.13,
+            "rmse": 5.362,
+            "per_joint_mae": {
+              "pan": 1.544,
+              "lift": 3.168,
+              "elbow": 3.629,
+              "w_flex": 3.234,
+              "w_roll": 2.544,
+              "grip": 4.66
+            }
+          },
+          "grasp12": {
+            "n": 182,
+            "mae": 3.061,
+            "rmse": 5.33,
+            "per_joint_mae": {
+              "pan": 1.474,
+              "lift": 2.709,
+              "elbow": 3.431,
+              "w_flex": 3.317,
+              "w_roll": 2.588,
+              "grip": 4.847
+            }
+          },
+          "chunk50": {
+            "n": 226,
+            "mae": 6.043,
+            "rmse": 9.681,
+            "per_joint_mae": {
+              "pan": 2.365,
+              "lift": 6.18,
+              "elbow": 6.75,
+              "w_flex": 6.402,
+              "w_roll": 5.814,
+              "grip": 8.744
+            }
+          }
+        },
+        "bear_swap": {
+          "exec12": {
+            "n": 107,
+            "mae": 2.617,
+            "rmse": 4.472,
+            "per_joint_mae": {
+              "pan": 1.229,
+              "lift": 3.001,
+              "elbow": 3.365,
+              "w_flex": 2.775,
+              "w_roll": 1.529,
+              "grip": 3.804
+            }
+          },
+          "grasp12": {
+            "n": 84,
+            "mae": 2.491,
+            "rmse": 4.433,
+            "per_joint_mae": {
+              "pan": 1.008,
+              "lift": 2.312,
+              "elbow": 2.974,
+              "w_flex": 2.832,
+              "w_roll": 1.35,
+              "grip": 4.47
+            }
+          },
+          "chunk50": {
+            "n": 107,
+            "mae": 4.746,
+            "rmse": 7.562,
+            "per_joint_mae": {
+              "pan": 1.789,
+              "lift": 5.077,
+              "elbow": 5.581,
+              "w_flex": 5.811,
+              "w_roll": 3.053,
+              "grip": 7.164
+            }
+          }
+        },
+        "snail_std": {
+          "exec12": {
+            "n": 222,
+            "mae": 2.291,
+            "rmse": 3.72,
+            "per_joint_mae": {
+              "pan": 0.944,
+              "lift": 3.149,
+              "elbow": 2.858,
+              "w_flex": 2.041,
+              "w_roll": 1.652,
+              "grip": 3.101
+            }
+          },
+          "grasp12": {
+            "n": 167,
+            "mae": 2.158,
+            "rmse": 3.619,
+            "per_joint_mae": {
+              "pan": 0.879,
+              "lift": 2.511,
+              "elbow": 2.412,
+              "w_flex": 2.056,
+              "w_roll": 1.548,
+              "grip": 3.538
+            }
+          },
+          "chunk50": {
+            "n": 222,
+            "mae": 4.448,
+            "rmse": 7.136,
+            "per_joint_mae": {
+              "pan": 1.458,
+              "lift": 5.642,
+              "elbow": 5.356,
+              "w_flex": 4.545,
+              "w_roll": 3.514,
+              "grip": 6.175
+            }
+          }
+        },
+        "snail_swap": {
+          "exec12": {
+            "n": 108,
+            "mae": 2.889,
+            "rmse": 4.648,
+            "per_joint_mae": {
+              "pan": 1.43,
+              "lift": 3.623,
+              "elbow": 3.58,
+              "w_flex": 2.068,
+              "w_roll": 2.781,
+              "grip": 3.852
+            }
+          },
+          "grasp12": {
+            "n": 90,
+            "mae": 2.803,
+            "rmse": 4.581,
+            "per_joint_mae": {
+              "pan": 1.301,
+              "lift": 3.136,
+              "elbow": 3.122,
+              "w_flex": 1.989,
+              "w_roll": 2.731,
+              "grip": 4.54
+            }
+          },
+          "chunk50": {
+            "n": 108,
+            "mae": 5.308,
+            "rmse": 8.696,
+            "per_joint_mae": {
+              "pan": 2.31,
+              "lift": 6.51,
+              "elbow": 6.448,
+              "w_flex": 4.173,
+              "w_roll": 6.19,
+              "grip": 6.214
+            }
+          }
+        }
+      },
+      "per_ep": {
+        "D11_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.723,
+          "grasp12_mae": 3.452,
+          "chunk50_mae": 6.467,
+          "wroll_grasp12_mae": 3.318,
+          "start_disp11_med": 22.09
+        },
+        "D11_E014": {
+          "bucket": "bear_std",
+          "exec12_mae": 2.914,
+          "grasp12_mae": 2.644,
+          "chunk50_mae": 5.722,
+          "wroll_grasp12_mae": 1.395,
+          "start_disp11_med": 20.46
+        },
+        "D11_E065": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.214,
+          "grasp12_mae": 2.24,
+          "chunk50_mae": 4.191,
+          "wroll_grasp12_mae": 2.288,
+          "start_disp11_med": 26.29
+        },
+        "D11_E073": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.687,
+          "grasp12_mae": 2.241,
+          "chunk50_mae": 5.752,
+          "wroll_grasp12_mae": 1.592,
+          "start_disp11_med": 25.17
+        },
+        "D11_E082": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.22,
+          "grasp12_mae": 2.099,
+          "chunk50_mae": 4.056,
+          "wroll_grasp12_mae": 0.949,
+          "start_disp11_med": 23.24
+        },
+        "D11_E091": {
+          "bucket": "snail_std",
+          "exec12_mae": 1.995,
+          "grasp12_mae": 2.025,
+          "chunk50_mae": 3.563,
+          "wroll_grasp12_mae": 0.985,
+          "start_disp11_med": 17.82
+        },
+        "D14_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.209,
+          "grasp12_mae": 3.278,
+          "chunk50_mae": 6.433,
+          "wroll_grasp12_mae": 3.268,
+          "start_disp11_med": 22.64
+        },
+        "D14_E013": {
+          "bucket": "bear_std",
+          "exec12_mae": 2.828,
+          "grasp12_mae": 2.784,
+          "chunk50_mae": 5.489,
+          "wroll_grasp12_mae": 1.898,
+          "start_disp11_med": 27.61
+        },
+        "D14_E023": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.935,
+          "grasp12_mae": 2.987,
+          "chunk50_mae": 5.317,
+          "wroll_grasp12_mae": 1.082,
+          "start_disp11_med": 21.02
+        },
+        "D14_E032": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.347,
+          "grasp12_mae": 2.098,
+          "chunk50_mae": 4.269,
+          "wroll_grasp12_mae": 1.562,
+          "start_disp11_med": 22.27
+        },
+        "D14_E043": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.562,
+          "grasp12_mae": 2.539,
+          "chunk50_mae": 5.016,
+          "wroll_grasp12_mae": 2.318,
+          "start_disp11_med": 19.45
+        },
+        "D14_E052": {
+          "bucket": "snail_swap",
+          "exec12_mae": 3.187,
+          "grasp12_mae": 3.03,
+          "chunk50_mae": 5.571,
+          "wroll_grasp12_mae": 3.085,
+          "start_disp11_med": 25.17
+        }
+      }
+    },
+    "v3_ep35": {
+      "n_episodes": 12,
+      "n_samples": 663,
+      "step0": {
+        "n": 663,
+        "mae": 1.589,
+        "rmse": 2.531,
+        "per_joint_mae": {
+          "pan": 0.782,
+          "lift": 1.859,
+          "elbow": 2.069,
+          "w_flex": 1.437,
+          "w_roll": 1.287,
+          "grip": 2.101
+        }
+      },
+      "exec12": {
+        "n": 663,
+        "mae": 2.734,
+        "rmse": 4.642,
+        "per_joint_mae": {
+          "pan": 1.283,
+          "lift": 3.294,
+          "elbow": 3.427,
+          "w_flex": 2.505,
+          "w_roll": 2.135,
+          "grip": 3.762
+        }
+      },
+      "chunk50": {
+        "n": 663,
+        "mae": 5.265,
+        "rmse": 8.582,
+        "per_joint_mae": {
+          "pan": 1.998,
+          "lift": 6.041,
+          "elbow": 6.474,
+          "w_flex": 5.235,
+          "w_roll": 4.758,
+          "grip": 7.086
+        }
+      },
+      "start_phase_exec12": {
+        "n": 48,
+        "mae": 2.786,
+        "rmse": 4.567,
+        "per_joint_mae": {
+          "pan": 1.701,
+          "lift": 5.819,
+          "elbow": 4.606,
+          "w_flex": 2.501,
+          "w_roll": 1.569,
+          "grip": 0.52
+        }
+      },
+      "grasp_phase_exec12": {
+        "n": 523,
+        "mae": 2.622,
+        "rmse": 4.546,
+        "per_joint_mae": {
+          "pan": 1.186,
+          "lift": 2.649,
+          "elbow": 3.041,
+          "w_flex": 2.529,
+          "w_roll": 2.115,
+          "grip": 4.21
+        }
+      },
+      "rot_grasp_exec12": {
+        "n": 196,
+        "mae": 2.692,
+        "rmse": 4.272,
+        "per_joint_mae": {
+          "pan": 1.477,
+          "lift": 2.538,
+          "elbow": 2.794,
+          "w_flex": 2.46,
+          "w_roll": 2.758,
+          "grip": 4.124
+        }
+      },
+      "start_disp0_med": 6.07,
+      "start_disp11_med": 24.45,
+      "per_bucket": {
+        "bear_std": {
+          "exec12": {
+            "n": 226,
+            "mae": 3.097,
+            "rmse": 5.3,
+            "per_joint_mae": {
+              "pan": 1.522,
+              "lift": 3.14,
+              "elbow": 3.659,
+              "w_flex": 3.187,
+              "w_roll": 2.586,
+              "grip": 4.488
+            }
+          },
+          "grasp12": {
+            "n": 182,
+            "mae": 3.008,
+            "rmse": 5.203,
+            "per_joint_mae": {
+              "pan": 1.461,
+              "lift": 2.667,
+              "elbow": 3.416,
+              "w_flex": 3.259,
+              "w_roll": 2.65,
+              "grip": 4.596
+            }
+          },
+          "chunk50": {
+            "n": 226,
+            "mae": 6.044,
+            "rmse": 9.711,
+            "per_joint_mae": {
+              "pan": 2.389,
+              "lift": 6.149,
+              "elbow": 6.985,
+              "w_flex": 6.345,
+              "w_roll": 5.796,
+              "grip": 8.603
+            }
+          }
+        },
+        "bear_swap": {
+          "exec12": {
+            "n": 107,
+            "mae": 2.678,
+            "rmse": 4.614,
+            "per_joint_mae": {
+              "pan": 1.224,
+              "lift": 3.323,
+              "elbow": 3.512,
+              "w_flex": 2.736,
+              "w_roll": 1.583,
+              "grip": 3.689
+            }
+          },
+          "grasp12": {
+            "n": 84,
+            "mae": 2.531,
+            "rmse": 4.489,
+            "per_joint_mae": {
+              "pan": 1.008,
+              "lift": 2.422,
+              "elbow": 3.05,
+              "w_flex": 2.813,
+              "w_roll": 1.412,
+              "grip": 4.479
+            }
+          },
+          "chunk50": {
+            "n": 107,
+            "mae": 4.939,
+            "rmse": 7.823,
+            "per_joint_mae": {
+              "pan": 1.838,
+              "lift": 5.583,
+              "elbow": 6.263,
+              "w_flex": 5.791,
+              "w_roll": 3.326,
+              "grip": 6.836
+            }
+          }
+        },
+        "snail_std": {
+          "exec12": {
+            "n": 222,
+            "mae": 2.314,
+            "rmse": 3.803,
+            "per_joint_mae": {
+              "pan": 0.978,
+              "lift": 3.279,
+              "elbow": 3.061,
+              "w_flex": 1.925,
+              "w_roll": 1.663,
+              "grip": 2.979
+            }
+          },
+          "grasp12": {
+            "n": 167,
+            "mae": 2.128,
+            "rmse": 3.582,
+            "per_joint_mae": {
+              "pan": 0.895,
+              "lift": 2.449,
+              "elbow": 2.51,
+              "w_flex": 1.887,
+              "w_roll": 1.586,
+              "grip": 3.44
+            }
+          },
+          "chunk50": {
+            "n": 222,
+            "mae": 4.573,
+            "rmse": 7.354,
+            "per_joint_mae": {
+              "pan": 1.52,
+              "lift": 5.903,
+              "elbow": 6.092,
+              "w_flex": 4.406,
+              "w_roll": 3.633,
+              "grip": 5.886
+            }
+          }
+        },
+        "snail_swap": {
+          "exec12": {
+            "n": 108,
+            "mae": 2.891,
+            "rmse": 4.756,
+            "per_joint_mae": {
+              "pan": 1.464,
+              "lift": 3.62,
+              "elbow": 3.606,
+              "w_flex": 2.033,
+              "w_roll": 2.702,
+              "grip": 3.919
+            }
+          },
+          "grasp12": {
+            "n": 90,
+            "mae": 2.834,
+            "rmse": 4.753,
+            "per_joint_mae": {
+              "pan": 1.33,
+              "lift": 3.195,
+              "elbow": 3.249,
+              "w_flex": 1.967,
+              "w_roll": 2.664,
+              "grip": 4.596
+            }
+          },
+          "chunk50": {
+            "n": 108,
+            "mae": 5.367,
+            "rmse": 9.095,
+            "per_joint_mae": {
+              "pan": 2.314,
+              "lift": 6.55,
+              "elbow": 6.388,
+              "w_flex": 4.046,
+              "w_roll": 6.302,
+              "grip": 6.603
+            }
+          }
+        }
+      },
+      "per_ep": {
+        "D11_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.73,
+          "grasp12_mae": 3.454,
+          "chunk50_mae": 6.683,
+          "wroll_grasp12_mae": 3.543,
+          "start_disp11_med": 24.57
+        },
+        "D11_E014": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.001,
+          "grasp12_mae": 2.673,
+          "chunk50_mae": 6.079,
+          "wroll_grasp12_mae": 1.388,
+          "start_disp11_med": 21.29
+        },
+        "D11_E065": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.151,
+          "grasp12_mae": 2.17,
+          "chunk50_mae": 4.141,
+          "wroll_grasp12_mae": 2.271,
+          "start_disp11_med": 31.1
+        },
+        "D11_E073": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.865,
+          "grasp12_mae": 2.308,
+          "chunk50_mae": 6.168,
+          "wroll_grasp12_mae": 1.762,
+          "start_disp11_med": 27.24
+        },
+        "D11_E082": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.203,
+          "grasp12_mae": 1.994,
+          "chunk50_mae": 4.212,
+          "wroll_grasp12_mae": 0.922,
+          "start_disp11_med": 24.61
+        },
+        "D11_E091": {
+          "bucket": "snail_std",
+          "exec12_mae": 1.974,
+          "grasp12_mae": 2.011,
+          "chunk50_mae": 3.55,
+          "wroll_grasp12_mae": 1.02,
+          "start_disp11_med": 18.1
+        },
+        "D14_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.095,
+          "grasp12_mae": 3.186,
+          "chunk50_mae": 6.203,
+          "wroll_grasp12_mae": 3.302,
+          "start_disp11_med": 22.65
+        },
+        "D14_E013": {
+          "bucket": "bear_std",
+          "exec12_mae": 2.805,
+          "grasp12_mae": 2.717,
+          "chunk50_mae": 5.482,
+          "wroll_grasp12_mae": 1.958,
+          "start_disp11_med": 30.47
+        },
+        "D14_E023": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.976,
+          "grasp12_mae": 3.052,
+          "chunk50_mae": 5.556,
+          "wroll_grasp12_mae": 1.103,
+          "start_disp11_med": 22.03
+        },
+        "D14_E032": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.425,
+          "grasp12_mae": 2.118,
+          "chunk50_mae": 4.424,
+          "wroll_grasp12_mae": 1.657,
+          "start_disp11_med": 24.4
+        },
+        "D14_E043": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.572,
+          "grasp12_mae": 2.58,
+          "chunk50_mae": 4.804,
+          "wroll_grasp12_mae": 2.266,
+          "start_disp11_med": 22.26
+        },
+        "D14_E052": {
+          "bucket": "snail_swap",
+          "exec12_mae": 3.181,
+          "grasp12_mae": 3.051,
+          "chunk50_mae": 5.878,
+          "wroll_grasp12_mae": 3.005,
+          "start_disp11_med": 27.57
+        }
+      }
+    },
+    "v3_ep50": {
+      "n_episodes": 12,
+      "n_samples": 663,
+      "step0": {
+        "n": 663,
+        "mae": 1.541,
+        "rmse": 2.462,
+        "per_joint_mae": {
+          "pan": 0.774,
+          "lift": 1.772,
+          "elbow": 1.92,
+          "w_flex": 1.456,
+          "w_roll": 1.26,
+          "grip": 2.064
+        }
+      },
+      "exec12": {
+        "n": 663,
+        "mae": 2.655,
+        "rmse": 4.514,
+        "per_joint_mae": {
+          "pan": 1.264,
+          "lift": 3.121,
+          "elbow": 3.179,
+          "w_flex": 2.54,
+          "w_roll": 2.104,
+          "grip": 3.722
+        }
+      },
+      "chunk50": {
+        "n": 663,
+        "mae": 5.057,
+        "rmse": 8.268,
+        "per_joint_mae": {
+          "pan": 1.935,
+          "lift": 5.695,
+          "elbow": 5.862,
+          "w_flex": 5.264,
+          "w_roll": 4.69,
+          "grip": 6.893
+        }
+      },
+      "start_phase_exec12": {
+        "n": 48,
+        "mae": 2.747,
+        "rmse": 4.48,
+        "per_joint_mae": {
+          "pan": 1.662,
+          "lift": 5.778,
+          "elbow": 4.519,
+          "w_flex": 2.507,
+          "w_roll": 1.512,
+          "grip": 0.505
+        }
+      },
+      "grasp_phase_exec12": {
+        "n": 523,
+        "mae": 2.559,
+        "rmse": 4.453,
+        "per_joint_mae": {
+          "pan": 1.178,
+          "lift": 2.547,
+          "elbow": 2.809,
+          "w_flex": 2.577,
+          "w_roll": 2.081,
+          "grip": 4.164
+        }
+      },
+      "rot_grasp_exec12": {
+        "n": 196,
+        "mae": 2.653,
+        "rmse": 4.263,
+        "per_joint_mae": {
+          "pan": 1.455,
+          "lift": 2.453,
+          "elbow": 2.662,
+          "w_flex": 2.533,
+          "w_roll": 2.684,
+          "grip": 4.134
+        }
+      },
+      "start_disp0_med": 5.85,
+      "start_disp11_med": 25.34,
+      "per_bucket": {
+        "bear_std": {
+          "exec12": {
+            "n": 226,
+            "mae": 3.058,
+            "rmse": 5.246,
+            "per_joint_mae": {
+              "pan": 1.509,
+              "lift": 3.011,
+              "elbow": 3.477,
+              "w_flex": 3.186,
+              "w_roll": 2.615,
+              "grip": 4.55
+            }
+          },
+          "grasp12": {
+            "n": 182,
+            "mae": 2.992,
+            "rmse": 5.208,
+            "per_joint_mae": {
+              "pan": 1.44,
+              "lift": 2.613,
+              "elbow": 3.272,
+              "w_flex": 3.243,
+              "w_roll": 2.684,
+              "grip": 4.703
+            }
+          },
+          "chunk50": {
+            "n": 226,
+            "mae": 5.885,
+            "rmse": 9.539,
+            "per_joint_mae": {
+              "pan": 2.307,
+              "lift": 5.842,
+              "elbow": 6.436,
+              "w_flex": 6.358,
+              "w_roll": 6.085,
+              "grip": 8.284
+            }
+          }
+        },
+        "bear_swap": {
+          "exec12": {
+            "n": 107,
+            "mae": 2.509,
+            "rmse": 4.179,
+            "per_joint_mae": {
+              "pan": 1.23,
+              "lift": 3.004,
+              "elbow": 3.207,
+              "w_flex": 2.733,
+              "w_roll": 1.581,
+              "grip": 3.3
+            }
+          },
+          "grasp12": {
+            "n": 84,
+            "mae": 2.372,
+            "rmse": 4.038,
+            "per_joint_mae": {
+              "pan": 1.024,
+              "lift": 2.248,
+              "elbow": 2.734,
+              "w_flex": 2.815,
+              "w_roll": 1.443,
+              "grip": 3.969
+            }
+          },
+          "chunk50": {
+            "n": 107,
+            "mae": 4.639,
+            "rmse": 7.317,
+            "per_joint_mae": {
+              "pan": 1.811,
+              "lift": 5.083,
+              "elbow": 5.477,
+              "w_flex": 5.696,
+              "w_roll": 3.21,
+              "grip": 6.554
+            }
+          }
+        },
+        "snail_std": {
+          "exec12": {
+            "n": 222,
+            "mae": 2.234,
+            "rmse": 3.743,
+            "per_joint_mae": {
+              "pan": 0.928,
+              "lift": 3.094,
+              "elbow": 2.719,
+              "w_flex": 2.044,
+              "w_roll": 1.596,
+              "grip": 3.026
+            }
+          },
+          "grasp12": {
+            "n": 167,
+            "mae": 2.076,
+            "rmse": 3.601,
+            "per_joint_mae": {
+              "pan": 0.874,
+              "lift": 2.366,
+              "elbow": 2.196,
+              "w_flex": 2.064,
+              "w_roll": 1.46,
+              "grip": 3.498
+            }
+          },
+          "chunk50": {
+            "n": 222,
+            "mae": 4.375,
+            "rmse": 7.071,
+            "per_joint_mae": {
+              "pan": 1.456,
+              "lift": 5.544,
+              "elbow": 5.334,
+              "w_flex": 4.531,
+              "w_roll": 3.415,
+              "grip": 5.97
+            }
+          }
+        },
+        "snail_swap": {
+          "exec12": {
+            "n": 108,
+            "mae": 2.816,
+            "rmse": 4.618,
+            "per_joint_mae": {
+              "pan": 1.475,
+              "lift": 3.523,
+              "elbow": 3.468,
+              "w_flex": 2.012,
+              "w_roll": 2.592,
+              "grip": 3.827
+            }
+          },
+          "grasp12": {
+            "n": 90,
+            "mae": 2.746,
+            "rmse": 4.58,
+            "per_joint_mae": {
+              "pan": 1.353,
+              "lift": 3.027,
+              "elbow": 3.068,
+              "w_flex": 1.95,
+              "w_roll": 2.598,
+              "grip": 4.48
+            }
+          },
+          "chunk50": {
+            "n": 108,
+            "mae": 5.125,
+            "rmse": 8.549,
+            "per_joint_mae": {
+              "pan": 2.261,
+              "lift": 6.304,
+              "elbow": 6.119,
+              "w_flex": 4.037,
+              "w_roll": 5.838,
+              "grip": 6.191
+            }
+          }
+        }
+      },
+      "per_ep": {
+        "D11_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.707,
+          "grasp12_mae": 3.437,
+          "chunk50_mae": 6.459,
+          "wroll_grasp12_mae": 3.49,
+          "start_disp11_med": 24.04
+        },
+        "D11_E014": {
+          "bucket": "bear_std",
+          "exec12_mae": 2.982,
+          "grasp12_mae": 2.704,
+          "chunk50_mae": 5.77,
+          "wroll_grasp12_mae": 1.57,
+          "start_disp11_med": 22.67
+        },
+        "D11_E065": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.17,
+          "grasp12_mae": 2.162,
+          "chunk50_mae": 4.106,
+          "wroll_grasp12_mae": 2.124,
+          "start_disp11_med": 32.8
+        },
+        "D11_E073": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.681,
+          "grasp12_mae": 2.18,
+          "chunk50_mae": 5.729,
+          "wroll_grasp12_mae": 1.609,
+          "start_disp11_med": 28.26
+        },
+        "D11_E082": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.168,
+          "grasp12_mae": 2.057,
+          "chunk50_mae": 3.97,
+          "wroll_grasp12_mae": 0.84,
+          "start_disp11_med": 25.47
+        },
+        "D11_E091": {
+          "bucket": "snail_std",
+          "exec12_mae": 1.867,
+          "grasp12_mae": 1.902,
+          "chunk50_mae": 3.455,
+          "wroll_grasp12_mae": 0.915,
+          "start_disp11_med": 17.12
+        },
+        "D14_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.116,
+          "grasp12_mae": 3.212,
+          "chunk50_mae": 6.302,
+          "wroll_grasp12_mae": 3.337,
+          "start_disp11_med": 25.51
+        },
+        "D14_E013": {
+          "bucket": "bear_std",
+          "exec12_mae": 2.667,
+          "grasp12_mae": 2.615,
+          "chunk50_mae": 5.1,
+          "wroll_grasp12_mae": 1.952,
+          "start_disp11_med": 31.02
+        },
+        "D14_E023": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.733,
+          "grasp12_mae": 2.765,
+          "chunk50_mae": 5.137,
+          "wroll_grasp12_mae": 1.152,
+          "start_disp11_med": 20.79
+        },
+        "D14_E032": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.319,
+          "grasp12_mae": 2.062,
+          "chunk50_mae": 4.222,
+          "wroll_grasp12_mae": 1.674,
+          "start_disp11_med": 23.64
+        },
+        "D14_E043": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.562,
+          "grasp12_mae": 2.568,
+          "chunk50_mae": 4.723,
+          "wroll_grasp12_mae": 2.358,
+          "start_disp11_med": 24.32
+        },
+        "D14_E052": {
+          "bucket": "snail_swap",
+          "exec12_mae": 3.048,
+          "grasp12_mae": 2.898,
+          "chunk50_mae": 5.489,
+          "wroll_grasp12_mae": 2.805,
+          "start_disp11_med": 27.42
+        }
+      }
+    }
+  },
+  "bench_v3_full_22ep": {
+    "v3_ep30": {
+      "n_episodes": 22,
+      "n_samples": 1228,
+      "step0": {
+        "n": 1228,
+        "mae": 1.628,
+        "rmse": 2.677,
+        "per_joint_mae": {
+          "pan": 0.793,
+          "lift": 1.823,
+          "elbow": 2.068,
+          "w_flex": 1.534,
+          "w_roll": 1.227,
+          "grip": 2.322
+        }
+      },
+      "exec12": {
+        "n": 1228,
+        "mae": 2.796,
+        "rmse": 4.831,
+        "per_joint_mae": {
+          "pan": 1.26,
+          "lift": 3.196,
+          "elbow": 3.334,
+          "w_flex": 2.63,
+          "w_roll": 2.156,
+          "grip": 4.196
+        }
+      },
+      "chunk50": {
+        "n": 1228,
+        "mae": 5.286,
+        "rmse": 8.628,
+        "per_joint_mae": {
+          "pan": 1.956,
+          "lift": 5.805,
+          "elbow": 5.973,
+          "w_flex": 5.413,
+          "w_roll": 4.848,
+          "grip": 7.722
+        }
+      },
+      "start_phase_exec12": {
+        "n": 88,
+        "mae": 2.869,
+        "rmse": 4.531,
+        "per_joint_mae": {
+          "pan": 1.682,
+          "lift": 5.838,
+          "elbow": 4.699,
+          "w_flex": 2.831,
+          "w_roll": 1.566,
+          "grip": 0.597
+        }
+      },
+      "grasp_phase_exec12": {
+        "n": 972,
+        "mae": 2.703,
+        "rmse": 4.835,
+        "per_joint_mae": {
+          "pan": 1.147,
+          "lift": 2.582,
+          "elbow": 2.984,
+          "w_flex": 2.657,
+          "w_roll": 2.092,
+          "grip": 4.755
+        }
+      },
+      "rot_grasp_exec12": {
+        "n": 346,
+        "mae": 2.767,
+        "rmse": 4.365,
+        "per_joint_mae": {
+          "pan": 1.409,
+          "lift": 2.582,
+          "elbow": 3.094,
+          "w_flex": 2.77,
+          "w_roll": 2.817,
+          "grip": 3.932
+        }
+      },
+      "start_disp0_med": 4.42,
+      "start_disp11_med": 22.6,
+      "per_bucket": {
+        "bear_std": {
+          "exec12": {
+            "n": 283,
+            "mae": 3.098,
+            "rmse": 5.365,
+            "per_joint_mae": {
+              "pan": 1.501,
+              "lift": 3.234,
+              "elbow": 3.51,
+              "w_flex": 3.025,
+              "w_roll": 2.422,
+              "grip": 4.893
+            }
+          },
+          "grasp12": {
+            "n": 218,
+            "mae": 3.026,
+            "rmse": 5.406,
+            "per_joint_mae": {
+              "pan": 1.415,
+              "lift": 2.71,
+              "elbow": 3.251,
+              "w_flex": 3.192,
+              "w_roll": 2.36,
+              "grip": 5.227
+            }
+          },
+          "chunk50": {
+            "n": 283,
+            "mae": 5.939,
+            "rmse": 9.5,
+            "per_joint_mae": {
+              "pan": 2.4,
+              "lift": 6.484,
+              "elbow": 6.524,
+              "w_flex": 5.996,
+              "w_roll": 5.554,
+              "grip": 8.676
+            }
+          }
+        },
+        "bear_swap": {
+          "exec12": {
+            "n": 299,
+            "mae": 2.873,
+            "rmse": 5.379,
+            "per_joint_mae": {
+              "pan": 1.188,
+              "lift": 3.135,
+              "elbow": 3.212,
+              "w_flex": 2.852,
+              "w_roll": 1.687,
+              "grip": 5.164
+            }
+          },
+          "grasp12": {
+            "n": 231,
+            "mae": 2.781,
+            "rmse": 5.506,
+            "per_joint_mae": {
+              "pan": 0.991,
+              "lift": 2.326,
+              "elbow": 2.875,
+              "w_flex": 2.887,
+              "w_roll": 1.551,
+              "grip": 6.055
+            }
+          },
+          "chunk50": {
+            "n": 299,
+            "mae": 5.479,
+            "rmse": 9.162,
+            "per_joint_mae": {
+              "pan": 1.8,
+              "lift": 5.776,
+              "elbow": 5.87,
+              "w_flex": 6.175,
+              "w_roll": 3.791,
+              "grip": 9.46
+            }
+          }
+        },
+        "snail_std": {
+          "exec12": {
+            "n": 310,
+            "mae": 2.435,
+            "rmse": 3.976,
+            "per_joint_mae": {
+              "pan": 1.025,
+              "lift": 3.006,
+              "elbow": 3.057,
+              "w_flex": 2.277,
+              "w_roll": 2.139,
+              "grip": 3.103
+            }
+          },
+          "grasp12": {
+            "n": 245,
+            "mae": 2.364,
+            "rmse": 3.961,
+            "per_joint_mae": {
+              "pan": 0.981,
+              "lift": 2.461,
+              "elbow": 2.749,
+              "w_flex": 2.38,
+              "w_roll": 2.123,
+              "grip": 3.49
+            }
+          },
+          "chunk50": {
+            "n": 310,
+            "mae": 4.687,
+            "rmse": 7.652,
+            "per_joint_mae": {
+              "pan": 1.569,
+              "lift": 5.421,
+              "elbow": 5.204,
+              "w_flex": 4.797,
+              "w_roll": 4.573,
+              "grip": 6.557
+            }
+          }
+        },
+        "snail_swap": {
+          "exec12": {
+            "n": 336,
+            "mae": 2.806,
+            "rmse": 4.555,
+            "per_joint_mae": {
+              "pan": 1.339,
+              "lift": 3.394,
+              "elbow": 3.552,
+              "w_flex": 2.426,
+              "w_roll": 2.365,
+              "grip": 3.76
+            }
+          },
+          "grasp12": {
+            "n": 278,
+            "mae": 2.685,
+            "rmse": 4.453,
+            "per_joint_mae": {
+              "pan": 1.215,
+              "lift": 2.799,
+              "elbow": 3.072,
+              "w_flex": 2.293,
+              "w_roll": 2.303,
+              "grip": 4.427
+            }
+          },
+          "chunk50": {
+            "n": 336,
+            "mae": 5.125,
+            "rmse": 8.219,
+            "per_joint_mae": {
+              "pan": 2.078,
+              "lift": 5.616,
+              "elbow": 6.316,
+              "w_flex": 4.825,
+              "w_roll": 5.437,
+              "grip": 6.475
+            }
+          }
+        }
+      },
+      "per_ep": {
+        "D11_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.723,
+          "grasp12_mae": 3.452,
+          "chunk50_mae": 6.467,
+          "wroll_grasp12_mae": 3.318,
+          "start_disp11_med": 22.09
+        },
+        "D11_E014": {
+          "bucket": "bear_std",
+          "exec12_mae": 2.914,
+          "grasp12_mae": 2.644,
+          "chunk50_mae": 5.722,
+          "wroll_grasp12_mae": 1.395,
+          "start_disp11_med": 20.46
+        },
+        "D11_E023": {
+          "bucket": "bear_std",
+          "exec12_mae": 2.97,
+          "grasp12_mae": 2.843,
+          "chunk50_mae": 5.526,
+          "wroll_grasp12_mae": 1.187,
+          "start_disp11_med": 20.98
+        },
+        "D11_E032": {
+          "bucket": "bear_swap",
+          "exec12_mae": 3.657,
+          "grasp12_mae": 3.643,
+          "chunk50_mae": 6.1,
+          "wroll_grasp12_mae": 1.139,
+          "start_disp11_med": 20.51
+        },
+        "D11_E041": {
+          "bucket": "bear_swap",
+          "exec12_mae": 3.046,
+          "grasp12_mae": 2.54,
+          "chunk50_mae": 6.588,
+          "wroll_grasp12_mae": 1.521,
+          "start_disp11_med": 20.91
+        },
+        "D11_E050": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.744,
+          "grasp12_mae": 2.771,
+          "chunk50_mae": 5.788,
+          "wroll_grasp12_mae": 2.392,
+          "start_disp11_med": 24.6
+        },
+        "D11_E059": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.64,
+          "grasp12_mae": 2.656,
+          "chunk50_mae": 5.232,
+          "wroll_grasp12_mae": 1.253,
+          "start_disp11_med": 22.94
+        },
+        "D11_E065": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.214,
+          "grasp12_mae": 2.24,
+          "chunk50_mae": 4.191,
+          "wroll_grasp12_mae": 2.288,
+          "start_disp11_med": 26.29
+        },
+        "D11_E073": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.687,
+          "grasp12_mae": 2.241,
+          "chunk50_mae": 5.752,
+          "wroll_grasp12_mae": 1.592,
+          "start_disp11_med": 25.17
+        },
+        "D11_E082": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.22,
+          "grasp12_mae": 2.099,
+          "chunk50_mae": 4.056,
+          "wroll_grasp12_mae": 0.949,
+          "start_disp11_med": 23.24
+        },
+        "D11_E091": {
+          "bucket": "snail_std",
+          "exec12_mae": 1.995,
+          "grasp12_mae": 2.025,
+          "chunk50_mae": 3.563,
+          "wroll_grasp12_mae": 0.985,
+          "start_disp11_med": 17.82
+        },
+        "D11_E100": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.998,
+          "grasp12_mae": 2.946,
+          "chunk50_mae": 5.906,
+          "wroll_grasp12_mae": 3.3,
+          "start_disp11_med": 23.86
+        },
+        "D11_E109": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.792,
+          "grasp12_mae": 2.796,
+          "chunk50_mae": 5.257,
+          "wroll_grasp12_mae": 3.327,
+          "start_disp11_med": 21.81
+        },
+        "D11_E119": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.496,
+          "grasp12_mae": 2.45,
+          "chunk50_mae": 4.07,
+          "wroll_grasp12_mae": 1.279,
+          "start_disp11_med": 24.35
+        },
+        "D11_E128": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.606,
+          "grasp12_mae": 2.474,
+          "chunk50_mae": 4.675,
+          "wroll_grasp12_mae": 1.893,
+          "start_disp11_med": 22.94
+        },
+        "D11_E137": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.884,
+          "grasp12_mae": 2.546,
+          "chunk50_mae": 5.2,
+          "wroll_grasp12_mae": 1.568,
+          "start_disp11_med": 19.51
+        },
+        "D14_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.209,
+          "grasp12_mae": 3.278,
+          "chunk50_mae": 6.433,
+          "wroll_grasp12_mae": 3.268,
+          "start_disp11_med": 22.64
+        },
+        "D14_E013": {
+          "bucket": "bear_std",
+          "exec12_mae": 2.828,
+          "grasp12_mae": 2.784,
+          "chunk50_mae": 5.489,
+          "wroll_grasp12_mae": 1.898,
+          "start_disp11_med": 27.61
+        },
+        "D14_E023": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.935,
+          "grasp12_mae": 2.987,
+          "chunk50_mae": 5.317,
+          "wroll_grasp12_mae": 1.082,
+          "start_disp11_med": 21.02
+        },
+        "D14_E032": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.347,
+          "grasp12_mae": 2.098,
+          "chunk50_mae": 4.269,
+          "wroll_grasp12_mae": 1.562,
+          "start_disp11_med": 22.27
+        },
+        "D14_E043": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.562,
+          "grasp12_mae": 2.539,
+          "chunk50_mae": 5.016,
+          "wroll_grasp12_mae": 2.318,
+          "start_disp11_med": 19.45
+        },
+        "D14_E052": {
+          "bucket": "snail_swap",
+          "exec12_mae": 3.187,
+          "grasp12_mae": 3.03,
+          "chunk50_mae": 5.571,
+          "wroll_grasp12_mae": 3.085,
+          "start_disp11_med": 25.17
+        }
+      }
+    },
+    "v3_ep35": {
+      "n_episodes": 22,
+      "n_samples": 1228,
+      "step0": {
+        "n": 1228,
+        "mae": 1.602,
+        "rmse": 2.635,
+        "per_joint_mae": {
+          "pan": 0.8,
+          "lift": 1.801,
+          "elbow": 2.054,
+          "w_flex": 1.482,
+          "w_roll": 1.22,
+          "grip": 2.256
+        }
+      },
+      "exec12": {
+        "n": 1228,
+        "mae": 2.78,
+        "rmse": 4.814,
+        "per_joint_mae": {
+          "pan": 1.276,
+          "lift": 3.229,
+          "elbow": 3.427,
+          "w_flex": 2.58,
+          "w_roll": 2.144,
+          "grip": 4.022
+        }
+      },
+      "chunk50": {
+        "n": 1228,
+        "mae": 5.329,
+        "rmse": 8.742,
+        "per_joint_mae": {
+          "pan": 1.995,
+          "lift": 5.908,
+          "elbow": 6.325,
+          "w_flex": 5.391,
+          "w_roll": 4.849,
+          "grip": 7.505
+        }
+      },
+      "start_phase_exec12": {
+        "n": 88,
+        "mae": 2.881,
+        "rmse": 4.678,
+        "per_joint_mae": {
+          "pan": 1.728,
+          "lift": 5.988,
+          "elbow": 4.788,
+          "w_flex": 2.738,
+          "w_roll": 1.549,
+          "grip": 0.495
+        }
+      },
+      "grasp_phase_exec12": {
+        "n": 972,
+        "mae": 2.674,
+        "rmse": 4.778,
+        "per_joint_mae": {
+          "pan": 1.16,
+          "lift": 2.565,
+          "elbow": 3.022,
+          "w_flex": 2.601,
+          "w_roll": 2.095,
+          "grip": 4.6
+        }
+      },
+      "rot_grasp_exec12": {
+        "n": 346,
+        "mae": 2.729,
+        "rmse": 4.322,
+        "per_joint_mae": {
+          "pan": 1.43,
+          "lift": 2.542,
+          "elbow": 3.058,
+          "w_flex": 2.694,
+          "w_roll": 2.794,
+          "grip": 3.854
+        }
+      },
+      "start_disp0_med": 4.58,
+      "start_disp11_med": 23.87,
+      "per_bucket": {
+        "bear_std": {
+          "exec12": {
+            "n": 283,
+            "mae": 3.049,
+            "rmse": 5.242,
+            "per_joint_mae": {
+              "pan": 1.51,
+              "lift": 3.269,
+              "elbow": 3.649,
+              "w_flex": 2.963,
+              "w_roll": 2.385,
+              "grip": 4.519
+            }
+          },
+          "grasp12": {
+            "n": 218,
+            "mae": 2.937,
+            "rmse": 5.182,
+            "per_joint_mae": {
+              "pan": 1.406,
+              "lift": 2.661,
+              "elbow": 3.252,
+              "w_flex": 3.115,
+              "w_roll": 2.402,
+              "grip": 4.787
+            }
+          },
+          "chunk50": {
+            "n": 283,
+            "mae": 5.928,
+            "rmse": 9.527,
+            "per_joint_mae": {
+              "pan": 2.456,
+              "lift": 6.488,
+              "elbow": 6.966,
+              "w_flex": 5.957,
+              "w_roll": 5.391,
+              "grip": 8.308
+            }
+          }
+        },
+        "bear_swap": {
+          "exec12": {
+            "n": 299,
+            "mae": 2.901,
+            "rmse": 5.401,
+            "per_joint_mae": {
+              "pan": 1.186,
+              "lift": 3.241,
+              "elbow": 3.366,
+              "w_flex": 2.859,
+              "w_roll": 1.753,
+              "grip": 4.999
+            }
+          },
+          "grasp12": {
+            "n": 231,
+            "mae": 2.806,
+            "rmse": 5.492,
+            "per_joint_mae": {
+              "pan": 1.006,
+              "lift": 2.379,
+              "elbow": 2.937,
+              "w_flex": 2.914,
+              "w_roll": 1.614,
+              "grip": 5.985
+            }
+          },
+          "chunk50": {
+            "n": 299,
+            "mae": 5.61,
+            "rmse": 9.402,
+            "per_joint_mae": {
+              "pan": 1.815,
+              "lift": 5.951,
+              "elbow": 6.24,
+              "w_flex": 6.283,
+              "w_roll": 4.016,
+              "grip": 9.357
+            }
+          }
+        },
+        "snail_std": {
+          "exec12": {
+            "n": 310,
+            "mae": 2.435,
+            "rmse": 4.005,
+            "per_joint_mae": {
+              "pan": 1.065,
+              "lift": 3.087,
+              "elbow": 3.191,
+              "w_flex": 2.161,
+              "w_roll": 2.127,
+              "grip": 2.98
+            }
+          },
+          "grasp12": {
+            "n": 245,
+            "mae": 2.325,
+            "rmse": 3.902,
+            "per_joint_mae": {
+              "pan": 1.008,
+              "lift": 2.406,
+              "elbow": 2.803,
+              "w_flex": 2.224,
+              "w_roll": 2.122,
+              "grip": 3.389
+            }
+          },
+          "chunk50": {
+            "n": 310,
+            "mae": 4.746,
+            "rmse": 7.728,
+            "per_joint_mae": {
+              "pan": 1.629,
+              "lift": 5.631,
+              "elbow": 5.802,
+              "w_flex": 4.67,
+              "w_roll": 4.561,
+              "grip": 6.184
+            }
+          }
+        },
+        "snail_swap": {
+          "exec12": {
+            "n": 336,
+            "mae": 2.764,
+            "rmse": 4.562,
+            "per_joint_mae": {
+              "pan": 1.354,
+              "lift": 3.317,
+              "elbow": 3.513,
+              "w_flex": 2.396,
+              "w_roll": 2.304,
+              "grip": 3.7
+            }
+          },
+          "grasp12": {
+            "n": 278,
+            "mae": 2.666,
+            "rmse": 4.506,
+            "per_joint_mae": {
+              "pan": 1.231,
+              "lift": 2.786,
+              "elbow": 3.107,
+              "w_flex": 2.271,
+              "w_roll": 2.228,
+              "grip": 4.375
+            }
+          },
+          "chunk50": {
+            "n": 336,
+            "mae": 5.12,
+            "rmse": 8.328,
+            "per_joint_mae": {
+              "pan": 2.105,
+              "lift": 5.64,
+              "elbow": 6.346,
+              "w_flex": 4.802,
+              "w_roll": 5.393,
+              "grip": 6.432
+            }
+          }
+        }
+      },
+      "per_ep": {
+        "D11_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.73,
+          "grasp12_mae": 3.454,
+          "chunk50_mae": 6.683,
+          "wroll_grasp12_mae": 3.543,
+          "start_disp11_med": 24.57
+        },
+        "D11_E014": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.001,
+          "grasp12_mae": 2.673,
+          "chunk50_mae": 6.079,
+          "wroll_grasp12_mae": 1.388,
+          "start_disp11_med": 21.29
+        },
+        "D11_E023": {
+          "bucket": "bear_std",
+          "exec12_mae": 2.858,
+          "grasp12_mae": 2.573,
+          "chunk50_mae": 5.463,
+          "wroll_grasp12_mae": 1.134,
+          "start_disp11_med": 21.45
+        },
+        "D11_E032": {
+          "bucket": "bear_swap",
+          "exec12_mae": 3.651,
+          "grasp12_mae": 3.575,
+          "chunk50_mae": 6.091,
+          "wroll_grasp12_mae": 1.111,
+          "start_disp11_med": 24.55
+        },
+        "D11_E041": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.999,
+          "grasp12_mae": 2.551,
+          "chunk50_mae": 6.593,
+          "wroll_grasp12_mae": 1.649,
+          "start_disp11_med": 22.67
+        },
+        "D11_E050": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.731,
+          "grasp12_mae": 2.762,
+          "chunk50_mae": 5.964,
+          "wroll_grasp12_mae": 2.469,
+          "start_disp11_med": 24.86
+        },
+        "D11_E059": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.755,
+          "grasp12_mae": 2.829,
+          "chunk50_mae": 5.402,
+          "wroll_grasp12_mae": 1.364,
+          "start_disp11_med": 26.32
+        },
+        "D11_E065": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.151,
+          "grasp12_mae": 2.17,
+          "chunk50_mae": 4.141,
+          "wroll_grasp12_mae": 2.271,
+          "start_disp11_med": 31.1
+        },
+        "D11_E073": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.865,
+          "grasp12_mae": 2.308,
+          "chunk50_mae": 6.168,
+          "wroll_grasp12_mae": 1.762,
+          "start_disp11_med": 27.24
+        },
+        "D11_E082": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.203,
+          "grasp12_mae": 1.994,
+          "chunk50_mae": 4.212,
+          "wroll_grasp12_mae": 0.922,
+          "start_disp11_med": 24.61
+        },
+        "D11_E091": {
+          "bucket": "snail_std",
+          "exec12_mae": 1.974,
+          "grasp12_mae": 2.011,
+          "chunk50_mae": 3.55,
+          "wroll_grasp12_mae": 1.02,
+          "start_disp11_med": 18.1
+        },
+        "D11_E100": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.967,
+          "grasp12_mae": 2.942,
+          "chunk50_mae": 5.754,
+          "wroll_grasp12_mae": 3.444,
+          "start_disp11_med": 25.48
+        },
+        "D11_E109": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.736,
+          "grasp12_mae": 2.738,
+          "chunk50_mae": 5.16,
+          "wroll_grasp12_mae": 3.244,
+          "start_disp11_med": 23.89
+        },
+        "D11_E119": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.48,
+          "grasp12_mae": 2.454,
+          "chunk50_mae": 4.228,
+          "wroll_grasp12_mae": 1.177,
+          "start_disp11_med": 25.73
+        },
+        "D11_E128": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.565,
+          "grasp12_mae": 2.439,
+          "chunk50_mae": 4.592,
+          "wroll_grasp12_mae": 1.822,
+          "start_disp11_med": 25.97
+        },
+        "D11_E137": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.728,
+          "grasp12_mae": 2.413,
+          "chunk50_mae": 5.176,
+          "wroll_grasp12_mae": 1.236,
+          "start_disp11_med": 19.75
+        },
+        "D14_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.095,
+          "grasp12_mae": 3.186,
+          "chunk50_mae": 6.203,
+          "wroll_grasp12_mae": 3.302,
+          "start_disp11_med": 22.65
+        },
+        "D14_E013": {
+          "bucket": "bear_std",
+          "exec12_mae": 2.805,
+          "grasp12_mae": 2.717,
+          "chunk50_mae": 5.482,
+          "wroll_grasp12_mae": 1.958,
+          "start_disp11_med": 30.47
+        },
+        "D14_E023": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.976,
+          "grasp12_mae": 3.052,
+          "chunk50_mae": 5.556,
+          "wroll_grasp12_mae": 1.103,
+          "start_disp11_med": 22.03
+        },
+        "D14_E032": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.425,
+          "grasp12_mae": 2.118,
+          "chunk50_mae": 4.424,
+          "wroll_grasp12_mae": 1.657,
+          "start_disp11_med": 24.4
+        },
+        "D14_E043": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.572,
+          "grasp12_mae": 2.58,
+          "chunk50_mae": 4.804,
+          "wroll_grasp12_mae": 2.266,
+          "start_disp11_med": 22.26
+        },
+        "D14_E052": {
+          "bucket": "snail_swap",
+          "exec12_mae": 3.181,
+          "grasp12_mae": 3.051,
+          "chunk50_mae": 5.878,
+          "wroll_grasp12_mae": 3.005,
+          "start_disp11_med": 27.57
+        }
+      }
+    },
+    "v3_ep50": {
+      "n_episodes": 22,
+      "n_samples": 1228,
+      "step0": {
+        "n": 1228,
+        "mae": 1.567,
+        "rmse": 2.587,
+        "per_joint_mae": {
+          "pan": 0.792,
+          "lift": 1.758,
+          "elbow": 1.917,
+          "w_flex": 1.502,
+          "w_roll": 1.205,
+          "grip": 2.231
+        }
+      },
+      "exec12": {
+        "n": 1228,
+        "mae": 2.729,
+        "rmse": 4.772,
+        "per_joint_mae": {
+          "pan": 1.263,
+          "lift": 3.118,
+          "elbow": 3.2,
+          "w_flex": 2.615,
+          "w_roll": 2.129,
+          "grip": 4.048
+        }
+      },
+      "chunk50": {
+        "n": 1228,
+        "mae": 5.217,
+        "rmse": 8.59,
+        "per_joint_mae": {
+          "pan": 1.94,
+          "lift": 5.682,
+          "elbow": 5.881,
+          "w_flex": 5.424,
+          "w_roll": 4.756,
+          "grip": 7.617
+        }
+      },
+      "start_phase_exec12": {
+        "n": 88,
+        "mae": 2.857,
+        "rmse": 4.643,
+        "per_joint_mae": {
+          "pan": 1.685,
+          "lift": 6.013,
+          "elbow": 4.694,
+          "w_flex": 2.771,
+          "w_roll": 1.5,
+          "grip": 0.483
+        }
+      },
+      "grasp_phase_exec12": {
+        "n": 972,
+        "mae": 2.634,
+        "rmse": 4.76,
+        "per_joint_mae": {
+          "pan": 1.149,
+          "lift": 2.5,
+          "elbow": 2.81,
+          "w_flex": 2.64,
+          "w_roll": 2.086,
+          "grip": 4.618
+        }
+      },
+      "rot_grasp_exec12": {
+        "n": 346,
+        "mae": 2.683,
+        "rmse": 4.281,
+        "per_joint_mae": {
+          "pan": 1.401,
+          "lift": 2.467,
+          "elbow": 2.913,
+          "w_flex": 2.754,
+          "w_roll": 2.734,
+          "grip": 3.832
+        }
+      },
+      "start_disp0_med": 4.5,
+      "start_disp11_med": 25.3,
+      "per_bucket": {
+        "bear_std": {
+          "exec12": {
+            "n": 283,
+            "mae": 3.009,
+            "rmse": 5.244,
+            "per_joint_mae": {
+              "pan": 1.526,
+              "lift": 3.051,
+              "elbow": 3.353,
+              "w_flex": 2.972,
+              "w_roll": 2.414,
+              "grip": 4.741
+            }
+          },
+          "grasp12": {
+            "n": 218,
+            "mae": 2.951,
+            "rmse": 5.292,
+            "per_joint_mae": {
+              "pan": 1.394,
+              "lift": 2.6,
+              "elbow": 3.059,
+              "w_flex": 3.112,
+              "w_roll": 2.448,
+              "grip": 5.091
+            }
+          },
+          "chunk50": {
+            "n": 283,
+            "mae": 5.769,
+            "rmse": 9.332,
+            "per_joint_mae": {
+              "pan": 2.422,
+              "lift": 6.105,
+              "elbow": 6.303,
+              "w_flex": 5.966,
+              "w_roll": 5.586,
+              "grip": 8.231
+            }
+          }
+        },
+        "bear_swap": {
+          "exec12": {
+            "n": 299,
+            "mae": 2.831,
+            "rmse": 5.31,
+            "per_joint_mae": {
+              "pan": 1.198,
+              "lift": 3.141,
+              "elbow": 3.091,
+              "w_flex": 2.842,
+              "w_roll": 1.768,
+              "grip": 4.949
+            }
+          },
+          "grasp12": {
+            "n": 231,
+            "mae": 2.728,
+            "rmse": 5.404,
+            "per_joint_mae": {
+              "pan": 1.015,
+              "lift": 2.331,
+              "elbow": 2.686,
+              "w_flex": 2.864,
+              "w_roll": 1.623,
+              "grip": 5.85
+            }
+          },
+          "chunk50": {
+            "n": 299,
+            "mae": 5.517,
+            "rmse": 9.266,
+            "per_joint_mae": {
+              "pan": 1.774,
+              "lift": 5.786,
+              "elbow": 5.872,
+              "w_flex": 6.251,
+              "w_roll": 3.937,
+              "grip": 9.483
+            }
+          }
+        },
+        "snail_std": {
+          "exec12": {
+            "n": 310,
+            "mae": 2.391,
+            "rmse": 3.993,
+            "per_joint_mae": {
+              "pan": 1.018,
+              "lift": 2.937,
+              "elbow": 2.941,
+              "w_flex": 2.283,
+              "w_roll": 2.167,
+              "grip": 2.999
+            }
+          },
+          "grasp12": {
+            "n": 245,
+            "mae": 2.306,
+            "rmse": 3.954,
+            "per_joint_mae": {
+              "pan": 0.982,
+              "lift": 2.324,
+              "elbow": 2.586,
+              "w_flex": 2.39,
+              "w_roll": 2.14,
+              "grip": 3.412
+            }
+          },
+          "chunk50": {
+            "n": 310,
+            "mae": 4.662,
+            "rmse": 7.654,
+            "per_joint_mae": {
+              "pan": 1.592,
+              "lift": 5.395,
+              "elbow": 5.256,
+              "w_flex": 4.761,
+              "w_roll": 4.492,
+              "grip": 6.478
+            }
+          }
+        },
+        "snail_swap": {
+          "exec12": {
+            "n": 336,
+            "mae": 2.713,
+            "rmse": 4.501,
+            "per_joint_mae": {
+              "pan": 1.325,
+              "lift": 3.323,
+              "elbow": 3.406,
+              "w_flex": 2.418,
+              "w_roll": 2.172,
+              "grip": 3.632
+            }
+          },
+          "grasp12": {
+            "n": 278,
+            "mae": 2.597,
+            "rmse": 4.387,
+            "per_joint_mae": {
+              "pan": 1.215,
+              "lift": 2.718,
+              "elbow": 2.916,
+              "w_flex": 2.304,
+              "w_roll": 2.136,
+              "grip": 4.293
+            }
+          },
+          "chunk50": {
+            "n": 336,
+            "mae": 5.003,
+            "rmse": 8.132,
+            "per_joint_mae": {
+              "pan": 2.002,
+              "lift": 5.499,
+              "elbow": 6.115,
+              "w_flex": 4.857,
+              "w_roll": 5.021,
+              "grip": 6.522
+            }
+          }
+        }
+      },
+      "per_ep": {
+        "D11_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.707,
+          "grasp12_mae": 3.437,
+          "chunk50_mae": 6.459,
+          "wroll_grasp12_mae": 3.49,
+          "start_disp11_med": 24.04
+        },
+        "D11_E014": {
+          "bucket": "bear_std",
+          "exec12_mae": 2.982,
+          "grasp12_mae": 2.704,
+          "chunk50_mae": 5.77,
+          "wroll_grasp12_mae": 1.57,
+          "start_disp11_med": 22.67
+        },
+        "D11_E023": {
+          "bucket": "bear_std",
+          "exec12_mae": 2.815,
+          "grasp12_mae": 2.736,
+          "chunk50_mae": 5.305,
+          "wroll_grasp12_mae": 1.234,
+          "start_disp11_med": 23.09
+        },
+        "D11_E032": {
+          "bucket": "bear_swap",
+          "exec12_mae": 3.628,
+          "grasp12_mae": 3.546,
+          "chunk50_mae": 6.081,
+          "wroll_grasp12_mae": 1.164,
+          "start_disp11_med": 24.33
+        },
+        "D11_E041": {
+          "bucket": "bear_swap",
+          "exec12_mae": 3.023,
+          "grasp12_mae": 2.546,
+          "chunk50_mae": 6.517,
+          "wroll_grasp12_mae": 1.734,
+          "start_disp11_med": 23.23
+        },
+        "D11_E050": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.678,
+          "grasp12_mae": 2.698,
+          "chunk50_mae": 6.06,
+          "wroll_grasp12_mae": 2.305,
+          "start_disp11_med": 26.75
+        },
+        "D11_E059": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.783,
+          "grasp12_mae": 2.831,
+          "chunk50_mae": 5.437,
+          "wroll_grasp12_mae": 1.49,
+          "start_disp11_med": 26.13
+        },
+        "D11_E065": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.17,
+          "grasp12_mae": 2.162,
+          "chunk50_mae": 4.106,
+          "wroll_grasp12_mae": 2.124,
+          "start_disp11_med": 32.8
+        },
+        "D11_E073": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.681,
+          "grasp12_mae": 2.18,
+          "chunk50_mae": 5.729,
+          "wroll_grasp12_mae": 1.609,
+          "start_disp11_med": 28.26
+        },
+        "D11_E082": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.168,
+          "grasp12_mae": 2.057,
+          "chunk50_mae": 3.97,
+          "wroll_grasp12_mae": 0.84,
+          "start_disp11_med": 25.47
+        },
+        "D11_E091": {
+          "bucket": "snail_std",
+          "exec12_mae": 1.867,
+          "grasp12_mae": 1.902,
+          "chunk50_mae": 3.455,
+          "wroll_grasp12_mae": 0.915,
+          "start_disp11_med": 17.12
+        },
+        "D11_E100": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.86,
+          "grasp12_mae": 2.819,
+          "chunk50_mae": 5.721,
+          "wroll_grasp12_mae": 3.085,
+          "start_disp11_med": 26.74
+        },
+        "D11_E109": {
+          "bucket": "snail_std",
+          "exec12_mae": 2.78,
+          "grasp12_mae": 2.785,
+          "chunk50_mae": 5.35,
+          "wroll_grasp12_mae": 3.561,
+          "start_disp11_med": 24.5
+        },
+        "D11_E119": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.466,
+          "grasp12_mae": 2.5,
+          "chunk50_mae": 4.091,
+          "wroll_grasp12_mae": 1.151,
+          "start_disp11_med": 28.25
+        },
+        "D11_E128": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.554,
+          "grasp12_mae": 2.377,
+          "chunk50_mae": 4.558,
+          "wroll_grasp12_mae": 1.829,
+          "start_disp11_med": 27.38
+        },
+        "D11_E137": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.713,
+          "grasp12_mae": 2.339,
+          "chunk50_mae": 5.136,
+          "wroll_grasp12_mae": 1.261,
+          "start_disp11_med": 22.5
+        },
+        "D14_E004": {
+          "bucket": "bear_std",
+          "exec12_mae": 3.116,
+          "grasp12_mae": 3.212,
+          "chunk50_mae": 6.302,
+          "wroll_grasp12_mae": 3.337,
+          "start_disp11_med": 25.51
+        },
+        "D14_E013": {
+          "bucket": "bear_std",
+          "exec12_mae": 2.667,
+          "grasp12_mae": 2.615,
+          "chunk50_mae": 5.1,
+          "wroll_grasp12_mae": 1.952,
+          "start_disp11_med": 31.02
+        },
+        "D14_E023": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.733,
+          "grasp12_mae": 2.765,
+          "chunk50_mae": 5.137,
+          "wroll_grasp12_mae": 1.152,
+          "start_disp11_med": 20.79
+        },
+        "D14_E032": {
+          "bucket": "bear_swap",
+          "exec12_mae": 2.319,
+          "grasp12_mae": 2.062,
+          "chunk50_mae": 4.222,
+          "wroll_grasp12_mae": 1.674,
+          "start_disp11_med": 23.64
+        },
+        "D14_E043": {
+          "bucket": "snail_swap",
+          "exec12_mae": 2.562,
+          "grasp12_mae": 2.568,
+          "chunk50_mae": 4.723,
+          "wroll_grasp12_mae": 2.358,
+          "start_disp11_med": 24.32
+        },
+        "D14_E052": {
+          "bucket": "snail_swap",
+          "exec12_mae": 3.048,
+          "grasp12_mae": 2.898,
+          "chunk50_mae": 5.489,
+          "wroll_grasp12_mae": 2.805,
+          "start_disp11_med": 27.42
+        }
+      }
+    }
+  }
+}

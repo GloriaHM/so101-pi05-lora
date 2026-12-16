@@ -1,0 +1,20 @@
+# Python & OS
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.runtime/
+
+# Heavy local datasets, model weights, logs & secrets
+datasets/
+pi05_eval_logs/
+zhixingyun_backup/
+*.safetensors
+*.mp4
+!figures/*.mp4
+!figures/*.gif
+*.parquet
+*.log
+*.pid
+_askpass.sh
+.env

@@ -1,0 +1,150 @@
+{
+  "dataset_root": "/data/vla_runs/outputs/so101_clean_v3/dataset",
+  "repo_id": "local/so101_clean_v3",
+  "output_dir": "/data/vla_runs/outputs/so101_clean_v3/model",
+  "episodes": 196,
+  "episodes_by_day": {
+    "20261211": 137,
+    "20261214": 59
+  },
+  "excluded_ids": [
+    "D11_E001",
+    "D11_E002",
+    "D11_E003",
+    "D11_E005",
+    "D11_E008",
+    "D11_E113",
+    "D14_E022"
+  ],
+  "train_episodes": 174,
+  "validation_episodes": 22,
+  "train_by_day": {
+    "20261211": 121,
+    "20261214": 53
+  },
+  "validation_by_day": {
+    "20261211": 16,
+    "20261214": 6
+  },
+  "train_rows": 39026,
+  "validation_rows": 4878,
+  "epochs": 5,
+  "batch_size": 8,
+  "steps_per_epoch": 4879,
+  "steps": 24395,
+  "total_rows_5ep": 195130,
+  "eval_split": 0.11,
+  "eval_thresholds_rows": [
+    19513,
+    39026,
+    58539,
+    78052,
+    97565,
+    117078,
+    136591,
+    156104,
+    175617,
+    195130
+  ],
+  "train_balance_episodes": {
+    "bear_std": 39,
+    "bear_swap": 48,
+    "snail_std": 34,
+    "snail_swap": 53
+  },
+  "validation_balance_episodes": {
+    "bear_std": 5,
+    "bear_swap": 6,
+    "snail_std": 5,
+    "snail_swap": 6
+  },
+  "train_balance_frames": {
+    "bear_std": 9938,
+    "bear_swap": 10036,
+    "snail_std": 7266,
+    "snail_swap": 11786
+  },
+  "bucket_sampler": {
+    "enabled": true,
+    "strategy": "4_bucket_sqrt_p0.5_seeded_multinomial",
+    "power": 0.5,
+    "weights": {
+      "bear_std": 0.994416,
+      "bear_swap": 0.989549,
+      "snail_std": 1.162974,
+      "snail_swap": 0.913134
+    },
+    "effective_epoch_pct": {
+      "bear_std": 25.32,
+      "bear_swap": 25.45,
+      "snail_std": 21.65,
+      "snail_swap": 27.58
+    }
+  },
+  "validation_indices": [
+    0,
+    8,
+    17,
+    26,
+    35,
+    44,
+    53,
+    59,
+    67,
+    76,
+    85,
+    94,
+    103,
+    112,
+    121,
+    130,
+    140,
+    149,
+    158,
+    167,
+    178,
+    187
+  ],
+  "hue": [
+    -0.02,
+    0.02
+  ],
+  "normalization_stats": "exact_train_only_q02_q98_174eps_39026rows",
+  "quantile_stats_warning": "IMPORTANT: LeRobot QUANTILES normalizer reads keys named 'q01' and 'q99'. In V3, those 'q01'/'q99' slots actually store exact train-only 2nd and 98th percentiles (q02/q98) to keep pan/lift/grip/wrist_flex physical span aligned with V0 (~1.02x) while accommodating V3's expanded wrist_roll rotations ([-26.6, +63.9] deg) without diluting mid-range gradients.",
+  "quantile_percentiles_stored_in_q01_q99_keys": [
+    0.02,
+    0.98
+  ],
+  "train_only_action_q02_stored_as_q01": [
+    -12.1826,
+    -99.408,
+    -11.96,
+    -12.1471,
+    -26.6002,
+    0.0
+  ],
+  "train_only_action_q98_stored_as_q99": [
+    22.12,
+    24.3129,
+    98.9995,
+    79.3841,
+    63.9035,
+    54.0404
+  ],
+  "train_only_state_q02_stored_as_q01": [
+    -12.0696,
+    -98.7521,
+    -10.0045,
+    -10.9966,
+    -26.4813,
+    0.5902
+  ],
+  "train_only_state_q98_stored_as_q99": [
+    21.9282,
+    25.0416,
+    98.7438,
+    79.3385,
+    63.8514,
+    53.3115
+  ]
+}

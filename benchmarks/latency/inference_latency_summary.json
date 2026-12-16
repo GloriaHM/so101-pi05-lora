@@ -1,0 +1,62 @@
+{
+  "hardware": "Cloud Zhixingyun RTX 4090 24GB (single-base multi-LoRA HTTP) <-> macOS SO-101 30Hz USB via SSH tunnel",
+  "pure_closed_loop_trials": 130,
+  "total_infer_calls": 3235,
+  "overall_mean_infer_ms": 365.2,
+  "overall_median_infer_ms": 365.2,
+  "overall_mean_rtt_ms": 473.1,
+  "overall_median_rtt_ms": 472.4,
+  "effective_replan_cycle_ms": 873.1,
+  "by_model": {
+    "V0_021505": {
+      "n_trials": 60,
+      "total_infer_calls": 1485,
+      "trial_mean_infer_ms": 365.0,
+      "trial_median_infer_ms": 364.6,
+      "median_of_trial_p95_infer_ms": 395.4,
+      "trial_mean_rtt_ms": 474.2,
+      "trial_median_rtt_ms": 472.9,
+      "median_of_trial_p95_rtt_ms": 552.9
+    },
+    "V1_trueq_008753": {
+      "n_trials": 3,
+      "total_infer_calls": 60,
+      "trial_mean_infer_ms": 370.7,
+      "trial_median_infer_ms": 366.9,
+      "median_of_trial_p95_infer_ms": 396.5,
+      "trial_mean_rtt_ms": 475.5,
+      "trial_median_rtt_ms": 480.1,
+      "median_of_trial_p95_rtt_ms": 559.3
+    },
+    "V1_trueq_014030": {
+      "n_trials": 12,
+      "total_infer_calls": 300,
+      "trial_mean_infer_ms": 366.1,
+      "trial_median_infer_ms": 365.9,
+      "median_of_trial_p95_infer_ms": 394.1,
+      "trial_mean_rtt_ms": 478.6,
+      "trial_median_rtt_ms": 479.4,
+      "median_of_trial_p95_rtt_ms": 565.3
+    },
+    "v2_019206": {
+      "n_trials": 22,
+      "total_infer_calls": 550,
+      "trial_mean_infer_ms": 367.8,
+      "trial_median_infer_ms": 368.2,
+      "median_of_trial_p95_infer_ms": 391.8,
+      "trial_mean_rtt_ms": 483.8,
+      "trial_median_rtt_ms": 482.5,
+      "median_of_trial_p95_rtt_ms": 560.5
+    },
+    "v3_024395": {
+      "n_trials": 33,
+      "total_infer_calls": 840,
+      "trial_mean_infer_ms": 363.1,
+      "trial_median_infer_ms": 363.6,
+      "median_of_trial_p95_infer_ms": 394.1,
+      "trial_mean_rtt_ms": 461.7,
+      "trial_median_rtt_ms": 464.3,
+      "median_of_trial_p95_rtt_ms": 548.0
+    }
+  }
+}
