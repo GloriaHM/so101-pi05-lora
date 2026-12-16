@@ -84,21 +84,15 @@
 <a id="q4"></a>
 
 **④ 前 12 步损失加权（Exp 9 · Temporal ×2）**
-- 模型每次预测 50 步动作块，但真机每次仅执行前 12 步；保持视觉冻结与语言+动作联合 LoRA 不变，对比**加权前（原版 V3 均匀平均）**与**加权后（前 12 步执行窗口 2× 加权）**的训练损失：
-
-**加权前（原版 V3，50 步均匀权重 $w_t = 1$）：**
+- 模型每次预测 50 步动作块，但真机每次仅执行前 12 步；保持视觉冻结与语言+动作联合 LoRA 不变，将训练损失从 50 步均匀平均改为前 12 步 `2×` 加权：
 
 ```math
-\mathcal{L}_{\text{V3}} = \frac{\sum_{b=1}^{B}\sum_{t=1}^{50}\sum_{d=1}^{6} m_{b,t}\,\ell_{b,t,d}}{\sum_{b=1}^{B}\sum_{t=1}^{50}\sum_{d=1}^{6} m_{b,t}}
+\mathcal{L}_{\text{V3}} = \frac{1}{50}\sum_{t=1}^{50} \ell_t
+\qquad\longrightarrow\qquad
+\mathcal{L}_{\text{Temporal}\times 2} = \frac{\sum_{t=1}^{50} w_t\,\ell_t}{\sum_{t=1}^{50} w_t}, \quad w_t = \begin{cases} 2, & 1 \le t \le 12 \\ 1, & 13 \le t \le 50 \end{cases}
 ```
 
-**加权后（Exp 9 · Temporal ×2，前 12 步执行窗口 2× 加权）：**
-
-```math
-\mathcal{L}_{\text{Temporal}\times 2} = \frac{\sum_{b=1}^{B}\sum_{t=1}^{50}\sum_{d=1}^{6} w_t\,m_{b,t}\,\ell_{b,t,d}}{\sum_{b=1}^{B}\sum_{t=1}^{50}\sum_{d=1}^{6} w_t\,m_{b,t}}, \quad w_t = \begin{cases} 2, & 1 \le t \le 12 \\ 1, & 13 \le t \le 50 \end{cases}
-```
-
-- 其中 $\ell_{b,t,d}$ 为第 $b$ 条样本、第 $t$ 步、第 $d$ 关节的 Flow Matching 均方误差，$m_{b,t} \in \{0,1\}$ 屏蔽末尾填充步；分母按有效权重总和归一化以保持梯度尺度一致，前 12 步权重占比由 `24.0%`（`12/50`）提升至 `38.7%`（`24/62`），验证集与推理期保持原公式不变（实现见 [temporal12.py](training/temporal12.py)）。
+- 其中 $\ell_t$ 为第 $t$ 步 6 关节的 Flow Matching 均方误差（实现中自动屏蔽末尾填充步，见 [temporal12.py](training/temporal12.py)）；前 12 步权重占比由 `24.0%`（`12/50`）提升至 `38.7%`（`24/62`），验证与推理保持原版不变。
 - 离线 **10/10 条未见轨迹、6/6 关节**误差全部下降且完整 50 步不退化（`4.928°`）；同日 69 轮对照中入盒 **`15/22`（68.2%）**，较同期 V3 的 `10/22`（45.5%）多入盒 5 次（`+22.7 pp`，小样本 `p=0.223`），标准摆位达 **`11/12`（91.7%）**，抓起后入盒 **`15/15`（100%）**。
 
 ![Exp 8–9 三模型对比](figures/fig4_exp8_9_three_models.png)
