@@ -1,14 +1,20 @@
 # so101-pi05-lora
 
-**中文** | [English](README_EN.md) | [完整实验档案](README.md)
+**中文精炼版** | [原详细版 README](README.md) | [English](README_EN.md)
 
-在双摄 6-DoF 机械臂（SO-101）上微调 `π0.5`（LoRA `r=16`, `30.3 MB`），按英文指令从熊猫和绿色蜗牛中选对目标、抓起并放进蓝盒。完整走通从**真机失败诊断、数据清洗补采**到**模型消融与损失加权**的算法闭环。
+面向双摄 6-DoF 机械臂（SO-101）的 **`π0.5` LoRA 微调与真机闭环评测**：覆盖**真机失败诊断、数据清洗与定向补采、语言骨干冻结消融、前 12 步损失加权**以及**单卡多 LoRA 热切对照**，完整走通“发现真机瓶颈 → 提出假设 → 数据/模型改动 → 离线与真机双验证”的算法闭环。
 
-**196 条示范 · 254 轮真机评测 · 智星云 RTX 4090 单卡** · [数据集](https://huggingface.co/datasets/gloriaHM/so101-pi05-datacentric-v3) · [V3 权重](https://huggingface.co/gloriaHM/so101-pi05-lora-v3) · [Temporal ×2 权重](https://huggingface.co/gloriaHM/so101-pi05-lora-v3-temporal12)
+> **196 条精修示范 · 254 轮真机纯闭环实测 · 单张 RTX 4090 (LoRA 30.3 MB) · 全量数据/权重/复现脚本开源**
 
-[![SO-101 π0.5 真机双摄纯闭环四宫格](figures/v3_real_robot_4grid.gif)](figures/so101_pi05_showcase_52s.mp4)
+[![SO-101 π0.5 真机双摄纯闭环四宫格演示](figures/v3_real_robot_4grid.gif)](figures/so101_pi05_showcase_52s.mp4)
 
-<sub>纯闭环（<code>exec=12</code>，无预展开，4× 速）· 点击观看 <a href="figures/so101_pi05_showcase_52s.mp4">52 秒双摄遥测演示</a> · <a href="figures/so101_replay.mp4">起步对比与动态追踪</a></sub>
+<sub>纯闭环执行（<code>exec=12</code>，无开环预展开，4× 展示）· 点击查看 <a href="figures/so101_pi05_showcase_52s.mp4">52 秒双摄与 30 Hz 关节遥测完整视频</a> · <a href="figures/v3_real_robot_4grid.mp4">高清四宫格 MP4</a> · <a href="figures/so101_replay.mp4">起步对比与动态追踪</a></sub>
+
+| 公开资源 | 说明 |
+|---|---|
+| **精修数据集（LeRobot v3.0）** | [`gloriaHM/so101-pi05-datacentric-v3`](https://huggingface.co/datasets/gloriaHM/so101-pi05-datacentric-v3)（196 条示范，43,904 帧，裁剪 23.2% 首尾静止帧） |
+| **最强权重 · `Exp 9 Temporal ×2`** | [`gloriaHM/so101-pi05-lora-v3-temporal12`](https://huggingface.co/gloriaHM/so101-pi05-lora-v3-temporal12)（`30.3 MB`，前 12 步加权 ×2，真机 68.2% 入盒） |
+| **联合微调基线 · `V3`** | [`gloriaHM/so101-pi05-lora-v3`](https://huggingface.co/gloriaHM/so101-pi05-lora-v3)（`30.3 MB`，附零泄漏 `train-only q02/q98` 归一化器） |
 
 ---
 
