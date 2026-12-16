@@ -12,8 +12,8 @@
 
 | 公开资源 | 说明 |
 |---|---|
-| **精修数据集（LeRobot v3.0）** | [`gloriaHM/so101-pi05-datacentric-v3`](https://huggingface.co/datasets/gloriaHM/so101-pi05-datacentric-v3)（196 条示范，43,904 帧，裁剪 23.2% 首尾静止帧） |
-| **最强权重 · `Exp 9 Temporal ×2`** | [`gloriaHM/so101-pi05-lora-v3-temporal12`](https://huggingface.co/gloriaHM/so101-pi05-lora-v3-temporal12)（`30.3 MB`，前 12 步加权 ×2，真机 68.2% 入盒） |
+| **自采精修数据集（LeRobot v3.0）** | [`gloriaHM/so101-pi05-datacentric-v3`](https://huggingface.co/datasets/gloriaHM/so101-pi05-datacentric-v3)（SO-101 真机自采清洗，196 条示范，43,904 帧，裁剪 23.2% 首尾静止帧） |
+| **最优权重 · `Exp 9 Temporal ×2`** | [`gloriaHM/so101-pi05-lora-v3-temporal12`](https://huggingface.co/gloriaHM/so101-pi05-lora-v3-temporal12)（`30.3 MB`，前 12 步加权 ×2，真机 68.2% 入盒） |
 | **联合微调基线 · `V3`** | [`gloriaHM/so101-pi05-lora-v3`](https://huggingface.co/gloriaHM/so101-pi05-lora-v3)（`30.3 MB`，附零泄漏 `train-only q02/q98` 归一化器） |
 
 ---
